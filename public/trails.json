@@ -1,9 +1,9 @@
 {
-	"cachedAt": 1795931062556,
+	"cachedAt": 1795962018931,
 	"sources": {
 		"bsky": 1,
 		"cambaHome": 21,
-		"history": 0,
+		"history": 21,
 		"metroparks": 7,
 		"trailforks": 1,
 		"weather": 20
@@ -23,30 +23,21 @@
 			"updatedAt": "Nov 27, 08:31 AM",
 			"stale": false,
 			"weather": {
-				"condition": "few",
+				"condition": "ovc",
 				"date": "2026-11-29",
-				"description": "Mostly Clear",
-				"isDay": false,
-				"precipitationChance": 0,
-				"temperature": 38,
+				"description": "Cloudy",
+				"isDay": true,
+				"precipitationChance": 7,
+				"temperature": 39,
 				"periods": [
 					{
-						"condition": "few",
+						"condition": "rain",
 						"date": "2026-11-29",
-						"description": "Mostly Clear",
-						"isDay": false,
-						"precipitationChance": 1,
-						"temperature": 34,
-						"name": "Tonight"
-					},
-					{
-						"condition": "ovc",
-						"date": "2026-11-29",
-						"description": "Cloudy then Light Rain",
+						"description": "Light Rain",
 						"isDay": true,
-						"precipitationChance": 98,
-						"temperature": 51,
-						"name": "Sunday"
+						"precipitationChance": 90,
+						"temperature": 47,
+						"name": "Today"
 					},
 					{
 						"condition": "rain",
@@ -54,16 +45,16 @@
 						"description": "Light Rain",
 						"isDay": false,
 						"precipitationChance": 100,
-						"temperature": 39,
-						"name": "Sunday Night"
+						"temperature": 38,
+						"name": "Tonight"
 					},
 					{
-						"condition": "rain_showers",
+						"condition": "rain",
 						"date": "2026-11-30",
-						"description": "Rain Showers Likely",
+						"description": "Chance Light Rain then Mostly Cloudy",
 						"isDay": true,
-						"precipitationChance": 55,
-						"temperature": 40,
+						"precipitationChance": 32,
+						"temperature": 43,
 						"name": "Monday"
 					},
 					{
@@ -71,7 +62,7 @@
 						"date": "2026-11-30",
 						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 4,
+						"precipitationChance": 10,
 						"temperature": 28,
 						"name": "Monday Night"
 					},
@@ -80,17 +71,17 @@
 						"date": "2026-12-01",
 						"description": "Partly Sunny",
 						"isDay": true,
-						"precipitationChance": 0,
-						"temperature": 43,
+						"precipitationChance": 1,
+						"temperature": 44,
 						"name": "Tuesday"
 					},
 					{
-						"condition": "bkn",
+						"condition": "sct",
 						"date": "2026-12-01",
-						"description": "Mostly Cloudy",
+						"description": "Partly Cloudy",
 						"isDay": false,
 						"precipitationChance": 0,
-						"temperature": 30,
+						"temperature": 29,
 						"name": "Tuesday Night"
 					},
 					{
@@ -99,7 +90,7 @@
 						"description": "Mostly Sunny",
 						"isDay": true,
 						"precipitationChance": 0,
-						"temperature": 52,
+						"temperature": 53,
 						"name": "Wednesday"
 					},
 					{
@@ -108,7 +99,7 @@
 						"description": "Mostly Cloudy",
 						"isDay": false,
 						"precipitationChance": 0,
-						"temperature": 40,
+						"temperature": 39,
 						"name": "Wednesday Night"
 					},
 					{
@@ -121,17 +112,42 @@
 						"name": "Thursday"
 					},
 					{
-						"condition": "rain",
+						"condition": "bkn",
 						"date": "2026-12-03",
-						"description": "Slight Chance Light Rain",
+						"description": "Mostly Cloudy then Slight Chance Light Rain",
 						"isDay": false,
-						"precipitationChance": 19,
-						"temperature": 44,
+						"precipitationChance": 22,
+						"temperature": 43,
 						"name": "Thursday Night"
 					}
 				],
 				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.3588&lon=-81.5636",
-				"history": []
+				"history": [
+					{
+						"condition": "rain",
+						"date": "2026-11-26",
+						"description": "Rain",
+						"high": 43,
+						"low": 39,
+						"precipitation": 1.14
+					},
+					{
+						"condition": "snow",
+						"date": "2026-11-27",
+						"description": "Snow",
+						"high": 40,
+						"low": 36,
+						"precipitation": 0.3
+					},
+					{
+						"condition": "rain",
+						"date": "2026-11-28",
+						"description": "Light drizzle",
+						"high": 45,
+						"low": 36,
+						"precipitation": 0.03
+					}
+				]
 			}
 		},
 		{
@@ -148,30 +164,21 @@
 			"updatedAt": "Nov 27, 08:31 AM",
 			"stale": false,
 			"weather": {
-				"condition": "skc",
+				"condition": "ovc",
 				"date": "2026-11-29",
-				"description": "Clear",
-				"isDay": false,
-				"precipitationChance": 0,
-				"temperature": 38,
+				"description": "Cloudy",
+				"isDay": true,
+				"precipitationChance": 7,
+				"temperature": 39,
 				"periods": [
 					{
-						"condition": "few",
+						"condition": "rain",
 						"date": "2026-11-29",
-						"description": "Mostly Clear",
-						"isDay": false,
-						"precipitationChance": 1,
-						"temperature": 34,
-						"name": "Tonight"
-					},
-					{
-						"condition": "ovc",
-						"date": "2026-11-29",
-						"description": "Cloudy then Light Rain",
+						"description": "Light Rain",
 						"isDay": true,
-						"precipitationChance": 98,
-						"temperature": 51,
-						"name": "Sunday"
+						"precipitationChance": 90,
+						"temperature": 47,
+						"name": "Today"
 					},
 					{
 						"condition": "rain",
@@ -179,16 +186,16 @@
 						"description": "Light Rain",
 						"isDay": false,
 						"precipitationChance": 100,
-						"temperature": 39,
-						"name": "Sunday Night"
+						"temperature": 38,
+						"name": "Tonight"
 					},
 					{
-						"condition": "rain_showers",
+						"condition": "rain",
 						"date": "2026-11-30",
-						"description": "Rain Showers Likely",
+						"description": "Chance Light Rain then Mostly Cloudy",
 						"isDay": true,
-						"precipitationChance": 55,
-						"temperature": 40,
+						"precipitationChance": 32,
+						"temperature": 43,
 						"name": "Monday"
 					},
 					{
@@ -196,7 +203,7 @@
 						"date": "2026-11-30",
 						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 4,
+						"precipitationChance": 10,
 						"temperature": 28,
 						"name": "Monday Night"
 					},
@@ -205,8 +212,8 @@
 						"date": "2026-12-01",
 						"description": "Partly Sunny",
 						"isDay": true,
-						"precipitationChance": 0,
-						"temperature": 43,
+						"precipitationChance": 1,
+						"temperature": 44,
 						"name": "Tuesday"
 					},
 					{
@@ -215,7 +222,7 @@
 						"description": "Mostly Cloudy",
 						"isDay": false,
 						"precipitationChance": 0,
-						"temperature": 30,
+						"temperature": 29,
 						"name": "Tuesday Night"
 					},
 					{
@@ -224,7 +231,7 @@
 						"description": "Mostly Sunny",
 						"isDay": true,
 						"precipitationChance": 0,
-						"temperature": 52,
+						"temperature": 53,
 						"name": "Wednesday"
 					},
 					{
@@ -233,7 +240,7 @@
 						"description": "Mostly Cloudy",
 						"isDay": false,
 						"precipitationChance": 0,
-						"temperature": 40,
+						"temperature": 39,
 						"name": "Wednesday Night"
 					},
 					{
@@ -246,21 +253,46 @@
 						"name": "Thursday"
 					},
 					{
-						"condition": "rain",
+						"condition": "bkn",
 						"date": "2026-12-03",
-						"description": "Slight Chance Light Rain",
+						"description": "Mostly Cloudy then Slight Chance Light Rain",
 						"isDay": false,
-						"precipitationChance": 19,
-						"temperature": 44,
+						"precipitationChance": 22,
+						"temperature": 43,
 						"name": "Thursday Night"
 					}
 				],
 				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.3726&lon=-81.5654",
-				"history": []
+				"history": [
+					{
+						"condition": "rain",
+						"date": "2026-11-26",
+						"description": "Rain",
+						"high": 42,
+						"low": 38,
+						"precipitation": 1.13
+					},
+					{
+						"condition": "snow",
+						"date": "2026-11-27",
+						"description": "Snow",
+						"high": 40,
+						"low": 35,
+						"precipitation": 0.34
+					},
+					{
+						"condition": "rain",
+						"date": "2026-11-28",
+						"description": "Light drizzle",
+						"high": 45,
+						"low": 36,
+						"precipitation": 0.03
+					}
+				]
 			}
 		},
 		{
-			"condition": "Puddles and a little soft, trails remain closed. They appear to be drying out and if there is no additional rain they should be better in another day or two.\r\n\r\nStay safe",
+			"condition": "More rain today will keep the trail closed for a little longer.",
 			"id": "oec-flow",
 			"location": "C8JQ+92 Cuyahoga Heights, Ohio",
 			"name": "Ohio & Erie Canal - Flow Trail",
@@ -269,34 +301,25 @@
 				"url": "https://www.clevelandmetroparks.com/parks/visit/activities/mountain-biking/trail-status"
 			},
 			"status": "closed",
-			"timestamp": 1795876680000,
-			"updatedAt": "Nov 28, 09:38 AM",
+			"timestamp": 1795960320000,
+			"updatedAt": "Nov 29, 08:52 AM",
 			"stale": false,
 			"weather": {
-				"condition": "skc",
+				"condition": "ovc",
 				"date": "2026-11-29",
-				"description": "Clear",
-				"isDay": false,
-				"precipitationChance": 0,
-				"temperature": 39,
+				"description": "Cloudy",
+				"isDay": true,
+				"precipitationChance": 7,
+				"temperature": 40,
 				"periods": [
 					{
-						"condition": "few",
+						"condition": "rain",
 						"date": "2026-11-29",
-						"description": "Mostly Clear",
-						"isDay": false,
-						"precipitationChance": 1,
-						"temperature": 36,
-						"name": "Tonight"
-					},
-					{
-						"condition": "ovc",
-						"date": "2026-11-29",
-						"description": "Cloudy then Light Rain",
+						"description": "Light Rain",
 						"isDay": true,
-						"precipitationChance": 98,
-						"temperature": 52,
-						"name": "Sunday"
+						"precipitationChance": 91,
+						"temperature": 48,
+						"name": "Today"
 					},
 					{
 						"condition": "rain",
@@ -304,16 +327,16 @@
 						"description": "Light Rain",
 						"isDay": false,
 						"precipitationChance": 100,
-						"temperature": 39,
-						"name": "Sunday Night"
+						"temperature": 38,
+						"name": "Tonight"
 					},
 					{
-						"condition": "rain_showers",
+						"condition": "rain",
 						"date": "2026-11-30",
-						"description": "Chance Rain Showers",
+						"description": "Chance Light Rain then Mostly Cloudy",
 						"isDay": true,
-						"precipitationChance": 53,
-						"temperature": 41,
+						"precipitationChance": 30,
+						"temperature": 43,
 						"name": "Monday"
 					},
 					{
@@ -321,7 +344,7 @@
 						"date": "2026-11-30",
 						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 5,
+						"precipitationChance": 11,
 						"temperature": 30,
 						"name": "Monday Night"
 					},
@@ -335,12 +358,12 @@
 						"name": "Tuesday"
 					},
 					{
-						"condition": "bkn",
+						"condition": "sct",
 						"date": "2026-12-01",
-						"description": "Mostly Cloudy",
+						"description": "Partly Cloudy",
 						"isDay": false,
 						"precipitationChance": 0,
-						"temperature": 32,
+						"temperature": 31,
 						"name": "Tuesday Night"
 					},
 					{
@@ -349,7 +372,7 @@
 						"description": "Mostly Sunny",
 						"isDay": true,
 						"precipitationChance": 0,
-						"temperature": 52,
+						"temperature": 53,
 						"name": "Wednesday"
 					},
 					{
@@ -366,22 +389,47 @@
 						"date": "2026-12-03",
 						"description": "Partly Sunny",
 						"isDay": true,
-						"precipitationChance": 2,
-						"temperature": 59,
+						"precipitationChance": 1,
+						"temperature": 58,
 						"name": "Thursday"
 					},
 					{
-						"condition": "rain",
+						"condition": "bkn",
 						"date": "2026-12-03",
-						"description": "Slight Chance Light Rain",
+						"description": "Mostly Cloudy then Slight Chance Light Rain",
 						"isDay": false,
-						"precipitationChance": 19,
-						"temperature": 45,
+						"precipitationChance": 22,
+						"temperature": 44,
 						"name": "Thursday Night"
 					}
 				],
 				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.4309&lon=-81.6624",
-				"history": []
+				"history": [
+					{
+						"condition": "snow",
+						"date": "2026-11-26",
+						"description": "Light snow",
+						"high": 43,
+						"low": 38,
+						"precipitation": 1.15
+					},
+					{
+						"condition": "snow",
+						"date": "2026-11-27",
+						"description": "Light snow",
+						"high": 41,
+						"low": 37,
+						"precipitation": 0.27
+					},
+					{
+						"condition": "rain",
+						"date": "2026-11-28",
+						"description": "Light drizzle",
+						"high": 46,
+						"low": 36,
+						"precipitation": 0.02
+					}
+				]
 			}
 		},
 		{
@@ -394,34 +442,25 @@
 				"url": "https://www.clevelandmetroparks.com/parks/visit/activities/mountain-biking/trail-status"
 			},
 			"status": "open",
-			"timestamp": 1795614960000,
-			"updatedAt": "Nov 25, 08:56 AM",
+			"timestamp": 1795960260000,
+			"updatedAt": "Nov 29, 08:51 AM",
 			"stale": false,
 			"weather": {
-				"condition": "skc",
+				"condition": "ovc",
 				"date": "2026-11-29",
-				"description": "Clear",
-				"isDay": false,
-				"precipitationChance": 0,
-				"temperature": 39,
+				"description": "Cloudy",
+				"isDay": true,
+				"precipitationChance": 7,
+				"temperature": 40,
 				"periods": [
 					{
-						"condition": "few",
+						"condition": "rain",
 						"date": "2026-11-29",
-						"description": "Mostly Clear",
-						"isDay": false,
-						"precipitationChance": 1,
-						"temperature": 36,
-						"name": "Tonight"
-					},
-					{
-						"condition": "ovc",
-						"date": "2026-11-29",
-						"description": "Cloudy then Light Rain",
+						"description": "Light Rain",
 						"isDay": true,
-						"precipitationChance": 98,
-						"temperature": 52,
-						"name": "Sunday"
+						"precipitationChance": 91,
+						"temperature": 48,
+						"name": "Today"
 					},
 					{
 						"condition": "rain",
@@ -429,16 +468,16 @@
 						"description": "Light Rain",
 						"isDay": false,
 						"precipitationChance": 100,
-						"temperature": 39,
-						"name": "Sunday Night"
+						"temperature": 38,
+						"name": "Tonight"
 					},
 					{
-						"condition": "rain_showers",
+						"condition": "rain",
 						"date": "2026-11-30",
-						"description": "Chance Rain Showers",
+						"description": "Chance Light Rain then Mostly Cloudy",
 						"isDay": true,
-						"precipitationChance": 53,
-						"temperature": 41,
+						"precipitationChance": 30,
+						"temperature": 43,
 						"name": "Monday"
 					},
 					{
@@ -446,7 +485,7 @@
 						"date": "2026-11-30",
 						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 5,
+						"precipitationChance": 11,
 						"temperature": 30,
 						"name": "Monday Night"
 					},
@@ -460,12 +499,12 @@
 						"name": "Tuesday"
 					},
 					{
-						"condition": "bkn",
+						"condition": "sct",
 						"date": "2026-12-01",
-						"description": "Mostly Cloudy",
+						"description": "Partly Cloudy",
 						"isDay": false,
 						"precipitationChance": 0,
-						"temperature": 32,
+						"temperature": 31,
 						"name": "Tuesday Night"
 					},
 					{
@@ -474,7 +513,7 @@
 						"description": "Mostly Sunny",
 						"isDay": true,
 						"precipitationChance": 0,
-						"temperature": 52,
+						"temperature": 53,
 						"name": "Wednesday"
 					},
 					{
@@ -491,22 +530,47 @@
 						"date": "2026-12-03",
 						"description": "Partly Sunny",
 						"isDay": true,
-						"precipitationChance": 2,
-						"temperature": 59,
+						"precipitationChance": 1,
+						"temperature": 58,
 						"name": "Thursday"
 					},
 					{
-						"condition": "rain",
+						"condition": "bkn",
 						"date": "2026-12-03",
-						"description": "Slight Chance Light Rain",
+						"description": "Mostly Cloudy then Slight Chance Light Rain",
 						"isDay": false,
-						"precipitationChance": 19,
-						"temperature": 45,
+						"precipitationChance": 22,
+						"temperature": 44,
 						"name": "Thursday Night"
 					}
 				],
 				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.4309&lon=-81.6624",
-				"history": []
+				"history": [
+					{
+						"condition": "snow",
+						"date": "2026-11-26",
+						"description": "Light snow",
+						"high": 43,
+						"low": 38,
+						"precipitation": 1.15
+					},
+					{
+						"condition": "snow",
+						"date": "2026-11-27",
+						"description": "Light snow",
+						"high": 41,
+						"low": 37,
+						"precipitation": 0.27
+					},
+					{
+						"condition": "rain",
+						"date": "2026-11-28",
+						"description": "Light drizzle",
+						"high": 46,
+						"low": 36,
+						"precipitation": 0.02
+					}
+				]
 			}
 		},
 		{
@@ -519,34 +583,25 @@
 				"url": "https://www.clevelandmetroparks.com/parks/visit/activities/mountain-biking/trail-status"
 			},
 			"status": "open",
-			"timestamp": 1795614960000,
-			"updatedAt": "Nov 25, 08:56 AM",
+			"timestamp": 1795960260000,
+			"updatedAt": "Nov 29, 08:51 AM",
 			"stale": false,
 			"weather": {
-				"condition": "skc",
+				"condition": "ovc",
 				"date": "2026-11-29",
-				"description": "Clear",
-				"isDay": false,
-				"precipitationChance": 0,
-				"temperature": 39,
+				"description": "Cloudy",
+				"isDay": true,
+				"precipitationChance": 7,
+				"temperature": 40,
 				"periods": [
 					{
-						"condition": "few",
+						"condition": "rain",
 						"date": "2026-11-29",
-						"description": "Mostly Clear",
-						"isDay": false,
-						"precipitationChance": 1,
-						"temperature": 36,
-						"name": "Tonight"
-					},
-					{
-						"condition": "ovc",
-						"date": "2026-11-29",
-						"description": "Cloudy then Light Rain",
+						"description": "Light Rain",
 						"isDay": true,
-						"precipitationChance": 98,
-						"temperature": 52,
-						"name": "Sunday"
+						"precipitationChance": 91,
+						"temperature": 48,
+						"name": "Today"
 					},
 					{
 						"condition": "rain",
@@ -554,16 +609,16 @@
 						"description": "Light Rain",
 						"isDay": false,
 						"precipitationChance": 100,
-						"temperature": 39,
-						"name": "Sunday Night"
+						"temperature": 38,
+						"name": "Tonight"
 					},
 					{
-						"condition": "rain_showers",
+						"condition": "rain",
 						"date": "2026-11-30",
-						"description": "Chance Rain Showers",
+						"description": "Chance Light Rain then Mostly Cloudy",
 						"isDay": true,
-						"precipitationChance": 53,
-						"temperature": 41,
+						"precipitationChance": 30,
+						"temperature": 43,
 						"name": "Monday"
 					},
 					{
@@ -571,7 +626,7 @@
 						"date": "2026-11-30",
 						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 5,
+						"precipitationChance": 11,
 						"temperature": 30,
 						"name": "Monday Night"
 					},
@@ -585,12 +640,12 @@
 						"name": "Tuesday"
 					},
 					{
-						"condition": "bkn",
+						"condition": "sct",
 						"date": "2026-12-01",
-						"description": "Mostly Cloudy",
+						"description": "Partly Cloudy",
 						"isDay": false,
 						"precipitationChance": 0,
-						"temperature": 32,
+						"temperature": 31,
 						"name": "Tuesday Night"
 					},
 					{
@@ -599,7 +654,7 @@
 						"description": "Mostly Sunny",
 						"isDay": true,
 						"precipitationChance": 0,
-						"temperature": 52,
+						"temperature": 53,
 						"name": "Wednesday"
 					},
 					{
@@ -616,22 +671,47 @@
 						"date": "2026-12-03",
 						"description": "Partly Sunny",
 						"isDay": true,
-						"precipitationChance": 2,
-						"temperature": 59,
+						"precipitationChance": 1,
+						"temperature": 58,
 						"name": "Thursday"
 					},
 					{
-						"condition": "rain",
+						"condition": "bkn",
 						"date": "2026-12-03",
-						"description": "Slight Chance Light Rain",
+						"description": "Mostly Cloudy then Slight Chance Light Rain",
 						"isDay": false,
-						"precipitationChance": 19,
-						"temperature": 45,
+						"precipitationChance": 22,
+						"temperature": 44,
 						"name": "Thursday Night"
 					}
 				],
 				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.4309&lon=-81.6624",
-				"history": []
+				"history": [
+					{
+						"condition": "snow",
+						"date": "2026-11-26",
+						"description": "Light snow",
+						"high": 43,
+						"low": 38,
+						"precipitation": 1.15
+					},
+					{
+						"condition": "snow",
+						"date": "2026-11-27",
+						"description": "Light snow",
+						"high": 41,
+						"low": 37,
+						"precipitation": 0.27
+					},
+					{
+						"condition": "rain",
+						"date": "2026-11-28",
+						"description": "Light drizzle",
+						"high": 46,
+						"low": 36,
+						"precipitation": 0.02
+					}
+				]
 			}
 		},
 		{
@@ -648,30 +728,21 @@
 			"updatedAt": "Nov 27, 08:49 AM",
 			"stale": false,
 			"weather": {
-				"condition": "few",
+				"condition": "ovc",
 				"date": "2026-11-29",
-				"description": "Mostly Clear",
-				"isDay": false,
-				"precipitationChance": 0,
-				"temperature": 38,
+				"description": "Cloudy",
+				"isDay": true,
+				"precipitationChance": 7,
+				"temperature": 39,
 				"periods": [
-					{
-						"condition": "few",
-						"date": "2026-11-29",
-						"description": "Mostly Clear",
-						"isDay": false,
-						"precipitationChance": 0,
-						"temperature": 36,
-						"name": "Tonight"
-					},
 					{
 						"condition": "ovc",
 						"date": "2026-11-29",
 						"description": "Cloudy then Light Rain",
 						"isDay": true,
-						"precipitationChance": 97,
-						"temperature": 50,
-						"name": "Sunday"
+						"precipitationChance": 90,
+						"temperature": 47,
+						"name": "Today"
 					},
 					{
 						"condition": "rain",
@@ -680,15 +751,15 @@
 						"isDay": false,
 						"precipitationChance": 100,
 						"temperature": 38,
-						"name": "Sunday Night"
+						"name": "Tonight"
 					},
 					{
-						"condition": "rain_showers",
+						"condition": "rain",
 						"date": "2026-11-30",
-						"description": "Chance Rain Showers",
+						"description": "Chance Light Rain then Mostly Cloudy",
 						"isDay": true,
-						"precipitationChance": 51,
-						"temperature": 40,
+						"precipitationChance": 27,
+						"temperature": 41,
 						"name": "Monday"
 					},
 					{
@@ -696,7 +767,7 @@
 						"date": "2026-11-30",
 						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 4,
+						"precipitationChance": 8,
 						"temperature": 29,
 						"name": "Monday Night"
 					},
@@ -706,13 +777,13 @@
 						"description": "Partly Sunny",
 						"isDay": true,
 						"precipitationChance": 0,
-						"temperature": 42,
+						"temperature": 43,
 						"name": "Tuesday"
 					},
 					{
-						"condition": "bkn",
+						"condition": "sct",
 						"date": "2026-12-01",
-						"description": "Mostly Cloudy",
+						"description": "Partly Cloudy",
 						"isDay": false,
 						"precipitationChance": 0,
 						"temperature": 31,
@@ -724,7 +795,7 @@
 						"description": "Mostly Sunny",
 						"isDay": true,
 						"precipitationChance": 0,
-						"temperature": 51,
+						"temperature": 52,
 						"name": "Wednesday"
 					},
 					{
@@ -741,22 +812,47 @@
 						"date": "2026-12-03",
 						"description": "Partly Sunny",
 						"isDay": true,
-						"precipitationChance": 2,
-						"temperature": 58,
+						"precipitationChance": 1,
+						"temperature": 57,
 						"name": "Thursday"
 					},
 					{
-						"condition": "rain",
+						"condition": "bkn",
 						"date": "2026-12-03",
-						"description": "Slight Chance Light Rain",
+						"description": "Mostly Cloudy then Slight Chance Light Rain",
 						"isDay": false,
-						"precipitationChance": 19,
+						"precipitationChance": 24,
 						"temperature": 44,
 						"name": "Thursday Night"
 					}
 				],
 				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.3108&lon=-81.7936",
-				"history": []
+				"history": [
+					{
+						"condition": "rain",
+						"date": "2026-11-26",
+						"description": "Heavy rain",
+						"high": 42,
+						"low": 39,
+						"precipitation": 1.14
+					},
+					{
+						"condition": "snow",
+						"date": "2026-11-27",
+						"description": "Light snow",
+						"high": 40,
+						"low": 36,
+						"precipitation": 0.32
+					},
+					{
+						"condition": "rain",
+						"date": "2026-11-28",
+						"description": "Drizzle",
+						"high": 45,
+						"low": 35,
+						"precipitation": 0.03
+					}
+				]
 			}
 		},
 		{
@@ -773,30 +869,21 @@
 			"updatedAt": "Nov 27, 08:50 AM",
 			"stale": false,
 			"weather": {
-				"condition": "few",
+				"condition": "ovc",
 				"date": "2026-11-29",
-				"description": "Mostly Clear",
-				"isDay": false,
-				"precipitationChance": 0,
-				"temperature": 38,
+				"description": "Cloudy",
+				"isDay": true,
+				"precipitationChance": 7,
+				"temperature": 39,
 				"periods": [
-					{
-						"condition": "few",
-						"date": "2026-11-29",
-						"description": "Mostly Clear",
-						"isDay": false,
-						"precipitationChance": 0,
-						"temperature": 36,
-						"name": "Tonight"
-					},
 					{
 						"condition": "ovc",
 						"date": "2026-11-29",
 						"description": "Cloudy then Light Rain",
 						"isDay": true,
-						"precipitationChance": 96,
-						"temperature": 50,
-						"name": "Sunday"
+						"precipitationChance": 90,
+						"temperature": 47,
+						"name": "Today"
 					},
 					{
 						"condition": "rain",
@@ -805,15 +892,15 @@
 						"isDay": false,
 						"precipitationChance": 100,
 						"temperature": 38,
-						"name": "Sunday Night"
+						"name": "Tonight"
 					},
 					{
-						"condition": "rain_showers",
+						"condition": "rain",
 						"date": "2026-11-30",
-						"description": "Chance Rain Showers",
+						"description": "Chance Light Rain then Mostly Cloudy",
 						"isDay": true,
-						"precipitationChance": 51,
-						"temperature": 40,
+						"precipitationChance": 26,
+						"temperature": 41,
 						"name": "Monday"
 					},
 					{
@@ -821,7 +908,7 @@
 						"date": "2026-11-30",
 						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 4,
+						"precipitationChance": 8,
 						"temperature": 29,
 						"name": "Monday Night"
 					},
@@ -835,9 +922,9 @@
 						"name": "Tuesday"
 					},
 					{
-						"condition": "bkn",
+						"condition": "sct",
 						"date": "2026-12-01",
-						"description": "Mostly Cloudy",
+						"description": "Partly Cloudy",
 						"isDay": false,
 						"precipitationChance": 0,
 						"temperature": 31,
@@ -849,13 +936,154 @@
 						"description": "Mostly Sunny",
 						"isDay": true,
 						"precipitationChance": 0,
-						"temperature": 51,
+						"temperature": 52,
 						"name": "Wednesday"
+					},
+					{
+						"condition": "bkn",
+						"date": "2026-12-02",
+						"description": "Mostly Cloudy",
+						"isDay": false,
+						"precipitationChance": 0,
+						"temperature": 40,
+						"name": "Wednesday Night"
+					},
+					{
+						"condition": "bkn",
+						"date": "2026-12-03",
+						"description": "Partly Sunny",
+						"isDay": true,
+						"precipitationChance": 1,
+						"temperature": 57,
+						"name": "Thursday"
+					},
+					{
+						"condition": "bkn",
+						"date": "2026-12-03",
+						"description": "Mostly Cloudy then Slight Chance Light Rain",
+						"isDay": false,
+						"precipitationChance": 24,
+						"temperature": 44,
+						"name": "Thursday Night"
+					}
+				],
+				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.3008&lon=-81.8043",
+				"history": [
+					{
+						"condition": "rain",
+						"date": "2026-11-26",
+						"description": "Heavy rain",
+						"high": 42,
+						"low": 39,
+						"precipitation": 1.09
+					},
+					{
+						"condition": "snow",
+						"date": "2026-11-27",
+						"description": "Snow",
+						"high": 40,
+						"low": 35,
+						"precipitation": 0.35
+					},
+					{
+						"condition": "rain",
+						"date": "2026-11-28",
+						"description": "Drizzle",
+						"high": 45,
+						"low": 35,
+						"precipitation": 0.03
+					}
+				]
+			}
+		},
+		{
+			"condition": "No additional notes",
+			"id": "west-creek",
+			"location": "98Q4+68 Parma, Ohio",
+			"name": "West Creek - Mountain Bike Trails",
+			"source": {
+				"name": "Cleveland Metroparks",
+				"url": "https://www.clevelandmetroparks.com/parks/visit/activities/mountain-biking/trail-status"
+			},
+			"status": "closed",
+			"timestamp": 1795961640000,
+			"updatedAt": "Nov 29, 09:14 AM",
+			"stale": false,
+			"weather": {
+				"condition": "ovc",
+				"date": "2026-11-29",
+				"description": "Cloudy",
+				"isDay": true,
+				"precipitationChance": 7,
+				"temperature": 39,
+				"periods": [
+					{
+						"condition": "rain",
+						"date": "2026-11-29",
+						"description": "Light Rain",
+						"isDay": true,
+						"precipitationChance": 91,
+						"temperature": 47,
+						"name": "Today"
+					},
+					{
+						"condition": "rain",
+						"date": "2026-11-29",
+						"description": "Light Rain",
+						"isDay": false,
+						"precipitationChance": 100,
+						"temperature": 38,
+						"name": "Tonight"
+					},
+					{
+						"condition": "rain",
+						"date": "2026-11-30",
+						"description": "Chance Light Rain then Mostly Cloudy",
+						"isDay": true,
+						"precipitationChance": 29,
+						"temperature": 41,
+						"name": "Monday"
+					},
+					{
+						"condition": "bkn",
+						"date": "2026-11-30",
+						"description": "Mostly Cloudy",
+						"isDay": false,
+						"precipitationChance": 10,
+						"temperature": 30,
+						"name": "Monday Night"
+					},
+					{
+						"condition": "bkn",
+						"date": "2026-12-01",
+						"description": "Partly Sunny",
+						"isDay": true,
+						"precipitationChance": 1,
+						"temperature": 42,
+						"name": "Tuesday"
+					},
+					{
+						"condition": "sct",
+						"date": "2026-12-01",
+						"description": "Partly Cloudy",
+						"isDay": false,
+						"precipitationChance": 0,
+						"temperature": 31,
+						"name": "Tuesday Night"
 					},
 					{
 						"condition": "sct",
 						"date": "2026-12-02",
-						"description": "Partly Cloudy",
+						"description": "Mostly Sunny",
+						"isDay": true,
+						"precipitationChance": 0,
+						"temperature": 52,
+						"name": "Wednesday"
+					},
+					{
+						"condition": "bkn",
+						"date": "2026-12-02",
+						"description": "Mostly Cloudy",
 						"isDay": false,
 						"precipitationChance": 0,
 						"temperature": 41,
@@ -866,147 +1094,47 @@
 						"date": "2026-12-03",
 						"description": "Partly Sunny",
 						"isDay": true,
-						"precipitationChance": 2,
+						"precipitationChance": 1,
 						"temperature": 57,
 						"name": "Thursday"
 					},
 					{
-						"condition": "rain",
+						"condition": "bkn",
 						"date": "2026-12-03",
-						"description": "Slight Chance Light Rain",
+						"description": "Mostly Cloudy then Slight Chance Light Rain",
 						"isDay": false,
-						"precipitationChance": 19,
+						"precipitationChance": 22,
 						"temperature": 44,
 						"name": "Thursday Night"
 					}
 				],
-				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.3008&lon=-81.8043",
-				"history": []
-			}
-		},
-		{
-			"condition": "The trails need more time to dry out.",
-			"id": "west-creek",
-			"location": "98Q4+68 Parma, Ohio",
-			"name": "West Creek - Mountain Bike Trails",
-			"source": {
-				"name": "Cleveland Metroparks",
-				"url": "https://www.clevelandmetroparks.com/parks/visit/activities/mountain-biking/trail-status"
-			},
-			"status": "closed",
-			"timestamp": 1795874100000,
-			"updatedAt": "Nov 28, 08:55 AM",
-			"stale": false,
-			"weather": {
-				"condition": "skc",
-				"date": "2026-11-29",
-				"description": "Clear",
-				"isDay": false,
-				"precipitationChance": 0,
-				"temperature": 39,
-				"periods": [
+				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.3881&lon=-81.6942",
+				"history": [
 					{
-						"condition": "sct",
-						"date": "2026-11-29",
-						"description": "Partly Cloudy",
-						"isDay": false,
-						"precipitationChance": 1,
-						"temperature": 36,
-						"name": "Tonight"
+						"condition": "snow",
+						"date": "2026-11-26",
+						"description": "Light snow",
+						"high": 42,
+						"low": 38,
+						"precipitation": 1.4
+					},
+					{
+						"condition": "snow",
+						"date": "2026-11-27",
+						"description": "Light snow",
+						"high": 40,
+						"low": 36,
+						"precipitation": 0.27
 					},
 					{
 						"condition": "ovc",
-						"date": "2026-11-29",
-						"description": "Cloudy then Light Rain",
-						"isDay": true,
-						"precipitationChance": 98,
-						"temperature": 50,
-						"name": "Sunday"
-					},
-					{
-						"condition": "rain",
-						"date": "2026-11-29",
-						"description": "Light Rain",
-						"isDay": false,
-						"precipitationChance": 100,
-						"temperature": 38,
-						"name": "Sunday Night"
-					},
-					{
-						"condition": "rain_showers",
-						"date": "2026-11-30",
-						"description": "Chance Rain Showers",
-						"isDay": true,
-						"precipitationChance": 53,
-						"temperature": 40,
-						"name": "Monday"
-					},
-					{
-						"condition": "bkn",
-						"date": "2026-11-30",
-						"description": "Mostly Cloudy",
-						"isDay": false,
-						"precipitationChance": 4,
-						"temperature": 30,
-						"name": "Monday Night"
-					},
-					{
-						"condition": "bkn",
-						"date": "2026-12-01",
-						"description": "Partly Sunny",
-						"isDay": true,
-						"precipitationChance": 0,
-						"temperature": 42,
-						"name": "Tuesday"
-					},
-					{
-						"condition": "bkn",
-						"date": "2026-12-01",
-						"description": "Mostly Cloudy",
-						"isDay": false,
-						"precipitationChance": 0,
-						"temperature": 32,
-						"name": "Tuesday Night"
-					},
-					{
-						"condition": "sct",
-						"date": "2026-12-02",
-						"description": "Mostly Sunny",
-						"isDay": true,
-						"precipitationChance": 0,
-						"temperature": 51,
-						"name": "Wednesday"
-					},
-					{
-						"condition": "bkn",
-						"date": "2026-12-02",
-						"description": "Mostly Cloudy",
-						"isDay": false,
-						"precipitationChance": 0,
-						"temperature": 42,
-						"name": "Wednesday Night"
-					},
-					{
-						"condition": "bkn",
-						"date": "2026-12-03",
-						"description": "Partly Sunny",
-						"isDay": true,
-						"precipitationChance": 2,
-						"temperature": 57,
-						"name": "Thursday"
-					},
-					{
-						"condition": "rain",
-						"date": "2026-12-03",
-						"description": "Slight Chance Light Rain",
-						"isDay": false,
-						"precipitationChance": 19,
-						"temperature": 46,
-						"name": "Thursday Night"
+						"date": "2026-11-28",
+						"description": "Overcast",
+						"high": 44,
+						"low": 35,
+						"precipitation": 0
 					}
-				],
-				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.3881&lon=-81.6942",
-				"history": []
+				]
 			}
 		},
 		{
@@ -1023,47 +1151,38 @@
 			"updatedAt": "Nov 19, 11:56 AM",
 			"stale": true,
 			"weather": {
-				"condition": "few",
+				"condition": "ovc",
 				"date": "2026-11-29",
-				"description": "Mostly Clear",
-				"isDay": false,
-				"precipitationChance": 0,
-				"temperature": 34,
+				"description": "Cloudy",
+				"isDay": true,
+				"precipitationChance": 8,
+				"temperature": 38,
 				"periods": [
 					{
-						"condition": "few",
+						"condition": "ovc",
 						"date": "2026-11-29",
-						"description": "Mostly Clear",
-						"isDay": false,
-						"precipitationChance": 0,
-						"temperature": 32,
-						"name": "Tonight"
-					},
-					{
-						"condition": "bkn",
-						"date": "2026-11-29",
-						"description": "Mostly Cloudy then Light Rain",
+						"description": "Cloudy then Light Rain",
 						"isDay": true,
-						"precipitationChance": 97,
-						"temperature": 51,
-						"name": "Sunday"
+						"precipitationChance": 88,
+						"temperature": 47,
+						"name": "Today"
 					},
 					{
 						"condition": "rain",
 						"date": "2026-11-29",
 						"description": "Light Rain",
 						"isDay": false,
-						"precipitationChance": 99,
-						"temperature": 37,
-						"name": "Sunday Night"
+						"precipitationChance": 100,
+						"temperature": 36,
+						"name": "Tonight"
 					},
 					{
-						"condition": "rain_showers",
+						"condition": "rain",
 						"date": "2026-11-30",
-						"description": "Chance Rain Showers",
+						"description": "Chance Light Rain then Mostly Cloudy",
 						"isDay": true,
-						"precipitationChance": 54,
-						"temperature": 40,
+						"precipitationChance": 33,
+						"temperature": 42,
 						"name": "Monday"
 					},
 					{
@@ -1071,7 +1190,7 @@
 						"date": "2026-11-30",
 						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 3,
+						"precipitationChance": 6,
 						"temperature": 25,
 						"name": "Monday Night"
 					},
@@ -1081,16 +1200,16 @@
 						"description": "Partly Sunny",
 						"isDay": true,
 						"precipitationChance": 0,
-						"temperature": 42,
+						"temperature": 43,
 						"name": "Tuesday"
 					},
 					{
-						"condition": "bkn",
+						"condition": "sct",
 						"date": "2026-12-01",
-						"description": "Mostly Cloudy",
+						"description": "Partly Cloudy",
 						"isDay": false,
 						"precipitationChance": 0,
-						"temperature": 27,
+						"temperature": 26,
 						"name": "Tuesday Night"
 					},
 					{
@@ -1099,7 +1218,7 @@
 						"description": "Mostly Sunny",
 						"isDay": true,
 						"precipitationChance": 0,
-						"temperature": 51,
+						"temperature": 52,
 						"name": "Wednesday"
 					},
 					{
@@ -1116,22 +1235,47 @@
 						"date": "2026-12-03",
 						"description": "Partly Sunny",
 						"isDay": true,
-						"precipitationChance": 2,
-						"temperature": 58,
+						"precipitationChance": 1,
+						"temperature": 57,
 						"name": "Thursday"
 					},
 					{
-						"condition": "rain",
+						"condition": "bkn",
 						"date": "2026-12-03",
-						"description": "Slight Chance Light Rain",
+						"description": "Mostly Cloudy then Slight Chance Light Rain",
 						"isDay": false,
-						"precipitationChance": 18,
-						"temperature": 42,
+						"precipitationChance": 22,
+						"temperature": 41,
 						"name": "Thursday Night"
 					}
 				],
 				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.1512&lon=-81.5507",
-				"history": []
+				"history": [
+					{
+						"condition": "rain",
+						"date": "2026-11-26",
+						"description": "Heavy rain",
+						"high": 42,
+						"low": 38,
+						"precipitation": 1.08
+					},
+					{
+						"condition": "snow",
+						"date": "2026-11-27",
+						"description": "Light snow",
+						"high": 40,
+						"low": 35,
+						"precipitation": 0.35
+					},
+					{
+						"condition": "rain",
+						"date": "2026-11-28",
+						"description": "Light drizzle",
+						"high": 45,
+						"low": 35,
+						"precipitation": 0.02
+					}
+				]
 			}
 		},
 		{
@@ -1144,51 +1288,42 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=105"
 			},
 			"status": "open",
-			"timestamp": 1790747053255,
-			"updatedAt": "2 months ago",
+			"timestamp": 1788186018603,
+			"updatedAt": "3 months ago",
 			"stale": true,
 			"weather": {
-				"condition": "few",
+				"condition": "ovc",
 				"date": "2026-11-29",
-				"description": "Mostly Clear",
-				"isDay": false,
-				"precipitationChance": 0,
-				"temperature": 36,
+				"description": "Cloudy",
+				"isDay": true,
+				"precipitationChance": 7,
+				"temperature": 38,
 				"periods": [
-					{
-						"condition": "few",
-						"date": "2026-11-29",
-						"description": "Mostly Clear",
-						"isDay": false,
-						"precipitationChance": 0,
-						"temperature": 34,
-						"name": "Tonight"
-					},
 					{
 						"condition": "ovc",
 						"date": "2026-11-29",
 						"description": "Cloudy then Light Rain",
 						"isDay": true,
-						"precipitationChance": 98,
-						"temperature": 50,
-						"name": "Sunday"
+						"precipitationChance": 89,
+						"temperature": 47,
+						"name": "Today"
 					},
 					{
 						"condition": "rain",
 						"date": "2026-11-29",
 						"description": "Light Rain",
 						"isDay": false,
-						"precipitationChance": 99,
-						"temperature": 38,
-						"name": "Sunday Night"
+						"precipitationChance": 100,
+						"temperature": 37,
+						"name": "Tonight"
 					},
 					{
-						"condition": "rain_showers",
+						"condition": "rain",
 						"date": "2026-11-30",
-						"description": "Chance Rain Showers",
+						"description": "Chance Light Rain then Mostly Cloudy",
 						"isDay": true,
-						"precipitationChance": 50,
-						"temperature": 40,
+						"precipitationChance": 25,
+						"temperature": 41,
 						"name": "Monday"
 					},
 					{
@@ -1196,8 +1331,8 @@
 						"date": "2026-11-30",
 						"description": "Partly Cloudy",
 						"isDay": false,
-						"precipitationChance": 3,
-						"temperature": 27,
+						"precipitationChance": 4,
+						"temperature": 26,
 						"name": "Monday Night"
 					},
 					{
@@ -1206,16 +1341,16 @@
 						"description": "Partly Sunny",
 						"isDay": true,
 						"precipitationChance": 0,
-						"temperature": 42,
+						"temperature": 43,
 						"name": "Tuesday"
 					},
 					{
-						"condition": "bkn",
+						"condition": "sct",
 						"date": "2026-12-01",
-						"description": "Mostly Cloudy",
+						"description": "Partly Cloudy",
 						"isDay": false,
 						"precipitationChance": 0,
-						"temperature": 29,
+						"temperature": 28,
 						"name": "Tuesday Night"
 					},
 					{
@@ -1224,13 +1359,13 @@
 						"description": "Mostly Sunny",
 						"isDay": true,
 						"precipitationChance": 0,
-						"temperature": 51,
+						"temperature": 52,
 						"name": "Wednesday"
 					},
 					{
-						"condition": "sct",
+						"condition": "bkn",
 						"date": "2026-12-02",
-						"description": "Partly Cloudy",
+						"description": "Mostly Cloudy",
 						"isDay": false,
 						"precipitationChance": 0,
 						"temperature": 38,
@@ -1246,17 +1381,42 @@
 						"name": "Thursday"
 					},
 					{
-						"condition": "rain",
+						"condition": "bkn",
 						"date": "2026-12-03",
-						"description": "Slight Chance Light Rain",
+						"description": "Mostly Cloudy then Chance Light Rain",
 						"isDay": false,
-						"precipitationChance": 19,
-						"temperature": 43,
+						"precipitationChance": 25,
+						"temperature": 42,
 						"name": "Thursday Night"
 					}
 				],
 				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.1181&lon=-81.8129",
-				"history": []
+				"history": [
+					{
+						"condition": "rain",
+						"date": "2026-11-26",
+						"description": "Heavy rain",
+						"high": 42,
+						"low": 38,
+						"precipitation": 1.09
+					},
+					{
+						"condition": "snow",
+						"date": "2026-11-27",
+						"description": "Snow",
+						"high": 40,
+						"low": 35,
+						"precipitation": 0.46
+					},
+					{
+						"condition": "rain",
+						"date": "2026-11-28",
+						"description": "Light drizzle",
+						"high": 45,
+						"low": 34,
+						"precipitation": 0.02
+					}
+				]
 			}
 		},
 		{
@@ -1269,34 +1429,25 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=109"
 			},
 			"status": "open",
-			"timestamp": 1795902253254,
-			"updatedAt": "8 hours ago",
+			"timestamp": 1795900818602,
+			"updatedAt": "17 hours ago",
 			"stale": false,
 			"weather": {
-				"condition": "sct",
+				"condition": "bkn",
 				"date": "2026-11-29",
-				"description": "Partly Cloudy",
-				"isDay": false,
-				"precipitationChance": 0,
-				"temperature": 36,
+				"description": "Mostly Cloudy",
+				"isDay": true,
+				"precipitationChance": 4,
+				"temperature": 38,
 				"periods": [
 					{
-						"condition": "sct",
+						"condition": "ovc",
 						"date": "2026-11-29",
-						"description": "Partly Cloudy",
-						"isDay": false,
-						"precipitationChance": 0,
-						"temperature": 33,
-						"name": "Overnight"
-					},
-					{
-						"condition": "bkn",
-						"date": "2026-11-29",
-						"description": "Mostly Cloudy then Light Rain",
+						"description": "Cloudy then Light Rain",
 						"isDay": true,
 						"precipitationChance": 80,
 						"temperature": 51,
-						"name": "Sunday"
+						"name": "Today"
 					},
 					{
 						"condition": "rain",
@@ -1305,7 +1456,7 @@
 						"isDay": false,
 						"precipitationChance": 100,
 						"temperature": 39,
-						"name": "Sunday Night"
+						"name": "Tonight"
 					},
 					{
 						"condition": "rain",
@@ -1331,6 +1482,147 @@
 						"description": "Mostly Sunny",
 						"isDay": true,
 						"precipitationChance": 0,
+						"temperature": 44,
+						"name": "Tuesday"
+					},
+					{
+						"condition": "sct",
+						"date": "2026-12-01",
+						"description": "Partly Cloudy",
+						"isDay": false,
+						"precipitationChance": 0,
+						"temperature": 28,
+						"name": "Tuesday Night"
+					},
+					{
+						"condition": "sct",
+						"date": "2026-12-02",
+						"description": "Mostly Sunny",
+						"isDay": true,
+						"precipitationChance": 0,
+						"temperature": 52,
+						"name": "Wednesday"
+					},
+					{
+						"condition": "sct",
+						"date": "2026-12-02",
+						"description": "Partly Cloudy",
+						"isDay": false,
+						"precipitationChance": 0,
+						"temperature": 38,
+						"name": "Wednesday Night"
+					},
+					{
+						"condition": "bkn",
+						"date": "2026-12-03",
+						"description": "Partly Sunny",
+						"isDay": true,
+						"precipitationChance": 1,
+						"temperature": 57,
+						"name": "Thursday"
+					},
+					{
+						"condition": "bkn",
+						"date": "2026-12-03",
+						"description": "Mostly Cloudy then Slight Chance Light Rain",
+						"isDay": false,
+						"precipitationChance": 22,
+						"temperature": 42,
+						"name": "Thursday Night"
+					}
+				],
+				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=40.5463&lon=-81.3999",
+				"history": [
+					{
+						"condition": "rain",
+						"date": "2026-11-26",
+						"description": "Heavy rain",
+						"high": 42,
+						"low": 38,
+						"precipitation": 1.03
+					},
+					{
+						"condition": "snow",
+						"date": "2026-11-27",
+						"description": "Snow",
+						"high": 42,
+						"low": 33,
+						"precipitation": 0.43
+					},
+					{
+						"condition": "snow",
+						"date": "2026-11-28",
+						"description": "Light snow",
+						"high": 44,
+						"low": 35,
+						"precipitation": 0.06
+					}
+				]
+			}
+		},
+		{
+			"condition": "See CAMBA Trailmate for current conditions.",
+			"id": "west-branch",
+			"location": "4VJ5+V4 Ravenna, Ohio",
+			"name": "West Branch",
+			"source": {
+				"name": "CAMBA Trailmate",
+				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=115"
+			},
+			"status": "closed",
+			"timestamp": 1795886418602,
+			"updatedAt": "21 hours ago",
+			"stale": false,
+			"weather": {
+				"condition": "ovc",
+				"date": "2026-11-29",
+				"description": "Cloudy",
+				"isDay": true,
+				"precipitationChance": 6,
+				"temperature": 37,
+				"periods": [
+					{
+						"condition": "ovc",
+						"date": "2026-11-29",
+						"description": "Cloudy then Light Rain",
+						"isDay": true,
+						"precipitationChance": 84,
+						"temperature": 46,
+						"name": "Today"
+					},
+					{
+						"condition": "rain",
+						"date": "2026-11-29",
+						"description": "Light Rain",
+						"isDay": false,
+						"precipitationChance": 100,
+						"temperature": 38,
+						"name": "Tonight"
+					},
+					{
+						"condition": "rain",
+						"date": "2026-11-30",
+						"description": "Chance Light Rain",
+						"isDay": true,
+						"precipitationChance": 42,
+						"temperature": 42,
+						"name": "Monday"
+					},
+					{
+						"condition": "bkn",
+						"date": "2026-11-30",
+						"description": "Mostly Cloudy",
+						"isDay": false,
+						"precipitationChance": 5,
+						"temperature": 27,
+						"name": "Monday Night"
+					},
+					{
+						"condition": "bkn",
+						"date": "2026-12-01",
+						"description": "Partly Sunny",
+						"isDay": true,
+						"precipitationChance": 0,
 						"temperature": 43,
 						"name": "Tuesday"
 					},
@@ -1340,7 +1632,7 @@
 						"description": "Partly Cloudy",
 						"isDay": false,
 						"precipitationChance": 0,
-						"temperature": 29,
+						"temperature": 27,
 						"name": "Tuesday Night"
 					},
 					{
@@ -1353,9 +1645,432 @@
 						"name": "Wednesday"
 					},
 					{
+						"condition": "bkn",
+						"date": "2026-12-02",
+						"description": "Mostly Cloudy",
+						"isDay": false,
+						"precipitationChance": 0,
+						"temperature": 37,
+						"name": "Wednesday Night"
+					},
+					{
+						"condition": "bkn",
+						"date": "2026-12-03",
+						"description": "Partly Sunny",
+						"isDay": true,
+						"precipitationChance": 1,
+						"temperature": 56,
+						"name": "Thursday"
+					},
+					{
+						"condition": "bkn",
+						"date": "2026-12-03",
+						"description": "Mostly Cloudy then Slight Chance Light Rain",
+						"isDay": false,
+						"precipitationChance": 20,
+						"temperature": 41,
+						"name": "Thursday Night"
+					}
+				],
+				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.1322&lon=-81.1422",
+				"history": [
+					{
+						"condition": "rain",
+						"date": "2026-11-26",
+						"description": "Rain",
+						"high": 41,
+						"low": 38,
+						"precipitation": 1.12
+					},
+					{
+						"condition": "snow",
+						"date": "2026-11-27",
+						"description": "Snow",
+						"high": 40,
+						"low": 35,
+						"precipitation": 0.36
+					},
+					{
+						"condition": "ovc",
+						"date": "2026-11-28",
+						"description": "Overcast",
+						"high": 45,
+						"low": 36,
+						"precipitation": 0
+					}
+				]
+			}
+		},
+		{
+			"condition": "See CAMBA Trailmate for current conditions.",
+			"id": "big-creek",
+			"location": "JQ9V+89 Chardon, Ohio",
+			"name": "Big Creek",
+			"source": {
+				"name": "CAMBA Trailmate",
+				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=117"
+			},
+			"status": "closed",
+			"timestamp": 1795886418602,
+			"updatedAt": "21 hours ago",
+			"stale": false,
+			"weather": {
+				"condition": "ovc",
+				"date": "2026-11-29",
+				"description": "Cloudy",
+				"isDay": true,
+				"precipitationChance": 7,
+				"temperature": 37,
+				"periods": [
+					{
+						"condition": "rain",
+						"date": "2026-11-29",
+						"description": "Light Rain",
+						"isDay": true,
+						"precipitationChance": 91,
+						"temperature": 46,
+						"name": "Today"
+					},
+					{
+						"condition": "rain",
+						"date": "2026-11-29",
+						"description": "Light Rain",
+						"isDay": false,
+						"precipitationChance": 100,
+						"temperature": 38,
+						"name": "Tonight"
+					},
+					{
+						"condition": "rain",
+						"date": "2026-11-30",
+						"description": "Chance Light Rain",
+						"isDay": true,
+						"precipitationChance": 39,
+						"temperature": 41,
+						"name": "Monday"
+					},
+					{
+						"condition": "bkn",
+						"date": "2026-11-30",
+						"description": "Mostly Cloudy",
+						"isDay": false,
+						"precipitationChance": 13,
+						"temperature": 30,
+						"name": "Monday Night"
+					},
+					{
+						"condition": "bkn",
+						"date": "2026-12-01",
+						"description": "Partly Sunny",
+						"isDay": true,
+						"precipitationChance": 5,
+						"temperature": 42,
+						"name": "Tuesday"
+					},
+					{
+						"condition": "bkn",
+						"date": "2026-12-01",
+						"description": "Mostly Cloudy",
+						"isDay": false,
+						"precipitationChance": 0,
+						"temperature": 30,
+						"name": "Tuesday Night"
+					},
+					{
 						"condition": "sct",
 						"date": "2026-12-02",
+						"description": "Mostly Sunny",
+						"isDay": true,
+						"precipitationChance": 0,
+						"temperature": 51,
+						"name": "Wednesday"
+					},
+					{
+						"condition": "bkn",
+						"date": "2026-12-02",
+						"description": "Mostly Cloudy",
+						"isDay": false,
+						"precipitationChance": 0,
+						"temperature": 40,
+						"name": "Wednesday Night"
+					},
+					{
+						"condition": "bkn",
+						"date": "2026-12-03",
+						"description": "Partly Sunny",
+						"isDay": true,
+						"precipitationChance": 2,
+						"temperature": 56,
+						"name": "Thursday"
+					},
+					{
+						"condition": "bkn",
+						"date": "2026-12-03",
+						"description": "Mostly Cloudy then Slight Chance Light Rain",
+						"isDay": false,
+						"precipitationChance": 20,
+						"temperature": 43,
+						"name": "Thursday Night"
+					}
+				],
+				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.6183&lon=-81.2066",
+				"history": [
+					{
+						"condition": "snow",
+						"date": "2026-11-26",
+						"description": "Snow",
+						"high": 40,
+						"low": 37,
+						"precipitation": 1.87
+					},
+					{
+						"condition": "snow",
+						"date": "2026-11-27",
+						"description": "Snow",
+						"high": 39,
+						"low": 35,
+						"precipitation": 0.27
+					},
+					{
+						"condition": "rain",
+						"date": "2026-11-28",
+						"description": "Drizzle",
+						"high": 43,
+						"low": 38,
+						"precipitation": 0.04
+					}
+				]
+			}
+		},
+		{
+			"condition": "See CAMBA Trailmate for current conditions.",
+			"id": "quail-hollow",
+			"location": "XMGQ+PR Hartville, Ohio",
+			"name": "Quail Hollow",
+			"source": {
+				"name": "CAMBA Trailmate",
+				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=116"
+			},
+			"status": "open",
+			"timestamp": 1795879218602,
+			"updatedAt": "23 hours ago",
+			"stale": false,
+			"weather": {
+				"condition": "bkn",
+				"date": "2026-11-29",
+				"description": "Mostly Cloudy",
+				"isDay": true,
+				"precipitationChance": 6,
+				"temperature": 38,
+				"periods": [
+					{
+						"condition": "ovc",
+						"date": "2026-11-29",
+						"description": "Cloudy then Light Rain",
+						"isDay": true,
+						"precipitationChance": 84,
+						"temperature": 46,
+						"name": "Today"
+					},
+					{
+						"condition": "rain",
+						"date": "2026-11-29",
+						"description": "Light Rain",
+						"isDay": false,
+						"precipitationChance": 100,
+						"temperature": 38,
+						"name": "Tonight"
+					},
+					{
+						"condition": "rain",
+						"date": "2026-11-30",
+						"description": "Chance Light Rain",
+						"isDay": true,
+						"precipitationChance": 38,
+						"temperature": 42,
+						"name": "Monday"
+					},
+					{
+						"condition": "sct",
+						"date": "2026-11-30",
 						"description": "Partly Cloudy",
+						"isDay": false,
+						"precipitationChance": 3,
+						"temperature": 27,
+						"name": "Monday Night"
+					},
+					{
+						"condition": "bkn",
+						"date": "2026-12-01",
+						"description": "Partly Sunny",
+						"isDay": true,
+						"precipitationChance": 0,
+						"temperature": 42,
+						"name": "Tuesday"
+					},
+					{
+						"condition": "sct",
+						"date": "2026-12-01",
+						"description": "Partly Cloudy",
+						"isDay": false,
+						"precipitationChance": 0,
+						"temperature": 28,
+						"name": "Tuesday Night"
+					},
+					{
+						"condition": "sct",
+						"date": "2026-12-02",
+						"description": "Mostly Sunny",
+						"isDay": true,
+						"precipitationChance": 0,
+						"temperature": 51,
+						"name": "Wednesday"
+					},
+					{
+						"condition": "bkn",
+						"date": "2026-12-02",
+						"description": "Mostly Cloudy",
+						"isDay": false,
+						"precipitationChance": 0,
+						"temperature": 38,
+						"name": "Wednesday Night"
+					},
+					{
+						"condition": "bkn",
+						"date": "2026-12-03",
+						"description": "Partly Sunny",
+						"isDay": true,
+						"precipitationChance": 1,
+						"temperature": 56,
+						"name": "Thursday"
+					},
+					{
+						"condition": "bkn",
+						"date": "2026-12-03",
+						"description": "Mostly Cloudy then Slight Chance Light Rain",
+						"isDay": false,
+						"precipitationChance": 21,
+						"temperature": 42,
+						"name": "Thursday Night"
+					}
+				],
+				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=40.9768&lon=-81.3104",
+				"history": [
+					{
+						"condition": "rain",
+						"date": "2026-11-26",
+						"description": "Rain",
+						"high": 41,
+						"low": 38,
+						"precipitation": 1
+					},
+					{
+						"condition": "snow",
+						"date": "2026-11-27",
+						"description": "Snow",
+						"high": 40,
+						"low": 33,
+						"precipitation": 0.4
+					},
+					{
+						"condition": "snow",
+						"date": "2026-11-28",
+						"description": "Light snow",
+						"high": 44,
+						"low": 34,
+						"precipitation": 0.03
+					}
+				]
+			}
+		},
+		{
+			"condition": "We got a lot of rain! The trail will continue to be closed November 30th-December 6th for deer gun season.",
+			"id": "lake-milton",
+			"location": "324M+H2 Lake Milton, Ohio",
+			"name": "Lake Milton",
+			"source": {
+				"name": "CAMBA Trailmate",
+				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=112"
+			},
+			"status": "closed",
+			"timestamp": 1795872018602,
+			"updatedAt": "25 hours ago",
+			"stale": false,
+			"weather": {
+				"condition": "ovc",
+				"date": "2026-11-29",
+				"description": "Cloudy",
+				"isDay": true,
+				"precipitationChance": 5,
+				"temperature": 37,
+				"periods": [
+					{
+						"condition": "ovc",
+						"date": "2026-11-29",
+						"description": "Cloudy then Light Rain",
+						"isDay": true,
+						"precipitationChance": 80,
+						"temperature": 47,
+						"name": "Today"
+					},
+					{
+						"condition": "rain",
+						"date": "2026-11-29",
+						"description": "Light Rain",
+						"isDay": false,
+						"precipitationChance": 100,
+						"temperature": 38,
+						"name": "Tonight"
+					},
+					{
+						"condition": "rain",
+						"date": "2026-11-30",
+						"description": "Chance Light Rain",
+						"isDay": true,
+						"precipitationChance": 47,
+						"temperature": 44,
+						"name": "Monday"
+					},
+					{
+						"condition": "bkn",
+						"date": "2026-11-30",
+						"description": "Mostly Cloudy",
+						"isDay": false,
+						"precipitationChance": 4,
+						"temperature": 26,
+						"name": "Monday Night"
+					},
+					{
+						"condition": "bkn",
+						"date": "2026-12-01",
+						"description": "Partly Sunny",
+						"isDay": true,
+						"precipitationChance": 0,
+						"temperature": 44,
+						"name": "Tuesday"
+					},
+					{
+						"condition": "sct",
+						"date": "2026-12-01",
+						"description": "Partly Cloudy",
+						"isDay": false,
+						"precipitationChance": 0,
+						"temperature": 26,
+						"name": "Tuesday Night"
+					},
+					{
+						"condition": "sct",
+						"date": "2026-12-02",
+						"description": "Mostly Sunny",
+						"isDay": true,
+						"precipitationChance": 0,
+						"temperature": 52,
+						"name": "Wednesday"
+					},
+					{
+						"condition": "bkn",
+						"date": "2026-12-02",
+						"description": "Mostly Cloudy",
 						"isDay": false,
 						"precipitationChance": 0,
 						"temperature": 37,
@@ -1375,513 +2090,38 @@
 						"date": "2026-12-03",
 						"description": "Mostly Cloudy then Slight Chance Light Rain",
 						"isDay": false,
-						"precipitationChance": 15,
-						"temperature": 42,
-						"name": "Thursday Night"
-					}
-				],
-				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=40.5463&lon=-81.3999",
-				"history": []
-			}
-		},
-		{
-			"condition": "See CAMBA Trailmate for current conditions.",
-			"id": "west-branch",
-			"location": "4VJ5+V4 Ravenna, Ohio",
-			"name": "West Branch",
-			"source": {
-				"name": "CAMBA Trailmate",
-				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=115"
-			},
-			"status": "closed",
-			"timestamp": 1795887853254,
-			"updatedAt": "12 hours ago",
-			"stale": false,
-			"weather": {
-				"condition": "few",
-				"date": "2026-11-29",
-				"description": "Mostly Clear",
-				"isDay": false,
-				"precipitationChance": 0,
-				"temperature": 35,
-				"periods": [
-					{
-						"condition": "few",
-						"date": "2026-11-29",
-						"description": "Mostly Clear",
-						"isDay": false,
-						"precipitationChance": 0,
-						"temperature": 33,
-						"name": "Tonight"
-					},
-					{
-						"condition": "bkn",
-						"date": "2026-11-29",
-						"description": "Mostly Cloudy then Light Rain",
-						"isDay": true,
-						"precipitationChance": 90,
-						"temperature": 50,
-						"name": "Sunday"
-					},
-					{
-						"condition": "rain",
-						"date": "2026-11-29",
-						"description": "Light Rain",
-						"isDay": false,
-						"precipitationChance": 100,
-						"temperature": 39,
-						"name": "Sunday Night"
-					},
-					{
-						"condition": "rain_showers",
-						"date": "2026-11-30",
-						"description": "Rain Showers Likely",
-						"isDay": true,
-						"precipitationChance": 56,
-						"temperature": 40,
-						"name": "Monday"
-					},
-					{
-						"condition": "bkn",
-						"date": "2026-11-30",
-						"description": "Mostly Cloudy",
-						"isDay": false,
-						"precipitationChance": 2,
-						"temperature": 26,
-						"name": "Monday Night"
-					},
-					{
-						"condition": "bkn",
-						"date": "2026-12-01",
-						"description": "Partly Sunny",
-						"isDay": true,
-						"precipitationChance": 0,
-						"temperature": 42,
-						"name": "Tuesday"
-					},
-					{
-						"condition": "bkn",
-						"date": "2026-12-01",
-						"description": "Mostly Cloudy",
-						"isDay": false,
-						"precipitationChance": 0,
-						"temperature": 28,
-						"name": "Tuesday Night"
-					},
-					{
-						"condition": "sct",
-						"date": "2026-12-02",
-						"description": "Mostly Sunny",
-						"isDay": true,
-						"precipitationChance": 0,
-						"temperature": 50,
-						"name": "Wednesday"
-					},
-					{
-						"condition": "bkn",
-						"date": "2026-12-02",
-						"description": "Mostly Cloudy",
-						"isDay": false,
-						"precipitationChance": 0,
-						"temperature": 37,
-						"name": "Wednesday Night"
-					},
-					{
-						"condition": "bkn",
-						"date": "2026-12-03",
-						"description": "Partly Sunny",
-						"isDay": true,
-						"precipitationChance": 2,
-						"temperature": 57,
-						"name": "Thursday"
-					},
-					{
-						"condition": "rain",
-						"date": "2026-12-03",
-						"description": "Slight Chance Light Rain",
-						"isDay": false,
-						"precipitationChance": 16,
-						"temperature": 42,
-						"name": "Thursday Night"
-					}
-				],
-				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.1322&lon=-81.1422",
-				"history": []
-			}
-		},
-		{
-			"condition": "See CAMBA Trailmate for current conditions.",
-			"id": "big-creek",
-			"location": "JQ9V+89 Chardon, Ohio",
-			"name": "Big Creek",
-			"source": {
-				"name": "CAMBA Trailmate",
-				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=117"
-			},
-			"status": "closed",
-			"timestamp": 1795887853254,
-			"updatedAt": "12 hours ago",
-			"stale": false,
-			"weather": {
-				"condition": "few",
-				"date": "2026-11-29",
-				"description": "Mostly Clear",
-				"isDay": false,
-				"precipitationChance": 0,
-				"temperature": 38,
-				"periods": [
-					{
-						"condition": "few",
-						"date": "2026-11-29",
-						"description": "Mostly Clear",
-						"isDay": false,
-						"precipitationChance": 1,
-						"temperature": 36,
-						"name": "Tonight"
-					},
-					{
-						"condition": "rain",
-						"date": "2026-11-29",
-						"description": "Light Rain",
-						"isDay": true,
-						"precipitationChance": 97,
-						"temperature": 50,
-						"name": "Sunday"
-					},
-					{
-						"condition": "rain",
-						"date": "2026-11-29",
-						"description": "Light Rain",
-						"isDay": false,
-						"precipitationChance": 100,
-						"temperature": 37,
-						"name": "Sunday Night"
-					},
-					{
-						"condition": "rain_showers",
-						"date": "2026-11-30",
-						"description": "Rain Showers Likely",
-						"isDay": true,
-						"precipitationChance": 61,
-						"temperature": 40,
-						"name": "Monday"
-					},
-					{
-						"condition": "bkn",
-						"date": "2026-11-30",
-						"description": "Mostly Cloudy",
-						"isDay": false,
-						"precipitationChance": 5,
-						"temperature": 31,
-						"name": "Monday Night"
-					},
-					{
-						"condition": "bkn",
-						"date": "2026-12-01",
-						"description": "Partly Sunny",
-						"isDay": true,
-						"precipitationChance": 3,
-						"temperature": 42,
-						"name": "Tuesday"
-					},
-					{
-						"condition": "bkn",
-						"date": "2026-12-01",
-						"description": "Mostly Cloudy",
-						"isDay": false,
-						"precipitationChance": 0,
-						"temperature": 31,
-						"name": "Tuesday Night"
-					},
-					{
-						"condition": "sct",
-						"date": "2026-12-02",
-						"description": "Mostly Sunny",
-						"isDay": true,
-						"precipitationChance": 0,
-						"temperature": 50,
-						"name": "Wednesday"
-					},
-					{
-						"condition": "bkn",
-						"date": "2026-12-02",
-						"description": "Mostly Cloudy",
-						"isDay": false,
-						"precipitationChance": 0,
-						"temperature": 41,
-						"name": "Wednesday Night"
-					},
-					{
-						"condition": "bkn",
-						"date": "2026-12-03",
-						"description": "Partly Sunny",
-						"isDay": true,
-						"precipitationChance": 3,
-						"temperature": 56,
-						"name": "Thursday"
-					},
-					{
-						"condition": "rain",
-						"date": "2026-12-03",
-						"description": "Slight Chance Light Rain",
-						"isDay": false,
 						"precipitationChance": 19,
-						"temperature": 44,
-						"name": "Thursday Night"
-					}
-				],
-				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.6183&lon=-81.2066",
-				"history": []
-			}
-		},
-		{
-			"condition": "See CAMBA Trailmate for current conditions.",
-			"id": "quail-hollow",
-			"location": "XMGQ+PR Hartville, Ohio",
-			"name": "Quail Hollow",
-			"source": {
-				"name": "CAMBA Trailmate",
-				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=116"
-			},
-			"status": "open",
-			"timestamp": 1795880653254,
-			"updatedAt": "14 hours ago",
-			"stale": false,
-			"weather": {
-				"condition": "few",
-				"date": "2026-11-29",
-				"description": "Mostly Clear",
-				"isDay": false,
-				"precipitationChance": 0,
-				"temperature": 34,
-				"periods": [
-					{
-						"condition": "few",
-						"date": "2026-11-29",
-						"description": "Mostly Clear",
-						"isDay": false,
-						"precipitationChance": 0,
-						"temperature": 32,
-						"name": "Tonight"
-					},
-					{
-						"condition": "bkn",
-						"date": "2026-11-29",
-						"description": "Mostly Cloudy then Light Rain",
-						"isDay": true,
-						"precipitationChance": 93,
-						"temperature": 50,
-						"name": "Sunday"
-					},
-					{
-						"condition": "rain",
-						"date": "2026-11-29",
-						"description": "Light Rain",
-						"isDay": false,
-						"precipitationChance": 99,
-						"temperature": 39,
-						"name": "Sunday Night"
-					},
-					{
-						"condition": "rain_showers",
-						"date": "2026-11-30",
-						"description": "Chance Rain Showers",
-						"isDay": true,
-						"precipitationChance": 54,
-						"temperature": 40,
-						"name": "Monday"
-					},
-					{
-						"condition": "sct",
-						"date": "2026-11-30",
-						"description": "Partly Cloudy",
-						"isDay": false,
-						"precipitationChance": 2,
-						"temperature": 27,
-						"name": "Monday Night"
-					},
-					{
-						"condition": "sct",
-						"date": "2026-12-01",
-						"description": "Mostly Sunny",
-						"isDay": true,
-						"precipitationChance": 0,
-						"temperature": 42,
-						"name": "Tuesday"
-					},
-					{
-						"condition": "bkn",
-						"date": "2026-12-01",
-						"description": "Mostly Cloudy",
-						"isDay": false,
-						"precipitationChance": 0,
-						"temperature": 29,
-						"name": "Tuesday Night"
-					},
-					{
-						"condition": "sct",
-						"date": "2026-12-02",
-						"description": "Mostly Sunny",
-						"isDay": true,
-						"precipitationChance": 0,
-						"temperature": 50,
-						"name": "Wednesday"
-					},
-					{
-						"condition": "sct",
-						"date": "2026-12-02",
-						"description": "Partly Cloudy",
-						"isDay": false,
-						"precipitationChance": 0,
-						"temperature": 37,
-						"name": "Wednesday Night"
-					},
-					{
-						"condition": "bkn",
-						"date": "2026-12-03",
-						"description": "Partly Sunny",
-						"isDay": true,
-						"precipitationChance": 2,
-						"temperature": 56,
-						"name": "Thursday"
-					},
-					{
-						"condition": "rain",
-						"date": "2026-12-03",
-						"description": "Slight Chance Light Rain",
-						"isDay": false,
-						"precipitationChance": 16,
-						"temperature": 42,
-						"name": "Thursday Night"
-					}
-				],
-				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=40.9768&lon=-81.3104",
-				"history": []
-			}
-		},
-		{
-			"condition": "We got a lot of rain! The trail will continue to be closed November 30th-December 6th for deer gun season.",
-			"id": "lake-milton",
-			"location": "324M+H2 Lake Milton, Ohio",
-			"name": "Lake Milton",
-			"source": {
-				"name": "CAMBA Trailmate",
-				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=112"
-			},
-			"status": "closed",
-			"timestamp": 1795869853254,
-			"updatedAt": "17 hours ago",
-			"stale": false,
-			"weather": {
-				"condition": "few",
-				"date": "2026-11-29",
-				"description": "Mostly Clear",
-				"isDay": false,
-				"precipitationChance": 0,
-				"temperature": 35,
-				"periods": [
-					{
-						"condition": "few",
-						"date": "2026-11-29",
-						"description": "Mostly Clear",
-						"isDay": false,
-						"precipitationChance": 0,
-						"temperature": 32,
-						"name": "Tonight"
-					},
-					{
-						"condition": "bkn",
-						"date": "2026-11-29",
-						"description": "Mostly Cloudy then Light Rain",
-						"isDay": true,
-						"precipitationChance": 89,
-						"temperature": 52,
-						"name": "Sunday"
-					},
-					{
-						"condition": "rain",
-						"date": "2026-11-29",
-						"description": "Light Rain",
-						"isDay": false,
-						"precipitationChance": 100,
-						"temperature": 39,
-						"name": "Sunday Night"
-					},
-					{
-						"condition": "rain_showers",
-						"date": "2026-11-30",
-						"description": "Rain Showers Likely",
-						"isDay": true,
-						"precipitationChance": 58,
 						"temperature": 41,
-						"name": "Monday"
-					},
-					{
-						"condition": "bkn",
-						"date": "2026-11-30",
-						"description": "Mostly Cloudy",
-						"isDay": false,
-						"precipitationChance": 2,
-						"temperature": 26,
-						"name": "Monday Night"
-					},
-					{
-						"condition": "sct",
-						"date": "2026-12-01",
-						"description": "Mostly Sunny",
-						"isDay": true,
-						"precipitationChance": 0,
-						"temperature": 43,
-						"name": "Tuesday"
-					},
-					{
-						"condition": "bkn",
-						"date": "2026-12-01",
-						"description": "Mostly Cloudy",
-						"isDay": false,
-						"precipitationChance": 0,
-						"temperature": 27,
-						"name": "Tuesday Night"
-					},
-					{
-						"condition": "sct",
-						"date": "2026-12-02",
-						"description": "Mostly Sunny",
-						"isDay": true,
-						"precipitationChance": 0,
-						"temperature": 52,
-						"name": "Wednesday"
-					},
-					{
-						"condition": "bkn",
-						"date": "2026-12-02",
-						"description": "Mostly Cloudy",
-						"isDay": false,
-						"precipitationChance": 0,
-						"temperature": 37,
-						"name": "Wednesday Night"
-					},
-					{
-						"condition": "bkn",
-						"date": "2026-12-03",
-						"description": "Partly Sunny",
-						"isDay": true,
-						"precipitationChance": 2,
-						"temperature": 58,
-						"name": "Thursday"
-					},
-					{
-						"condition": "rain",
-						"date": "2026-12-03",
-						"description": "Slight Chance Light Rain",
-						"isDay": false,
-						"precipitationChance": 15,
-						"temperature": 42,
 						"name": "Thursday Night"
 					}
 				],
 				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.0564&lon=-80.9674",
-				"history": []
+				"history": [
+					{
+						"condition": "rain",
+						"date": "2026-11-26",
+						"description": "Heavy rain",
+						"high": 42,
+						"low": 39,
+						"precipitation": 1.36
+					},
+					{
+						"condition": "snow",
+						"date": "2026-11-27",
+						"description": "Snow",
+						"high": 41,
+						"low": 35,
+						"precipitation": 0.42
+					},
+					{
+						"condition": "rain",
+						"date": "2026-11-28",
+						"description": "Light drizzle",
+						"high": 45,
+						"low": 36,
+						"precipitation": 0.02
+					}
+				]
 			}
 		},
 		{
@@ -1894,51 +2134,42 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=106"
 			},
 			"status": "open",
-			"timestamp": 1795326253255,
-			"updatedAt": "7 days ago",
+			"timestamp": 1795270818603,
+			"updatedAt": "8 days ago",
 			"stale": true,
 			"weather": {
-				"condition": "sct",
+				"condition": "ovc",
 				"date": "2026-11-29",
-				"description": "Partly Cloudy",
-				"isDay": false,
-				"precipitationChance": 0,
-				"temperature": 37,
+				"description": "Cloudy",
+				"isDay": true,
+				"precipitationChance": 3,
+				"temperature": 38,
 				"periods": [
 					{
-						"condition": "sct",
+						"condition": "rain",
 						"date": "2026-11-29",
-						"description": "Partly Cloudy",
-						"isDay": false,
-						"precipitationChance": 0,
-						"temperature": 33,
-						"name": "Overnight"
-					},
-					{
-						"condition": "bkn",
-						"date": "2026-11-29",
-						"description": "Mostly Cloudy then Light Rain",
+						"description": "Light Rain",
 						"isDay": true,
-						"precipitationChance": 99,
-						"temperature": 51,
-						"name": "Sunday"
+						"precipitationChance": 86,
+						"temperature": 46,
+						"name": "Today"
 					},
 					{
 						"condition": "rain",
 						"date": "2026-11-29",
 						"description": "Light Rain",
 						"isDay": false,
-						"precipitationChance": 99,
-						"temperature": 37,
-						"name": "Sunday Night"
+						"precipitationChance": 100,
+						"temperature": 36,
+						"name": "Tonight"
 					},
 					{
-						"condition": "rain_showers",
+						"condition": "bkn",
 						"date": "2026-11-30",
-						"description": "Slight Chance Rain Showers then Mostly Cloudy",
+						"description": "Mostly Cloudy",
 						"isDay": true,
-						"precipitationChance": 21,
-						"temperature": 39,
+						"precipitationChance": 11,
+						"temperature": 42,
 						"name": "Monday"
 					},
 					{
@@ -1946,8 +2177,8 @@
 						"date": "2026-11-30",
 						"description": "Partly Cloudy",
 						"isDay": false,
-						"precipitationChance": 2,
-						"temperature": 26,
+						"precipitationChance": 0,
+						"temperature": 25,
 						"name": "Monday Night"
 					},
 					{
@@ -1956,7 +2187,7 @@
 						"description": "Mostly Sunny",
 						"isDay": true,
 						"precipitationChance": 0,
-						"temperature": 43,
+						"temperature": 44,
 						"name": "Tuesday"
 					},
 					{
@@ -1978,12 +2209,12 @@
 						"name": "Wednesday"
 					},
 					{
-						"condition": "sct",
+						"condition": "bkn",
 						"date": "2026-12-02",
-						"description": "Partly Cloudy",
+						"description": "Mostly Cloudy",
 						"isDay": false,
 						"precipitationChance": 0,
-						"temperature": 37,
+						"temperature": 38,
 						"name": "Wednesday Night"
 					},
 					{
@@ -1992,21 +2223,46 @@
 						"description": "Partly Sunny",
 						"isDay": true,
 						"precipitationChance": 1,
-						"temperature": 58,
+						"temperature": 57,
 						"name": "Thursday"
 					},
 					{
-						"condition": "rain",
+						"condition": "bkn",
 						"date": "2026-12-03",
-						"description": "Slight Chance Light Rain",
+						"description": "Mostly Cloudy then Chance Light Rain",
 						"isDay": false,
-						"precipitationChance": 20,
+						"precipitationChance": 29,
 						"temperature": 42,
 						"name": "Thursday Night"
 					}
 				],
 				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=40.6081&lon=-82.2581",
-				"history": []
+				"history": [
+					{
+						"condition": "rain",
+						"date": "2026-11-26",
+						"description": "Rain",
+						"high": 42,
+						"low": 37,
+						"precipitation": 1.32
+					},
+					{
+						"condition": "snow",
+						"date": "2026-11-27",
+						"description": "Light snow",
+						"high": 41,
+						"low": 34,
+						"precipitation": 0.29
+					},
+					{
+						"condition": "ovc",
+						"date": "2026-11-28",
+						"description": "Overcast",
+						"high": 46,
+						"low": 34,
+						"precipitation": 0
+					}
+				]
 			}
 		},
 		{
@@ -2019,34 +2275,25 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=110"
 			},
 			"status": "open",
-			"timestamp": 1794980653255,
+			"timestamp": 1795011618603,
 			"updatedAt": "11 days ago",
 			"stale": true,
 			"weather": {
-				"condition": "few",
+				"condition": "ovc",
 				"date": "2026-11-29",
-				"description": "Mostly Clear",
-				"isDay": false,
-				"precipitationChance": 0,
-				"temperature": 37,
+				"description": "Cloudy",
+				"isDay": true,
+				"precipitationChance": 6,
+				"temperature": 39,
 				"periods": [
 					{
-						"condition": "sct",
+						"condition": "rain",
 						"date": "2026-11-29",
-						"description": "Partly Cloudy",
-						"isDay": false,
-						"precipitationChance": 0,
-						"temperature": 35,
-						"name": "Tonight"
-					},
-					{
-						"condition": "ovc",
-						"date": "2026-11-29",
-						"description": "Cloudy then Light Rain",
+						"description": "Light Rain",
 						"isDay": true,
-						"precipitationChance": 99,
-						"temperature": 51,
-						"name": "Sunday"
+						"precipitationChance": 90,
+						"temperature": 47,
+						"name": "Today"
 					},
 					{
 						"condition": "rain",
@@ -2054,16 +2301,16 @@
 						"description": "Light Rain",
 						"isDay": false,
 						"precipitationChance": 100,
-						"temperature": 38,
-						"name": "Sunday Night"
+						"temperature": 36,
+						"name": "Tonight"
 					},
 					{
-						"condition": "rain_showers",
+						"condition": "rain",
 						"date": "2026-11-30",
-						"description": "Chance Rain Showers then Mostly Cloudy",
+						"description": "Slight Chance Light Rain then Mostly Cloudy",
 						"isDay": true,
-						"precipitationChance": 42,
-						"temperature": 39,
+						"precipitationChance": 15,
+						"temperature": 41,
 						"name": "Monday"
 					},
 					{
@@ -2071,8 +2318,8 @@
 						"date": "2026-11-30",
 						"description": "Partly Cloudy",
 						"isDay": false,
-						"precipitationChance": 4,
-						"temperature": 27,
+						"precipitationChance": 3,
+						"temperature": 26,
 						"name": "Monday Night"
 					},
 					{
@@ -2081,16 +2328,16 @@
 						"description": "Partly Sunny",
 						"isDay": true,
 						"precipitationChance": 0,
-						"temperature": 42,
+						"temperature": 43,
 						"name": "Tuesday"
 					},
 					{
-						"condition": "bkn",
+						"condition": "sct",
 						"date": "2026-12-01",
-						"description": "Mostly Cloudy",
+						"description": "Partly Cloudy",
 						"isDay": false,
 						"precipitationChance": 0,
-						"temperature": 30,
+						"temperature": 29,
 						"name": "Tuesday Night"
 					},
 					{
@@ -2099,7 +2346,7 @@
 						"description": "Mostly Sunny",
 						"isDay": true,
 						"precipitationChance": 0,
-						"temperature": 52,
+						"temperature": 53,
 						"name": "Wednesday"
 					},
 					{
@@ -2121,17 +2368,42 @@
 						"name": "Thursday"
 					},
 					{
-						"condition": "rain",
+						"condition": "bkn",
 						"date": "2026-12-03",
-						"description": "Slight Chance Light Rain",
+						"description": "Mostly Cloudy then Chance Light Rain",
 						"isDay": false,
-						"precipitationChance": 19,
+						"precipitationChance": 26,
 						"temperature": 43,
 						"name": "Thursday Night"
 					}
 				],
 				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.1384&lon=-82.2142",
-				"history": []
+				"history": [
+					{
+						"condition": "rain",
+						"date": "2026-11-26",
+						"description": "Heavy rain",
+						"high": 40,
+						"low": 36,
+						"precipitation": 0.98
+					},
+					{
+						"condition": "snow",
+						"date": "2026-11-27",
+						"description": "Light snow",
+						"high": 40,
+						"low": 37,
+						"precipitation": 0.3
+					},
+					{
+						"condition": "ovc",
+						"date": "2026-11-28",
+						"description": "Overcast",
+						"high": 45,
+						"low": 35,
+						"precipitation": 0
+					}
+				]
 			}
 		},
 		{
@@ -2144,26 +2416,17 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=113"
 			},
 			"status": "closed",
-			"timestamp": 1794721453255,
+			"timestamp": 1794752418603,
 			"updatedAt": "2 weeks ago",
 			"stale": true,
 			"weather": {
-				"condition": "sct",
+				"condition": "rain_showers",
 				"date": "2026-11-29",
-				"description": "Partly Cloudy",
-				"isDay": false,
-				"precipitationChance": 0,
-				"temperature": 38,
+				"description": "Slight Chance Rain Showers",
+				"isDay": true,
+				"precipitationChance": 19,
+				"temperature": 43,
 				"periods": [
-					{
-						"condition": "bkn",
-						"date": "2026-11-29",
-						"description": "Mostly Cloudy",
-						"isDay": false,
-						"precipitationChance": 1,
-						"temperature": 36,
-						"name": "Overnight"
-					},
 					{
 						"condition": "rain_showers",
 						"date": "2026-11-29",
@@ -2171,7 +2434,7 @@
 						"isDay": true,
 						"precipitationChance": 100,
 						"temperature": 53,
-						"name": "Sunday"
+						"name": "Today"
 					},
 					{
 						"condition": "rain_showers",
@@ -2180,7 +2443,7 @@
 						"isDay": false,
 						"precipitationChance": 100,
 						"temperature": 37,
-						"name": "Sunday Night"
+						"name": "Tonight"
 					},
 					{
 						"condition": "bkn",
@@ -2241,7 +2504,7 @@
 						"date": "2026-12-03",
 						"description": "Partly Sunny",
 						"isDay": true,
-						"precipitationChance": 3,
+						"precipitationChance": 2,
 						"temperature": 61,
 						"name": "Thursday"
 					},
@@ -2256,7 +2519,32 @@
 					}
 				],
 				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=39.8051&lon=-84.0933",
-				"history": []
+				"history": [
+					{
+						"condition": "rain",
+						"date": "2026-11-26",
+						"description": "Rain",
+						"high": 44,
+						"low": 39,
+						"precipitation": 0.81
+					},
+					{
+						"condition": "snow",
+						"date": "2026-11-27",
+						"description": "Snow",
+						"high": 42,
+						"low": 36,
+						"precipitation": 0.3
+					},
+					{
+						"condition": "ovc",
+						"date": "2026-11-28",
+						"description": "Overcast",
+						"high": 50,
+						"low": 36,
+						"precipitation": 0
+					}
+				]
 			}
 		},
 		{
@@ -2269,409 +2557,25 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=114"
 			},
 			"status": "open",
-			"timestamp": 1793511853255,
+			"timestamp": 1793542818603,
 			"updatedAt": "4 weeks ago",
 			"stale": true,
 			"weather": {
-				"condition": "few",
+				"condition": "ovc",
 				"date": "2026-11-29",
-				"description": "Mostly Clear",
-				"isDay": false,
-				"precipitationChance": 0,
-				"temperature": 37,
+				"description": "Cloudy",
+				"isDay": true,
+				"precipitationChance": 7,
+				"temperature": 38,
 				"periods": [
-					{
-						"condition": "sct",
-						"date": "2026-11-29",
-						"description": "Partly Cloudy",
-						"isDay": false,
-						"precipitationChance": 0,
-						"temperature": 34,
-						"name": "Tonight"
-					},
 					{
 						"condition": "ovc",
 						"date": "2026-11-29",
 						"description": "Cloudy then Light Rain",
 						"isDay": true,
-						"precipitationChance": 98,
-						"temperature": 50,
-						"name": "Sunday"
-					},
-					{
-						"condition": "rain",
-						"date": "2026-11-29",
-						"description": "Light Rain",
-						"isDay": false,
-						"precipitationChance": 99,
-						"temperature": 38,
-						"name": "Sunday Night"
-					},
-					{
-						"condition": "rain_showers",
-						"date": "2026-11-30",
-						"description": "Chance Rain Showers",
-						"isDay": true,
-						"precipitationChance": 50,
-						"temperature": 40,
-						"name": "Monday"
-					},
-					{
-						"condition": "sct",
-						"date": "2026-11-30",
-						"description": "Partly Cloudy",
-						"isDay": false,
-						"precipitationChance": 3,
-						"temperature": 27,
-						"name": "Monday Night"
-					},
-					{
-						"condition": "bkn",
-						"date": "2026-12-01",
-						"description": "Partly Sunny",
-						"isDay": true,
-						"precipitationChance": 0,
-						"temperature": 42,
-						"name": "Tuesday"
-					},
-					{
-						"condition": "bkn",
-						"date": "2026-12-01",
-						"description": "Mostly Cloudy",
-						"isDay": false,
-						"precipitationChance": 0,
-						"temperature": 30,
-						"name": "Tuesday Night"
-					},
-					{
-						"condition": "sct",
-						"date": "2026-12-02",
-						"description": "Mostly Sunny",
-						"isDay": true,
-						"precipitationChance": 0,
-						"temperature": 51,
-						"name": "Wednesday"
-					},
-					{
-						"condition": "sct",
-						"date": "2026-12-02",
-						"description": "Partly Cloudy",
-						"isDay": false,
-						"precipitationChance": 0,
-						"temperature": 39,
-						"name": "Wednesday Night"
-					},
-					{
-						"condition": "bkn",
-						"date": "2026-12-03",
-						"description": "Partly Sunny",
-						"isDay": true,
-						"precipitationChance": 1,
-						"temperature": 58,
-						"name": "Thursday"
-					},
-					{
-						"condition": "rain",
-						"date": "2026-12-03",
-						"description": "Slight Chance Light Rain",
-						"isDay": false,
-						"precipitationChance": 19,
-						"temperature": 43,
-						"name": "Thursday Night"
-					}
-				],
-				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.1534&lon=-81.8402",
-				"history": []
-			}
-		},
-		{
-			"condition": "Regan and River trails are open.",
-			"id": "reagan-river",
-			"location": "5549+56 Medina, Ohio",
-			"name": "Reagan Park - River Trail",
-			"source": {
-				"name": "CAMBA Trailmate",
-				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=114"
-			},
-			"status": "open",
-			"timestamp": 1793511853255,
-			"updatedAt": "4 weeks ago",
-			"stale": true,
-			"weather": {
-				"condition": "few",
-				"date": "2026-11-29",
-				"description": "Mostly Clear",
-				"isDay": false,
-				"precipitationChance": 0,
-				"temperature": 37,
-				"periods": [
-					{
-						"condition": "sct",
-						"date": "2026-11-29",
-						"description": "Partly Cloudy",
-						"isDay": false,
-						"precipitationChance": 0,
-						"temperature": 34,
-						"name": "Tonight"
-					},
-					{
-						"condition": "ovc",
-						"date": "2026-11-29",
-						"description": "Cloudy then Light Rain",
-						"isDay": true,
-						"precipitationChance": 98,
-						"temperature": 50,
-						"name": "Sunday"
-					},
-					{
-						"condition": "rain",
-						"date": "2026-11-29",
-						"description": "Light Rain",
-						"isDay": false,
-						"precipitationChance": 99,
-						"temperature": 38,
-						"name": "Sunday Night"
-					},
-					{
-						"condition": "rain_showers",
-						"date": "2026-11-30",
-						"description": "Chance Rain Showers",
-						"isDay": true,
-						"precipitationChance": 50,
-						"temperature": 40,
-						"name": "Monday"
-					},
-					{
-						"condition": "sct",
-						"date": "2026-11-30",
-						"description": "Partly Cloudy",
-						"isDay": false,
-						"precipitationChance": 3,
-						"temperature": 27,
-						"name": "Monday Night"
-					},
-					{
-						"condition": "bkn",
-						"date": "2026-12-01",
-						"description": "Partly Sunny",
-						"isDay": true,
-						"precipitationChance": 0,
-						"temperature": 42,
-						"name": "Tuesday"
-					},
-					{
-						"condition": "bkn",
-						"date": "2026-12-01",
-						"description": "Mostly Cloudy",
-						"isDay": false,
-						"precipitationChance": 0,
-						"temperature": 30,
-						"name": "Tuesday Night"
-					},
-					{
-						"condition": "sct",
-						"date": "2026-12-02",
-						"description": "Mostly Sunny",
-						"isDay": true,
-						"precipitationChance": 0,
-						"temperature": 51,
-						"name": "Wednesday"
-					},
-					{
-						"condition": "sct",
-						"date": "2026-12-02",
-						"description": "Partly Cloudy",
-						"isDay": false,
-						"precipitationChance": 0,
-						"temperature": 39,
-						"name": "Wednesday Night"
-					},
-					{
-						"condition": "bkn",
-						"date": "2026-12-03",
-						"description": "Partly Sunny",
-						"isDay": true,
-						"precipitationChance": 1,
-						"temperature": 58,
-						"name": "Thursday"
-					},
-					{
-						"condition": "rain",
-						"date": "2026-12-03",
-						"description": "Slight Chance Light Rain",
-						"isDay": false,
-						"precipitationChance": 19,
-						"temperature": 43,
-						"name": "Thursday Night"
-					}
-				],
-				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.1554&lon=-81.8319",
-				"history": []
-			}
-		},
-		{
-			"condition": "9/1: \"This is the end, my only friend, the end'. Poor one out for the Knob! The Knob is dead, long live the Knob! So long and thanks for all the fish!",
-			"id": "vulturesknob",
-			"location": "V229+9R Wooster, Ohio",
-			"name": "Vulture's Knob",
-			"source": {
-				"name": "CAMBA Trailmate",
-				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=107"
-			},
-			"status": "caution",
-			"timestamp": 1788155053255,
-			"updatedAt": "3 months ago",
-			"stale": true,
-			"weather": {
-				"condition": "few",
-				"date": "2026-11-29",
-				"description": "Mostly Clear",
-				"isDay": false,
-				"precipitationChance": 0,
-				"temperature": 36,
-				"periods": [
-					{
-						"condition": "sct",
-						"date": "2026-11-29",
-						"description": "Partly Cloudy",
-						"isDay": false,
-						"precipitationChance": 0,
-						"temperature": 32,
-						"name": "Tonight"
-					},
-					{
-						"condition": "bkn",
-						"date": "2026-11-29",
-						"description": "Mostly Cloudy then Light Rain",
-						"isDay": true,
-						"precipitationChance": 98,
-						"temperature": 50,
-						"name": "Sunday"
-					},
-					{
-						"condition": "rain",
-						"date": "2026-11-29",
-						"description": "Light Rain",
-						"isDay": false,
-						"precipitationChance": 98,
-						"temperature": 36,
-						"name": "Sunday Night"
-					},
-					{
-						"condition": "rain_showers",
-						"date": "2026-11-30",
-						"description": "Chance Rain Showers then Mostly Cloudy",
-						"isDay": true,
-						"precipitationChance": 45,
-						"temperature": 39,
-						"name": "Monday"
-					},
-					{
-						"condition": "sct",
-						"date": "2026-11-30",
-						"description": "Partly Cloudy",
-						"isDay": false,
-						"precipitationChance": 3,
-						"temperature": 24,
-						"name": "Monday Night"
-					},
-					{
-						"condition": "bkn",
-						"date": "2026-12-01",
-						"description": "Partly Sunny",
-						"isDay": true,
-						"precipitationChance": 0,
-						"temperature": 42,
-						"name": "Tuesday"
-					},
-					{
-						"condition": "sct",
-						"date": "2026-12-01",
-						"description": "Partly Cloudy",
-						"isDay": false,
-						"precipitationChance": 0,
-						"temperature": 26,
-						"name": "Tuesday Night"
-					},
-					{
-						"condition": "sct",
-						"date": "2026-12-02",
-						"description": "Mostly Sunny",
-						"isDay": true,
-						"precipitationChance": 0,
-						"temperature": 51,
-						"name": "Wednesday"
-					},
-					{
-						"condition": "sct",
-						"date": "2026-12-02",
-						"description": "Partly Cloudy",
-						"isDay": false,
-						"precipitationChance": 0,
-						"temperature": 36,
-						"name": "Wednesday Night"
-					},
-					{
-						"condition": "bkn",
-						"date": "2026-12-03",
-						"description": "Partly Sunny",
-						"isDay": true,
-						"precipitationChance": 1,
-						"temperature": 57,
-						"name": "Thursday"
-					},
-					{
-						"condition": "rain",
-						"date": "2026-12-03",
-						"description": "Slight Chance Light Rain",
-						"isDay": false,
-						"precipitationChance": 18,
-						"temperature": 41,
-						"name": "Thursday Night"
-					}
-				],
-				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=40.8509&lon=-81.9804",
-				"history": []
-			}
-		},
-		{
-			"id": "rays-indoor",
-			"location": "F63X+V3 Cleveland, Ohio",
-			"name": "Ray's Indoor Mountain Bike Park",
-			"source": {
-				"name": "Ray's prices, hours, and directions",
-				"url": "https://www.raysmtb.com/about/prices-hours-and-directions-pg141.htm"
-			},
-			"condition": "Opens today at 9:00 AM. Today's hours 9:00 AM-10:00 PM - Regular season.",
-			"status": "caution",
-			"timestamp": 1795928422556,
-			"updatedAt": "Updated daily from the published schedule",
-			"stale": false,
-			"weather": {
-				"condition": "skc",
-				"date": "2026-11-29",
-				"description": "Clear",
-				"isDay": false,
-				"precipitationChance": 0,
-				"temperature": 39,
-				"periods": [
-					{
-						"condition": "sct",
-						"date": "2026-11-29",
-						"description": "Partly Cloudy",
-						"isDay": false,
-						"precipitationChance": 1,
-						"temperature": 36,
-						"name": "Overnight"
-					},
-					{
-						"condition": "ovc",
-						"date": "2026-11-29",
-						"description": "Cloudy then Light Rain",
-						"isDay": true,
-						"precipitationChance": 97,
-						"temperature": 51,
-						"name": "Sunday"
+						"precipitationChance": 89,
+						"temperature": 47,
+						"name": "Today"
 					},
 					{
 						"condition": "rain",
@@ -2679,25 +2583,25 @@
 						"description": "Light Rain",
 						"isDay": false,
 						"precipitationChance": 100,
-						"temperature": 39,
-						"name": "Sunday Night"
+						"temperature": 37,
+						"name": "Tonight"
 					},
 					{
-						"condition": "rain_showers",
+						"condition": "rain",
 						"date": "2026-11-30",
-						"description": "Chance Rain Showers",
+						"description": "Chance Light Rain then Mostly Cloudy",
 						"isDay": true,
-						"precipitationChance": 50,
-						"temperature": 40,
+						"precipitationChance": 25,
+						"temperature": 41,
 						"name": "Monday"
 					},
 					{
-						"condition": "bkn",
+						"condition": "sct",
 						"date": "2026-11-30",
-						"description": "Mostly Cloudy",
+						"description": "Partly Cloudy",
 						"isDay": false,
 						"precipitationChance": 5,
-						"temperature": 30,
+						"temperature": 26,
 						"name": "Monday Night"
 					},
 					{
@@ -2705,17 +2609,17 @@
 						"date": "2026-12-01",
 						"description": "Partly Sunny",
 						"isDay": true,
-						"precipitationChance": 1,
+						"precipitationChance": 0,
 						"temperature": 43,
 						"name": "Tuesday"
 					},
 					{
-						"condition": "bkn",
+						"condition": "sct",
 						"date": "2026-12-01",
-						"description": "Mostly Cloudy",
+						"description": "Partly Cloudy",
 						"isDay": false,
 						"precipitationChance": 0,
-						"temperature": 32,
+						"temperature": 28,
 						"name": "Tuesday Night"
 					},
 					{
@@ -2733,7 +2637,7 @@
 						"description": "Mostly Cloudy",
 						"isDay": false,
 						"precipitationChance": 0,
-						"temperature": 41,
+						"temperature": 39,
 						"name": "Wednesday Night"
 					},
 					{
@@ -2741,62 +2645,78 @@
 						"date": "2026-12-03",
 						"description": "Partly Sunny",
 						"isDay": true,
-						"precipitationChance": 2,
-						"temperature": 58,
+						"precipitationChance": 1,
+						"temperature": 57,
 						"name": "Thursday"
 					},
 					{
-						"condition": "rain",
+						"condition": "bkn",
 						"date": "2026-12-03",
-						"description": "Slight Chance Light Rain",
+						"description": "Mostly Cloudy then Chance Light Rain",
 						"isDay": false,
-						"precipitationChance": 20,
-						"temperature": 45,
+						"precipitationChance": 25,
+						"temperature": 43,
 						"name": "Thursday Night"
 					}
 				],
-				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.4547&lon=-81.7523",
-				"history": []
+				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.1534&lon=-81.8402",
+				"history": [
+					{
+						"condition": "rain",
+						"date": "2026-11-26",
+						"description": "Heavy rain",
+						"high": 42,
+						"low": 39,
+						"precipitation": 1.06
+					},
+					{
+						"condition": "snow",
+						"date": "2026-11-27",
+						"description": "Snow",
+						"high": 40,
+						"low": 35,
+						"precipitation": 0.39
+					},
+					{
+						"condition": "rain",
+						"date": "2026-11-28",
+						"description": "Light drizzle",
+						"high": 46,
+						"low": 34,
+						"precipitation": 0.02
+					}
+				]
 			}
 		},
 		{
-			"id": "cvnp-east-rim",
-			"location": "7F4J+3C Peninsula, Ohio",
-			"name": "CVNP East Rim",
+			"condition": "Regan and River trails are open.",
+			"id": "reagan-river",
+			"location": "5549+56 Medina, Ohio",
+			"name": "Reagan Park - River Trail",
 			"source": {
 				"name": "CAMBA Trailmate",
-				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=103"
+				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=114"
 			},
-			"condition": "East Rim trails are closed 11/28",
-			"status": "closed",
-			"timestamp": 1795880653254,
-			"updatedAt": "14 hours ago",
-			"stale": false,
+			"status": "open",
+			"timestamp": 1793542818603,
+			"updatedAt": "4 weeks ago",
+			"stale": true,
 			"weather": {
-				"condition": "few",
+				"condition": "ovc",
 				"date": "2026-11-29",
-				"description": "Mostly Clear",
-				"isDay": false,
-				"precipitationChance": 0,
-				"temperature": 36,
+				"description": "Cloudy",
+				"isDay": true,
+				"precipitationChance": 7,
+				"temperature": 38,
 				"periods": [
-					{
-						"condition": "few",
-						"date": "2026-11-29",
-						"description": "Mostly Clear",
-						"isDay": false,
-						"precipitationChance": 0,
-						"temperature": 32,
-						"name": "Tonight"
-					},
 					{
 						"condition": "ovc",
 						"date": "2026-11-29",
 						"description": "Cloudy then Light Rain",
 						"isDay": true,
-						"precipitationChance": 98,
-						"temperature": 51,
-						"name": "Sunday"
+						"precipitationChance": 89,
+						"temperature": 47,
+						"name": "Today"
 					},
 					{
 						"condition": "rain",
@@ -2804,24 +2724,24 @@
 						"description": "Light Rain",
 						"isDay": false,
 						"precipitationChance": 100,
-						"temperature": 38,
-						"name": "Sunday Night"
+						"temperature": 37,
+						"name": "Tonight"
 					},
 					{
-						"condition": "rain_showers",
+						"condition": "rain",
 						"date": "2026-11-30",
-						"description": "Rain Showers Likely",
+						"description": "Chance Light Rain then Mostly Cloudy",
 						"isDay": true,
-						"precipitationChance": 55,
-						"temperature": 40,
+						"precipitationChance": 25,
+						"temperature": 41,
 						"name": "Monday"
 					},
 					{
-						"condition": "bkn",
+						"condition": "sct",
 						"date": "2026-11-30",
-						"description": "Mostly Cloudy",
+						"description": "Partly Cloudy",
 						"isDay": false,
-						"precipitationChance": 3,
+						"precipitationChance": 5,
 						"temperature": 26,
 						"name": "Monday Night"
 					},
@@ -2835,9 +2755,9 @@
 						"name": "Tuesday"
 					},
 					{
-						"condition": "bkn",
+						"condition": "sct",
 						"date": "2026-12-01",
-						"description": "Mostly Cloudy",
+						"description": "Partly Cloudy",
 						"isDay": false,
 						"precipitationChance": 0,
 						"temperature": 28,
@@ -2849,7 +2769,430 @@
 						"description": "Mostly Sunny",
 						"isDay": true,
 						"precipitationChance": 0,
-						"temperature": 51,
+						"temperature": 52,
+						"name": "Wednesday"
+					},
+					{
+						"condition": "bkn",
+						"date": "2026-12-02",
+						"description": "Mostly Cloudy",
+						"isDay": false,
+						"precipitationChance": 0,
+						"temperature": 39,
+						"name": "Wednesday Night"
+					},
+					{
+						"condition": "bkn",
+						"date": "2026-12-03",
+						"description": "Partly Sunny",
+						"isDay": true,
+						"precipitationChance": 1,
+						"temperature": 57,
+						"name": "Thursday"
+					},
+					{
+						"condition": "bkn",
+						"date": "2026-12-03",
+						"description": "Mostly Cloudy then Chance Light Rain",
+						"isDay": false,
+						"precipitationChance": 25,
+						"temperature": 43,
+						"name": "Thursday Night"
+					}
+				],
+				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.1554&lon=-81.8319",
+				"history": [
+					{
+						"condition": "rain",
+						"date": "2026-11-26",
+						"description": "Heavy rain",
+						"high": 42,
+						"low": 39,
+						"precipitation": 1.06
+					},
+					{
+						"condition": "snow",
+						"date": "2026-11-27",
+						"description": "Snow",
+						"high": 40,
+						"low": 35,
+						"precipitation": 0.39
+					},
+					{
+						"condition": "rain",
+						"date": "2026-11-28",
+						"description": "Light drizzle",
+						"high": 46,
+						"low": 35,
+						"precipitation": 0.02
+					}
+				]
+			}
+		},
+		{
+			"condition": "9/1: \"This is the end, my only friend, the end'. Poor one out for the Knob! The Knob is dead, long live the Knob! So long and thanks for all the fish!",
+			"id": "vulturesknob",
+			"location": "V229+9R Wooster, Ohio",
+			"name": "Vulture's Knob",
+			"source": {
+				"name": "CAMBA Trailmate",
+				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=107"
+			},
+			"status": "caution",
+			"timestamp": 1788186018604,
+			"updatedAt": "3 months ago",
+			"stale": true,
+			"weather": {
+				"condition": "ovc",
+				"date": "2026-11-29",
+				"description": "Cloudy",
+				"isDay": true,
+				"precipitationChance": 5,
+				"temperature": 37,
+				"periods": [
+					{
+						"condition": "ovc",
+						"date": "2026-11-29",
+						"description": "Cloudy then Light Rain",
+						"isDay": true,
+						"precipitationChance": 87,
+						"temperature": 46,
+						"name": "Today"
+					},
+					{
+						"condition": "rain",
+						"date": "2026-11-29",
+						"description": "Light Rain",
+						"isDay": false,
+						"precipitationChance": 100,
+						"temperature": 36,
+						"name": "Tonight"
+					},
+					{
+						"condition": "rain",
+						"date": "2026-11-30",
+						"description": "Slight Chance Light Rain then Mostly Cloudy",
+						"isDay": true,
+						"precipitationChance": 19,
+						"temperature": 41,
+						"name": "Monday"
+					},
+					{
+						"condition": "sct",
+						"date": "2026-11-30",
+						"description": "Partly Cloudy",
+						"isDay": false,
+						"precipitationChance": 1,
+						"temperature": 24,
+						"name": "Monday Night"
+					},
+					{
+						"condition": "bkn",
+						"date": "2026-12-01",
+						"description": "Partly Sunny",
+						"isDay": true,
+						"precipitationChance": 0,
+						"temperature": 43,
+						"name": "Tuesday"
+					},
+					{
+						"condition": "sct",
+						"date": "2026-12-01",
+						"description": "Partly Cloudy",
+						"isDay": false,
+						"precipitationChance": 0,
+						"temperature": 26,
+						"name": "Tuesday Night"
+					},
+					{
+						"condition": "sct",
+						"date": "2026-12-02",
+						"description": "Mostly Sunny",
+						"isDay": true,
+						"precipitationChance": 0,
+						"temperature": 52,
+						"name": "Wednesday"
+					},
+					{
+						"condition": "bkn",
+						"date": "2026-12-02",
+						"description": "Mostly Cloudy",
+						"isDay": false,
+						"precipitationChance": 0,
+						"temperature": 37,
+						"name": "Wednesday Night"
+					},
+					{
+						"condition": "bkn",
+						"date": "2026-12-03",
+						"description": "Partly Sunny",
+						"isDay": true,
+						"precipitationChance": 1,
+						"temperature": 57,
+						"name": "Thursday"
+					},
+					{
+						"condition": "bkn",
+						"date": "2026-12-03",
+						"description": "Mostly Cloudy then Chance Light Rain",
+						"isDay": false,
+						"precipitationChance": 27,
+						"temperature": 41,
+						"name": "Thursday Night"
+					}
+				],
+				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=40.8509&lon=-81.9804",
+				"history": [
+					{
+						"condition": "rain",
+						"date": "2026-11-26",
+						"description": "Rain",
+						"high": 41,
+						"low": 38,
+						"precipitation": 1.09
+					},
+					{
+						"condition": "snow",
+						"date": "2026-11-27",
+						"description": "Snow",
+						"high": 40,
+						"low": 34,
+						"precipitation": 0.36
+					},
+					{
+						"condition": "rain",
+						"date": "2026-11-28",
+						"description": "Light drizzle",
+						"high": 45,
+						"low": 34,
+						"precipitation": 0.02
+					}
+				]
+			}
+		},
+		{
+			"id": "rays-indoor",
+			"location": "F63X+V3 Cleveland, Ohio",
+			"name": "Ray's Indoor Mountain Bike Park",
+			"source": {
+				"name": "Ray's prices, hours, and directions",
+				"url": "https://www.raysmtb.com/about/prices-hours-and-directions-pg141.htm"
+			},
+			"condition": "Open now until 10:00 PM. Today's hours 9:00 AM-10:00 PM - Regular season.",
+			"status": "open",
+			"timestamp": 1795928418931,
+			"updatedAt": "Updated daily from the published schedule",
+			"stale": false,
+			"weather": {
+				"condition": "ovc",
+				"date": "2026-11-29",
+				"description": "Cloudy",
+				"isDay": true,
+				"precipitationChance": 7,
+				"temperature": 40,
+				"periods": [
+					{
+						"condition": "rain",
+						"date": "2026-11-29",
+						"description": "Light Rain",
+						"isDay": true,
+						"precipitationChance": 92,
+						"temperature": 48,
+						"name": "Today"
+					},
+					{
+						"condition": "rain",
+						"date": "2026-11-29",
+						"description": "Light Rain",
+						"isDay": false,
+						"precipitationChance": 100,
+						"temperature": 37,
+						"name": "Tonight"
+					},
+					{
+						"condition": "rain",
+						"date": "2026-11-30",
+						"description": "Chance Light Rain then Mostly Cloudy",
+						"isDay": true,
+						"precipitationChance": 27,
+						"temperature": 42,
+						"name": "Monday"
+					},
+					{
+						"condition": "bkn",
+						"date": "2026-11-30",
+						"description": "Mostly Cloudy",
+						"isDay": false,
+						"precipitationChance": 11,
+						"temperature": 29,
+						"name": "Monday Night"
+					},
+					{
+						"condition": "bkn",
+						"date": "2026-12-01",
+						"description": "Partly Sunny",
+						"isDay": true,
+						"precipitationChance": 1,
+						"temperature": 44,
+						"name": "Tuesday"
+					},
+					{
+						"condition": "sct",
+						"date": "2026-12-01",
+						"description": "Partly Cloudy",
+						"isDay": false,
+						"precipitationChance": 0,
+						"temperature": 30,
+						"name": "Tuesday Night"
+					},
+					{
+						"condition": "sct",
+						"date": "2026-12-02",
+						"description": "Mostly Sunny",
+						"isDay": true,
+						"precipitationChance": 0,
+						"temperature": 52,
+						"name": "Wednesday"
+					},
+					{
+						"condition": "bkn",
+						"date": "2026-12-02",
+						"description": "Mostly Cloudy",
+						"isDay": false,
+						"precipitationChance": 0,
+						"temperature": 40,
+						"name": "Wednesday Night"
+					},
+					{
+						"condition": "bkn",
+						"date": "2026-12-03",
+						"description": "Partly Sunny",
+						"isDay": true,
+						"precipitationChance": 1,
+						"temperature": 57,
+						"name": "Thursday"
+					},
+					{
+						"condition": "bkn",
+						"date": "2026-12-03",
+						"description": "Mostly Cloudy then Slight Chance Light Rain",
+						"isDay": false,
+						"precipitationChance": 23,
+						"temperature": 44,
+						"name": "Thursday Night"
+					}
+				],
+				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.4547&lon=-81.7523",
+				"history": [
+					{
+						"condition": "rain",
+						"date": "2026-11-26",
+						"description": "Heavy rain",
+						"high": 42,
+						"low": 38,
+						"precipitation": 1.24
+					},
+					{
+						"condition": "rain",
+						"date": "2026-11-27",
+						"description": "Heavy drizzle",
+						"high": 40,
+						"low": 37,
+						"precipitation": 0.25
+					},
+					{
+						"condition": "ovc",
+						"date": "2026-11-28",
+						"description": "Overcast",
+						"high": 45,
+						"low": 35,
+						"precipitation": 0
+					}
+				]
+			}
+		},
+		{
+			"id": "cvnp-east-rim",
+			"location": "7F4J+3C Peninsula, Ohio",
+			"name": "CVNP East Rim",
+			"source": {
+				"name": "CAMBA Trailmate",
+				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=103"
+			},
+			"condition": "East Rim trails are closed 11/28",
+			"status": "closed",
+			"timestamp": 1795879218602,
+			"updatedAt": "23 hours ago",
+			"stale": false,
+			"weather": {
+				"condition": "ovc",
+				"date": "2026-11-29",
+				"description": "Cloudy",
+				"isDay": true,
+				"precipitationChance": 7,
+				"temperature": 38,
+				"periods": [
+					{
+						"condition": "ovc",
+						"date": "2026-11-29",
+						"description": "Cloudy then Light Rain",
+						"isDay": true,
+						"precipitationChance": 89,
+						"temperature": 47,
+						"name": "Today"
+					},
+					{
+						"condition": "rain",
+						"date": "2026-11-29",
+						"description": "Light Rain",
+						"isDay": false,
+						"precipitationChance": 100,
+						"temperature": 36,
+						"name": "Tonight"
+					},
+					{
+						"condition": "rain",
+						"date": "2026-11-30",
+						"description": "Chance Light Rain",
+						"isDay": true,
+						"precipitationChance": 33,
+						"temperature": 42,
+						"name": "Monday"
+					},
+					{
+						"condition": "bkn",
+						"date": "2026-11-30",
+						"description": "Mostly Cloudy",
+						"isDay": false,
+						"precipitationChance": 8,
+						"temperature": 26,
+						"name": "Monday Night"
+					},
+					{
+						"condition": "bkn",
+						"date": "2026-12-01",
+						"description": "Partly Sunny",
+						"isDay": true,
+						"precipitationChance": 0,
+						"temperature": 43,
+						"name": "Tuesday"
+					},
+					{
+						"condition": "sct",
+						"date": "2026-12-01",
+						"description": "Partly Cloudy",
+						"isDay": false,
+						"precipitationChance": 0,
+						"temperature": 27,
+						"name": "Tuesday Night"
+					},
+					{
+						"condition": "sct",
+						"date": "2026-12-02",
+						"description": "Mostly Sunny",
+						"isDay": true,
+						"precipitationChance": 0,
+						"temperature": 52,
 						"name": "Wednesday"
 					},
 					{
@@ -2867,21 +3210,46 @@
 						"description": "Partly Sunny",
 						"isDay": true,
 						"precipitationChance": 2,
-						"temperature": 58,
+						"temperature": 57,
 						"name": "Thursday"
 					},
 					{
-						"condition": "rain",
+						"condition": "bkn",
 						"date": "2026-12-03",
-						"description": "Slight Chance Light Rain",
+						"description": "Mostly Cloudy then Slight Chance Light Rain",
 						"isDay": false,
-						"precipitationChance": 18,
+						"precipitationChance": 22,
 						"temperature": 42,
 						"name": "Thursday Night"
 					}
 				],
 				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.2552&lon=-81.5189",
-				"history": []
+				"history": [
+					{
+						"condition": "rain",
+						"date": "2026-11-26",
+						"description": "Rain",
+						"high": 42,
+						"low": 38,
+						"precipitation": 1.21
+					},
+					{
+						"condition": "snow",
+						"date": "2026-11-27",
+						"description": "Light snow",
+						"high": 40,
+						"low": 35,
+						"precipitation": 0.32
+					},
+					{
+						"condition": "ovc",
+						"date": "2026-11-28",
+						"description": "Overcast",
+						"high": 45,
+						"low": 35,
+						"precipitation": 0
+					}
+				]
 			}
 		}
 	]
