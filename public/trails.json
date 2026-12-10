@@ -1,14 +1,1070 @@
 {
-	"cachedAt": 1796943208966,
+	"cachedAt": 1796946812680,
 	"sources": {
 		"bsky": 1,
 		"cambaHome": 21,
 		"history": 21,
-		"metroparks": 0,
-		"trailforks": 1,
+		"metroparks": 7,
+		"trailforks": 0,
 		"weather": 20
 	},
 	"trails": [
+		{
+			"condition": "No issues reported",
+			"id": "bedford-olander",
+			"location": "9C5P+GH Walton Hills, Ohio",
+			"name": "Bedford - Olander Lot",
+			"source": {
+				"name": "Cleveland Metroparks",
+				"url": "https://www.clevelandmetroparks.com/parks/visit/activities/mountain-biking/trail-status"
+			},
+			"status": "open",
+			"timestamp": 1796822040000,
+			"updatedAt": "Dec 9, 08:14 AM",
+			"stale": false,
+			"weather": {
+				"condition": "bkn",
+				"date": "2026-12-10",
+				"description": "Mostly Cloudy",
+				"isDay": false,
+				"precipitationChance": 1,
+				"temperature": 42,
+				"periods": [
+					{
+						"condition": "ovc",
+						"date": "2026-12-10",
+						"description": "Cloudy then Rain And Snow Showers Likely",
+						"isDay": false,
+						"precipitationChance": 63,
+						"temperature": 34,
+						"name": "Tonight"
+					},
+					{
+						"condition": "snow",
+						"date": "2026-12-11",
+						"description": "Chance Rain And Snow Showers then Mostly Cloudy",
+						"isDay": true,
+						"precipitationChance": 63,
+						"temperature": 40,
+						"name": "Friday"
+					},
+					{
+						"condition": "sct",
+						"date": "2026-12-11",
+						"description": "Partly Cloudy",
+						"isDay": false,
+						"precipitationChance": 11,
+						"temperature": 28,
+						"name": "Friday Night"
+					},
+					{
+						"condition": "few",
+						"date": "2026-12-12",
+						"description": "Sunny",
+						"isDay": true,
+						"precipitationChance": 0,
+						"temperature": 49,
+						"name": "Saturday"
+					},
+					{
+						"condition": "bkn",
+						"date": "2026-12-12",
+						"description": "Mostly Cloudy",
+						"isDay": false,
+						"precipitationChance": 6,
+						"temperature": 43,
+						"name": "Saturday Night"
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-13",
+						"description": "Light Rain Likely",
+						"isDay": true,
+						"precipitationChance": 73,
+						"temperature": 50,
+						"name": "Sunday"
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-13",
+						"description": "Light Rain",
+						"isDay": false,
+						"precipitationChance": 94,
+						"temperature": 42,
+						"name": "Sunday Night"
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-14",
+						"description": "Rain",
+						"isDay": true,
+						"precipitationChance": 94,
+						"temperature": 53,
+						"name": "Monday"
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-14",
+						"description": "Light Rain then Chance Rain And Snow",
+						"isDay": false,
+						"precipitationChance": 85,
+						"temperature": 32,
+						"name": "Monday Night"
+					}
+				],
+				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.3588&lon=-81.5636",
+				"history": [
+					{
+						"condition": "rain",
+						"date": "2026-12-07",
+						"description": "Heavy rain",
+						"high": 59,
+						"low": 33,
+						"precipitation": 0.35
+					},
+					{
+						"condition": "skc",
+						"date": "2026-12-08",
+						"description": "Clear",
+						"high": 46,
+						"low": 30,
+						"precipitation": 0
+					},
+					{
+						"condition": "fog",
+						"date": "2026-12-09",
+						"description": "Fog",
+						"high": 48,
+						"low": 31,
+						"precipitation": 0
+					}
+				]
+			}
+		},
+		{
+			"condition": "No issues reported",
+			"id": "bedford-farley",
+			"location": "9CFM+2R Walton Hills, Ohio",
+			"name": "Bedford - Farley Lot",
+			"source": {
+				"name": "Cleveland Metroparks",
+				"url": "https://www.clevelandmetroparks.com/parks/visit/activities/mountain-biking/trail-status"
+			},
+			"status": "open",
+			"timestamp": 1796822040000,
+			"updatedAt": "Dec 9, 08:14 AM",
+			"stale": false,
+			"weather": {
+				"condition": "bkn",
+				"date": "2026-12-10",
+				"description": "Mostly Cloudy",
+				"isDay": false,
+				"precipitationChance": 1,
+				"temperature": 42,
+				"periods": [
+					{
+						"condition": "ovc",
+						"date": "2026-12-10",
+						"description": "Cloudy then Rain And Snow Showers Likely",
+						"isDay": false,
+						"precipitationChance": 64,
+						"temperature": 35,
+						"name": "Tonight"
+					},
+					{
+						"condition": "snow",
+						"date": "2026-12-11",
+						"description": "Chance Rain And Snow Showers then Mostly Cloudy",
+						"isDay": true,
+						"precipitationChance": 63,
+						"temperature": 40,
+						"name": "Friday"
+					},
+					{
+						"condition": "sct",
+						"date": "2026-12-11",
+						"description": "Partly Cloudy",
+						"isDay": false,
+						"precipitationChance": 11,
+						"temperature": 28,
+						"name": "Friday Night"
+					},
+					{
+						"condition": "few",
+						"date": "2026-12-12",
+						"description": "Sunny",
+						"isDay": true,
+						"precipitationChance": 0,
+						"temperature": 49,
+						"name": "Saturday"
+					},
+					{
+						"condition": "bkn",
+						"date": "2026-12-12",
+						"description": "Mostly Cloudy",
+						"isDay": false,
+						"precipitationChance": 6,
+						"temperature": 43,
+						"name": "Saturday Night"
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-13",
+						"description": "Light Rain Likely",
+						"isDay": true,
+						"precipitationChance": 73,
+						"temperature": 50,
+						"name": "Sunday"
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-13",
+						"description": "Light Rain",
+						"isDay": false,
+						"precipitationChance": 94,
+						"temperature": 43,
+						"name": "Sunday Night"
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-14",
+						"description": "Rain",
+						"isDay": true,
+						"precipitationChance": 94,
+						"temperature": 53,
+						"name": "Monday"
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-14",
+						"description": "Light Rain then Chance Rain And Snow",
+						"isDay": false,
+						"precipitationChance": 85,
+						"temperature": 32,
+						"name": "Monday Night"
+					}
+				],
+				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.3726&lon=-81.5654",
+				"history": [
+					{
+						"condition": "rain",
+						"date": "2026-12-07",
+						"description": "Rain",
+						"high": 58,
+						"low": 33,
+						"precipitation": 0.17
+					},
+					{
+						"condition": "fog",
+						"date": "2026-12-08",
+						"description": "Fog",
+						"high": 46,
+						"low": 28,
+						"precipitation": 0
+					},
+					{
+						"condition": "fog",
+						"date": "2026-12-09",
+						"description": "Fog",
+						"high": 48,
+						"low": 31,
+						"precipitation": 0
+					}
+				]
+			}
+		},
+		{
+			"condition": "No additional notes",
+			"id": "oec-flow",
+			"location": "C8JQ+92 Cuyahoga Heights, Ohio",
+			"name": "Ohio & Erie Canal - Flow Trail",
+			"source": {
+				"name": "Cleveland Metroparks",
+				"url": "https://www.clevelandmetroparks.com/parks/visit/activities/mountain-biking/trail-status"
+			},
+			"status": "closed",
+			"timestamp": 1796906760000,
+			"updatedAt": "Dec 10, 07:46 AM",
+			"stale": false,
+			"weather": {
+				"condition": "bkn",
+				"date": "2026-12-10",
+				"description": "Mostly Cloudy",
+				"isDay": false,
+				"precipitationChance": 1,
+				"temperature": 42,
+				"periods": [
+					{
+						"condition": "ovc",
+						"date": "2026-12-10",
+						"description": "Cloudy then Rain And Snow Showers Likely",
+						"isDay": false,
+						"precipitationChance": 63,
+						"temperature": 36,
+						"name": "Tonight"
+					},
+					{
+						"condition": "rain_showers",
+						"date": "2026-12-11",
+						"description": "Rain Showers Likely then Mostly Cloudy",
+						"isDay": true,
+						"precipitationChance": 59,
+						"temperature": 40,
+						"name": "Friday"
+					},
+					{
+						"condition": "sct",
+						"date": "2026-12-11",
+						"description": "Partly Cloudy",
+						"isDay": false,
+						"precipitationChance": 9,
+						"temperature": 29,
+						"name": "Friday Night"
+					},
+					{
+						"condition": "few",
+						"date": "2026-12-12",
+						"description": "Sunny",
+						"isDay": true,
+						"precipitationChance": 0,
+						"temperature": 50,
+						"name": "Saturday"
+					},
+					{
+						"condition": "bkn",
+						"date": "2026-12-12",
+						"description": "Mostly Cloudy",
+						"isDay": false,
+						"precipitationChance": 7,
+						"temperature": 44,
+						"name": "Saturday Night"
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-13",
+						"description": "Light Rain",
+						"isDay": true,
+						"precipitationChance": 78,
+						"temperature": 50,
+						"name": "Sunday"
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-13",
+						"description": "Light Rain",
+						"isDay": false,
+						"precipitationChance": 94,
+						"temperature": 43,
+						"name": "Sunday Night"
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-14",
+						"description": "Rain",
+						"isDay": true,
+						"precipitationChance": 94,
+						"temperature": 53,
+						"name": "Monday"
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-14",
+						"description": "Light Rain then Chance Rain And Snow",
+						"isDay": false,
+						"precipitationChance": 85,
+						"temperature": 33,
+						"name": "Monday Night"
+					}
+				],
+				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.4309&lon=-81.6624",
+				"history": [
+					{
+						"condition": "ovc",
+						"date": "2026-12-07",
+						"description": "Overcast",
+						"high": 59,
+						"low": 33,
+						"precipitation": 0
+					},
+					{
+						"condition": "few",
+						"date": "2026-12-08",
+						"description": "Mostly clear",
+						"high": 47,
+						"low": 31,
+						"precipitation": 0
+					},
+					{
+						"condition": "ovc",
+						"date": "2026-12-09",
+						"description": "Overcast",
+						"high": 49,
+						"low": 32,
+						"precipitation": 0
+					}
+				]
+			}
+		},
+		{
+			"condition": "No issues reported",
+			"id": "oec-primitive",
+			"location": "C8JQ+92 Cuyahoga Heights, Ohio",
+			"name": "Ohio & Erie Canal - Primitive Loop & Canal Trail",
+			"source": {
+				"name": "Cleveland Metroparks",
+				"url": "https://www.clevelandmetroparks.com/parks/visit/activities/mountain-biking/trail-status"
+			},
+			"status": "open",
+			"timestamp": 1796822820000,
+			"updatedAt": "Dec 9, 08:27 AM",
+			"stale": false,
+			"weather": {
+				"condition": "bkn",
+				"date": "2026-12-10",
+				"description": "Mostly Cloudy",
+				"isDay": false,
+				"precipitationChance": 1,
+				"temperature": 42,
+				"periods": [
+					{
+						"condition": "ovc",
+						"date": "2026-12-10",
+						"description": "Cloudy then Rain And Snow Showers Likely",
+						"isDay": false,
+						"precipitationChance": 63,
+						"temperature": 36,
+						"name": "Tonight"
+					},
+					{
+						"condition": "rain_showers",
+						"date": "2026-12-11",
+						"description": "Rain Showers Likely then Mostly Cloudy",
+						"isDay": true,
+						"precipitationChance": 59,
+						"temperature": 40,
+						"name": "Friday"
+					},
+					{
+						"condition": "sct",
+						"date": "2026-12-11",
+						"description": "Partly Cloudy",
+						"isDay": false,
+						"precipitationChance": 9,
+						"temperature": 29,
+						"name": "Friday Night"
+					},
+					{
+						"condition": "few",
+						"date": "2026-12-12",
+						"description": "Sunny",
+						"isDay": true,
+						"precipitationChance": 0,
+						"temperature": 50,
+						"name": "Saturday"
+					},
+					{
+						"condition": "bkn",
+						"date": "2026-12-12",
+						"description": "Mostly Cloudy",
+						"isDay": false,
+						"precipitationChance": 7,
+						"temperature": 44,
+						"name": "Saturday Night"
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-13",
+						"description": "Light Rain",
+						"isDay": true,
+						"precipitationChance": 78,
+						"temperature": 50,
+						"name": "Sunday"
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-13",
+						"description": "Light Rain",
+						"isDay": false,
+						"precipitationChance": 94,
+						"temperature": 43,
+						"name": "Sunday Night"
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-14",
+						"description": "Rain",
+						"isDay": true,
+						"precipitationChance": 94,
+						"temperature": 53,
+						"name": "Monday"
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-14",
+						"description": "Light Rain then Chance Rain And Snow",
+						"isDay": false,
+						"precipitationChance": 85,
+						"temperature": 33,
+						"name": "Monday Night"
+					}
+				],
+				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.4309&lon=-81.6624",
+				"history": [
+					{
+						"condition": "ovc",
+						"date": "2026-12-07",
+						"description": "Overcast",
+						"high": 59,
+						"low": 33,
+						"precipitation": 0
+					},
+					{
+						"condition": "few",
+						"date": "2026-12-08",
+						"description": "Mostly clear",
+						"high": 47,
+						"low": 31,
+						"precipitation": 0
+					},
+					{
+						"condition": "ovc",
+						"date": "2026-12-09",
+						"description": "Overcast",
+						"high": 49,
+						"low": 32,
+						"precipitation": 0
+					}
+				]
+			}
+		},
+		{
+			"condition": "No issues reported",
+			"id": "oec-pump",
+			"location": "C8JQ+92 Cuyahoga Heights, Ohio",
+			"name": "Ohio & Erie Canal - Pump Track",
+			"source": {
+				"name": "Cleveland Metroparks",
+				"url": "https://www.clevelandmetroparks.com/parks/visit/activities/mountain-biking/trail-status"
+			},
+			"status": "open",
+			"timestamp": 1796822880000,
+			"updatedAt": "Dec 9, 08:28 AM",
+			"stale": false,
+			"weather": {
+				"condition": "bkn",
+				"date": "2026-12-10",
+				"description": "Mostly Cloudy",
+				"isDay": false,
+				"precipitationChance": 1,
+				"temperature": 42,
+				"periods": [
+					{
+						"condition": "ovc",
+						"date": "2026-12-10",
+						"description": "Cloudy then Rain And Snow Showers Likely",
+						"isDay": false,
+						"precipitationChance": 63,
+						"temperature": 36,
+						"name": "Tonight"
+					},
+					{
+						"condition": "rain_showers",
+						"date": "2026-12-11",
+						"description": "Rain Showers Likely then Mostly Cloudy",
+						"isDay": true,
+						"precipitationChance": 59,
+						"temperature": 40,
+						"name": "Friday"
+					},
+					{
+						"condition": "sct",
+						"date": "2026-12-11",
+						"description": "Partly Cloudy",
+						"isDay": false,
+						"precipitationChance": 9,
+						"temperature": 29,
+						"name": "Friday Night"
+					},
+					{
+						"condition": "few",
+						"date": "2026-12-12",
+						"description": "Sunny",
+						"isDay": true,
+						"precipitationChance": 0,
+						"temperature": 50,
+						"name": "Saturday"
+					},
+					{
+						"condition": "bkn",
+						"date": "2026-12-12",
+						"description": "Mostly Cloudy",
+						"isDay": false,
+						"precipitationChance": 7,
+						"temperature": 44,
+						"name": "Saturday Night"
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-13",
+						"description": "Light Rain",
+						"isDay": true,
+						"precipitationChance": 78,
+						"temperature": 50,
+						"name": "Sunday"
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-13",
+						"description": "Light Rain",
+						"isDay": false,
+						"precipitationChance": 94,
+						"temperature": 43,
+						"name": "Sunday Night"
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-14",
+						"description": "Rain",
+						"isDay": true,
+						"precipitationChance": 94,
+						"temperature": 53,
+						"name": "Monday"
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-14",
+						"description": "Light Rain then Chance Rain And Snow",
+						"isDay": false,
+						"precipitationChance": 85,
+						"temperature": 33,
+						"name": "Monday Night"
+					}
+				],
+				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.4309&lon=-81.6624",
+				"history": [
+					{
+						"condition": "ovc",
+						"date": "2026-12-07",
+						"description": "Overcast",
+						"high": 59,
+						"low": 33,
+						"precipitation": 0
+					},
+					{
+						"condition": "few",
+						"date": "2026-12-08",
+						"description": "Mostly clear",
+						"high": 47,
+						"low": 31,
+						"precipitation": 0
+					},
+					{
+						"condition": "ovc",
+						"date": "2026-12-09",
+						"description": "Overcast",
+						"high": 49,
+						"low": 32,
+						"precipitation": 0
+					}
+				]
+			}
+		},
+		{
+			"condition": "Still draining",
+			"id": "royalview-red",
+			"location": "8664+8H Strongsville, Ohio",
+			"name": "Royalview - Red Loop",
+			"source": {
+				"name": "Cleveland Metroparks",
+				"url": "https://www.clevelandmetroparks.com/parks/visit/activities/mountain-biking/trail-status"
+			},
+			"status": "closed",
+			"timestamp": 1796821620000,
+			"updatedAt": "Dec 9, 08:07 AM",
+			"stale": false,
+			"weather": {
+				"condition": "bkn",
+				"date": "2026-12-10",
+				"description": "Mostly Cloudy",
+				"isDay": false,
+				"precipitationChance": 1,
+				"temperature": 41,
+				"periods": [
+					{
+						"condition": "ovc",
+						"date": "2026-12-10",
+						"description": "Cloudy then Rain And Snow Showers Likely",
+						"isDay": false,
+						"precipitationChance": 64,
+						"temperature": 34,
+						"name": "Tonight"
+					},
+					{
+						"condition": "snow",
+						"date": "2026-12-11",
+						"description": "Chance Rain And Snow Showers then Mostly Cloudy",
+						"isDay": true,
+						"precipitationChance": 61,
+						"temperature": 39,
+						"name": "Friday"
+					},
+					{
+						"condition": "sct",
+						"date": "2026-12-11",
+						"description": "Partly Cloudy",
+						"isDay": false,
+						"precipitationChance": 11,
+						"temperature": 28,
+						"name": "Friday Night"
+					},
+					{
+						"condition": "few",
+						"date": "2026-12-12",
+						"description": "Sunny",
+						"isDay": true,
+						"precipitationChance": 0,
+						"temperature": 48,
+						"name": "Saturday"
+					},
+					{
+						"condition": "bkn",
+						"date": "2026-12-12",
+						"description": "Mostly Cloudy",
+						"isDay": false,
+						"precipitationChance": 7,
+						"temperature": 43,
+						"name": "Saturday Night"
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-13",
+						"description": "Light Rain",
+						"isDay": true,
+						"precipitationChance": 77,
+						"temperature": 49,
+						"name": "Sunday"
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-13",
+						"description": "Light Rain",
+						"isDay": false,
+						"precipitationChance": 94,
+						"temperature": 42,
+						"name": "Sunday Night"
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-14",
+						"description": "Rain",
+						"isDay": true,
+						"precipitationChance": 94,
+						"temperature": 51,
+						"name": "Monday"
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-14",
+						"description": "Light Rain then Chance Rain And Snow",
+						"isDay": false,
+						"precipitationChance": 85,
+						"temperature": 32,
+						"name": "Monday Night"
+					}
+				],
+				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.3108&lon=-81.7936",
+				"history": [
+					{
+						"condition": "ovc",
+						"date": "2026-12-07",
+						"description": "Overcast",
+						"high": 59,
+						"low": 34,
+						"precipitation": 0
+					},
+					{
+						"condition": "skc",
+						"date": "2026-12-08",
+						"description": "Clear",
+						"high": 46,
+						"low": 31,
+						"precipitation": 0
+					},
+					{
+						"condition": "ovc",
+						"date": "2026-12-09",
+						"description": "Overcast",
+						"high": 48,
+						"low": 31,
+						"precipitation": 0
+					}
+				]
+			}
+		},
+		{
+			"condition": "Still draining",
+			"id": "royalview-yellow",
+			"location": "852W+87 Strongsville, Ohio",
+			"name": "Royalview - Yellow Loop",
+			"source": {
+				"name": "Cleveland Metroparks",
+				"url": "https://www.clevelandmetroparks.com/parks/visit/activities/mountain-biking/trail-status"
+			},
+			"status": "closed",
+			"timestamp": 1796821680000,
+			"updatedAt": "Dec 9, 08:08 AM",
+			"stale": false,
+			"weather": {
+				"condition": "bkn",
+				"date": "2026-12-10",
+				"description": "Mostly Cloudy",
+				"isDay": false,
+				"precipitationChance": 1,
+				"temperature": 40,
+				"periods": [
+					{
+						"condition": "ovc",
+						"date": "2026-12-10",
+						"description": "Cloudy then Rain And Snow Showers Likely",
+						"isDay": false,
+						"precipitationChance": 64,
+						"temperature": 35,
+						"name": "Tonight"
+					},
+					{
+						"condition": "snow",
+						"date": "2026-12-11",
+						"description": "Chance Rain And Snow Showers then Mostly Cloudy",
+						"isDay": true,
+						"precipitationChance": 61,
+						"temperature": 39,
+						"name": "Friday"
+					},
+					{
+						"condition": "sct",
+						"date": "2026-12-11",
+						"description": "Partly Cloudy",
+						"isDay": false,
+						"precipitationChance": 10,
+						"temperature": 28,
+						"name": "Friday Night"
+					},
+					{
+						"condition": "few",
+						"date": "2026-12-12",
+						"description": "Sunny",
+						"isDay": true,
+						"precipitationChance": 0,
+						"temperature": 48,
+						"name": "Saturday"
+					},
+					{
+						"condition": "bkn",
+						"date": "2026-12-12",
+						"description": "Mostly Cloudy",
+						"isDay": false,
+						"precipitationChance": 8,
+						"temperature": 43,
+						"name": "Saturday Night"
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-13",
+						"description": "Light Rain",
+						"isDay": true,
+						"precipitationChance": 78,
+						"temperature": 48,
+						"name": "Sunday"
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-13",
+						"description": "Light Rain",
+						"isDay": false,
+						"precipitationChance": 94,
+						"temperature": 42,
+						"name": "Sunday Night"
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-14",
+						"description": "Rain",
+						"isDay": true,
+						"precipitationChance": 94,
+						"temperature": 51,
+						"name": "Monday"
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-14",
+						"description": "Light Rain then Chance Rain And Snow",
+						"isDay": false,
+						"precipitationChance": 85,
+						"temperature": 32,
+						"name": "Monday Night"
+					}
+				],
+				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.3008&lon=-81.8043",
+				"history": [
+					{
+						"condition": "ovc",
+						"date": "2026-12-07",
+						"description": "Overcast",
+						"high": 58,
+						"low": 33,
+						"precipitation": 0
+					},
+					{
+						"condition": "skc",
+						"date": "2026-12-08",
+						"description": "Clear",
+						"high": 45,
+						"low": 30,
+						"precipitation": 0
+					},
+					{
+						"condition": "ovc",
+						"date": "2026-12-09",
+						"description": "Overcast",
+						"high": 47,
+						"low": 30,
+						"precipitation": 0
+					}
+				]
+			}
+		},
+		{
+			"condition": "No issues reported",
+			"id": "west-creek",
+			"location": "98Q4+68 Parma, Ohio",
+			"name": "West Creek - Mountain Bike Trails",
+			"source": {
+				"name": "Cleveland Metroparks",
+				"url": "https://www.clevelandmetroparks.com/parks/visit/activities/mountain-biking/trail-status"
+			},
+			"status": "open",
+			"timestamp": 1796917260000,
+			"updatedAt": "Dec 10, 10:41 AM",
+			"stale": false,
+			"weather": {
+				"condition": "bkn",
+				"date": "2026-12-10",
+				"description": "Mostly Cloudy",
+				"isDay": false,
+				"precipitationChance": 1,
+				"temperature": 41,
+				"periods": [
+					{
+						"condition": "ovc",
+						"date": "2026-12-10",
+						"description": "Cloudy then Rain And Snow Showers Likely",
+						"isDay": false,
+						"precipitationChance": 64,
+						"temperature": 36,
+						"name": "Tonight"
+					},
+					{
+						"condition": "snow",
+						"date": "2026-12-11",
+						"description": "Chance Rain And Snow Showers then Mostly Cloudy",
+						"isDay": true,
+						"precipitationChance": 60,
+						"temperature": 39,
+						"name": "Friday"
+					},
+					{
+						"condition": "sct",
+						"date": "2026-12-11",
+						"description": "Partly Cloudy",
+						"isDay": false,
+						"precipitationChance": 10,
+						"temperature": 28,
+						"name": "Friday Night"
+					},
+					{
+						"condition": "few",
+						"date": "2026-12-12",
+						"description": "Sunny",
+						"isDay": true,
+						"precipitationChance": 0,
+						"temperature": 48,
+						"name": "Saturday"
+					},
+					{
+						"condition": "bkn",
+						"date": "2026-12-12",
+						"description": "Mostly Cloudy",
+						"isDay": false,
+						"precipitationChance": 7,
+						"temperature": 44,
+						"name": "Saturday Night"
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-13",
+						"description": "Light Rain",
+						"isDay": true,
+						"precipitationChance": 77,
+						"temperature": 48,
+						"name": "Sunday"
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-13",
+						"description": "Light Rain",
+						"isDay": false,
+						"precipitationChance": 94,
+						"temperature": 43,
+						"name": "Sunday Night"
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-14",
+						"description": "Rain",
+						"isDay": true,
+						"precipitationChance": 94,
+						"temperature": 51,
+						"name": "Monday"
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-14",
+						"description": "Light Rain",
+						"isDay": false,
+						"precipitationChance": 85,
+						"temperature": 33,
+						"name": "Monday Night"
+					}
+				],
+				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.3881&lon=-81.6942",
+				"history": [
+					{
+						"condition": "rain",
+						"date": "2026-12-07",
+						"description": "Light drizzle",
+						"high": 58,
+						"low": 33,
+						"precipitation": 0.02
+					},
+					{
+						"condition": "skc",
+						"date": "2026-12-08",
+						"description": "Clear",
+						"high": 46,
+						"low": 30,
+						"precipitation": 0
+					},
+					{
+						"condition": "fog",
+						"date": "2026-12-09",
+						"description": "Fog",
+						"high": 49,
+						"low": 32,
+						"precipitation": 0
+					}
+				]
+			}
+		},
 		{
 			"condition": "12/7/26 The trails remain closed due to wet conditions.",
 			"id": "hampton-hills",
@@ -25,20 +1081,11 @@
 			"weather": {
 				"condition": "bkn",
 				"date": "2026-12-10",
-				"description": "Partly Sunny",
-				"isDay": true,
+				"description": "Mostly Cloudy",
+				"isDay": false,
 				"precipitationChance": 1,
-				"temperature": 44,
+				"temperature": 41,
 				"periods": [
-					{
-						"condition": "bkn",
-						"date": "2026-12-10",
-						"description": "Partly Sunny",
-						"isDay": true,
-						"precipitationChance": 1,
-						"temperature": 48,
-						"name": "This Afternoon"
-					},
 					{
 						"condition": "ovc",
 						"date": "2026-12-10",
@@ -160,26 +1207,17 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=105"
 			},
 			"status": "open",
-			"timestamp": 1789167199464,
 			"updatedAt": "3 months ago",
+			"timestamp": 1789170812331,
 			"stale": true,
 			"weather": {
 				"condition": "bkn",
 				"date": "2026-12-10",
 				"description": "Mostly Cloudy",
-				"isDay": true,
+				"isDay": false,
 				"precipitationChance": 1,
-				"temperature": 44,
+				"temperature": 40,
 				"periods": [
-					{
-						"condition": "bkn",
-						"date": "2026-12-10",
-						"description": "Mostly Cloudy",
-						"isDay": true,
-						"precipitationChance": 1,
-						"temperature": 48,
-						"name": "This Afternoon"
-					},
 					{
 						"condition": "ovc",
 						"date": "2026-12-10",
@@ -301,26 +1339,17 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=115"
 			},
 			"status": "closed",
-			"timestamp": 1796813599462,
-			"updatedAt": "36 hours ago",
+			"timestamp": 1796813612330,
+			"updatedAt": "37 hours ago",
 			"stale": false,
 			"weather": {
 				"condition": "bkn",
 				"date": "2026-12-10",
-				"description": "Partly Sunny",
-				"isDay": true,
+				"description": "Mostly Cloudy",
+				"isDay": false,
 				"precipitationChance": 1,
-				"temperature": 44,
+				"temperature": 41,
 				"periods": [
-					{
-						"condition": "bkn",
-						"date": "2026-12-10",
-						"description": "Partly Sunny",
-						"isDay": true,
-						"precipitationChance": 1,
-						"temperature": 48,
-						"name": "This Afternoon"
-					},
 					{
 						"condition": "ovc",
 						"date": "2026-12-10",
@@ -442,26 +1471,17 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=109"
 			},
 			"status": "closed",
-			"timestamp": 1796781199462,
-			"updatedAt": "45 hours ago",
+			"timestamp": 1796781212330,
+			"updatedAt": "46 hours ago",
 			"stale": false,
 			"weather": {
 				"condition": "bkn",
 				"date": "2026-12-10",
 				"description": "Mostly Cloudy",
-				"isDay": true,
+				"isDay": false,
 				"precipitationChance": 1,
-				"temperature": 44,
+				"temperature": 42,
 				"periods": [
-					{
-						"condition": "bkn",
-						"date": "2026-12-10",
-						"description": "Partly Sunny",
-						"isDay": true,
-						"precipitationChance": 1,
-						"temperature": 48,
-						"name": "This Afternoon"
-					},
 					{
 						"condition": "bkn",
 						"date": "2026-12-10",
@@ -583,26 +1603,17 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=112"
 			},
 			"status": "closed",
-			"timestamp": 1796683999462,
+			"timestamp": 1796687612330,
 			"updatedAt": "3 days ago",
 			"stale": false,
 			"weather": {
 				"condition": "bkn",
 				"date": "2026-12-10",
-				"description": "Partly Sunny",
-				"isDay": true,
+				"description": "Mostly Cloudy",
+				"isDay": false,
 				"precipitationChance": 1,
-				"temperature": 45,
+				"temperature": 43,
 				"periods": [
-					{
-						"condition": "bkn",
-						"date": "2026-12-10",
-						"description": "Partly Sunny",
-						"isDay": true,
-						"precipitationChance": 1,
-						"temperature": 49,
-						"name": "This Afternoon"
-					},
 					{
 						"condition": "ovc",
 						"date": "2026-12-10",
@@ -724,26 +1735,17 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=117"
 			},
 			"status": "closed",
-			"timestamp": 1795906399463,
+			"timestamp": 1795910012330,
 			"updatedAt": "12 days ago",
 			"stale": true,
 			"weather": {
 				"condition": "bkn",
 				"date": "2026-12-10",
-				"description": "Partly Sunny",
-				"isDay": true,
+				"description": "Mostly Cloudy",
+				"isDay": false,
 				"precipitationChance": 1,
-				"temperature": 43,
+				"temperature": 40,
 				"periods": [
-					{
-						"condition": "bkn",
-						"date": "2026-12-10",
-						"description": "Partly Sunny",
-						"isDay": true,
-						"precipitationChance": 1,
-						"temperature": 48,
-						"name": "This Afternoon"
-					},
 					{
 						"condition": "bkn",
 						"date": "2026-12-10",
@@ -865,26 +1867,17 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=116"
 			},
 			"status": "open",
-			"timestamp": 1795906399463,
+			"timestamp": 1795910012330,
 			"updatedAt": "12 days ago",
 			"stale": true,
 			"weather": {
 				"condition": "bkn",
 				"date": "2026-12-10",
-				"description": "Partly Sunny",
-				"isDay": true,
+				"description": "Mostly Cloudy",
+				"isDay": false,
 				"precipitationChance": 1,
-				"temperature": 44,
+				"temperature": 42,
 				"periods": [
-					{
-						"condition": "sct",
-						"date": "2026-12-10",
-						"description": "Mostly Sunny",
-						"isDay": true,
-						"precipitationChance": 1,
-						"temperature": 47,
-						"name": "This Afternoon"
-					},
 					{
 						"condition": "ovc",
 						"date": "2026-12-10",
@@ -1006,26 +1999,17 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=106"
 			},
 			"status": "open",
-			"timestamp": 1795733599463,
+			"timestamp": 1795737212330,
 			"updatedAt": "2 weeks ago",
 			"stale": true,
 			"weather": {
 				"condition": "bkn",
 				"date": "2026-12-10",
-				"description": "Partly Sunny",
-				"isDay": true,
+				"description": "Mostly Cloudy",
+				"isDay": false,
 				"precipitationChance": 0,
-				"temperature": 44,
+				"temperature": 42,
 				"periods": [
-					{
-						"condition": "bkn",
-						"date": "2026-12-10",
-						"description": "Partly Sunny",
-						"isDay": true,
-						"precipitationChance": 0,
-						"temperature": 48,
-						"name": "This Afternoon"
-					},
 					{
 						"condition": "bkn",
 						"date": "2026-12-10",
@@ -1147,26 +2131,17 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=110"
 			},
 			"status": "open",
-			"timestamp": 1795128799463,
+			"timestamp": 1795132412331,
 			"updatedAt": "3 weeks ago",
 			"stale": true,
 			"weather": {
 				"condition": "bkn",
 				"date": "2026-12-10",
 				"description": "Mostly Cloudy",
-				"isDay": true,
+				"isDay": false,
 				"precipitationChance": 1,
-				"temperature": 44,
+				"temperature": 40,
 				"periods": [
-					{
-						"condition": "bkn",
-						"date": "2026-12-10",
-						"description": "Partly Sunny",
-						"isDay": true,
-						"precipitationChance": 1,
-						"temperature": 48,
-						"name": "This Afternoon"
-					},
 					{
 						"condition": "ovc",
 						"date": "2026-12-10",
@@ -1288,32 +2263,23 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=113"
 			},
 			"status": "closed",
-			"timestamp": 1794523999463,
+			"timestamp": 1794527612331,
 			"updatedAt": "4 weeks ago",
 			"stale": true,
 			"weather": {
 				"condition": "bkn",
 				"date": "2026-12-10",
 				"description": "Mostly Cloudy",
-				"isDay": true,
-				"precipitationChance": 0,
-				"temperature": 47,
+				"isDay": false,
+				"precipitationChance": 2,
+				"temperature": 45,
 				"periods": [
 					{
 						"condition": "bkn",
 						"date": "2026-12-10",
-						"description": "Mostly Cloudy",
-						"isDay": true,
-						"precipitationChance": 0,
-						"temperature": 50,
-						"name": "This Afternoon"
-					},
-					{
-						"condition": "bkn",
-						"date": "2026-12-10",
-						"description": "Mostly Cloudy then Slight Chance Light Rain",
+						"description": "Mostly Cloudy then Slight Chance Rain Showers",
 						"isDay": false,
-						"precipitationChance": 18,
+						"precipitationChance": 20,
 						"temperature": 34,
 						"name": "Tonight"
 					},
@@ -1322,7 +2288,7 @@
 						"date": "2026-12-11",
 						"description": "Partly Sunny",
 						"isDay": true,
-						"precipitationChance": 4,
+						"precipitationChance": 7,
 						"temperature": 43,
 						"name": "Friday"
 					},
@@ -1429,26 +2395,17 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=114"
 			},
 			"status": "open",
-			"timestamp": 1793919199464,
+			"timestamp": 1793922812331,
 			"updatedAt": "5 weeks ago",
 			"stale": true,
 			"weather": {
 				"condition": "bkn",
 				"date": "2026-12-10",
 				"description": "Mostly Cloudy",
-				"isDay": true,
+				"isDay": false,
 				"precipitationChance": 1,
-				"temperature": 44,
+				"temperature": 41,
 				"periods": [
-					{
-						"condition": "bkn",
-						"date": "2026-12-10",
-						"description": "Mostly Cloudy",
-						"isDay": true,
-						"precipitationChance": 1,
-						"temperature": 48,
-						"name": "This Afternoon"
-					},
 					{
 						"condition": "ovc",
 						"date": "2026-12-10",
@@ -1570,26 +2527,17 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=114"
 			},
 			"status": "open",
-			"timestamp": 1793919199464,
+			"timestamp": 1793922812331,
 			"updatedAt": "5 weeks ago",
 			"stale": true,
 			"weather": {
 				"condition": "bkn",
 				"date": "2026-12-10",
 				"description": "Mostly Cloudy",
-				"isDay": true,
+				"isDay": false,
 				"precipitationChance": 1,
-				"temperature": 44,
+				"temperature": 41,
 				"periods": [
-					{
-						"condition": "bkn",
-						"date": "2026-12-10",
-						"description": "Mostly Cloudy",
-						"isDay": true,
-						"precipitationChance": 1,
-						"temperature": 48,
-						"name": "This Afternoon"
-					},
 					{
 						"condition": "ovc",
 						"date": "2026-12-10",
@@ -1711,26 +2659,17 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=107"
 			},
 			"status": "caution",
-			"timestamp": 1789167199464,
+			"timestamp": 1789170812331,
 			"updatedAt": "3 months ago",
 			"stale": true,
 			"weather": {
 				"condition": "bkn",
 				"date": "2026-12-10",
-				"description": "Partly Sunny",
-				"isDay": true,
+				"description": "Mostly Cloudy",
+				"isDay": false,
 				"precipitationChance": 1,
-				"temperature": 44,
+				"temperature": 41,
 				"periods": [
-					{
-						"condition": "bkn",
-						"date": "2026-12-10",
-						"description": "Partly Sunny",
-						"isDay": true,
-						"precipitationChance": 1,
-						"temperature": 48,
-						"name": "This Afternoon"
-					},
 					{
 						"condition": "bkn",
 						"date": "2026-12-10",
@@ -1852,26 +2791,17 @@
 			},
 			"condition": "Open now until 10:00 PM. Today's hours 12:00 PM-10:00 PM - Regular season.",
 			"status": "open",
-			"timestamp": 1796878828966,
+			"timestamp": 1796878832680,
 			"updatedAt": "Updated daily from the published schedule",
 			"stale": false,
 			"weather": {
 				"condition": "bkn",
 				"date": "2026-12-10",
-				"description": "Partly Sunny",
-				"isDay": true,
+				"description": "Mostly Cloudy",
+				"isDay": false,
 				"precipitationChance": 1,
-				"temperature": 45,
+				"temperature": 42,
 				"periods": [
-					{
-						"condition": "bkn",
-						"date": "2026-12-10",
-						"description": "Partly Sunny",
-						"isDay": true,
-						"precipitationChance": 1,
-						"temperature": 49,
-						"name": "This Afternoon"
-					},
 					{
 						"condition": "ovc",
 						"date": "2026-12-10",
@@ -1984,1134 +2914,6 @@
 			}
 		},
 		{
-			"id": "bedford-olander",
-			"location": "9C5P+GH Walton Hills, Ohio",
-			"name": "Bedford - Olander Lot",
-			"source": {
-				"name": "CAMBA Trailmate",
-				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=2"
-			},
-			"condition": "No live data. Check the link below for current conditions.",
-			"status": "open",
-			"timestamp": 1796820799461,
-			"updatedAt": "34 hours ago",
-			"stale": false,
-			"weather": {
-				"condition": "bkn",
-				"date": "2026-12-10",
-				"description": "Partly Sunny",
-				"isDay": true,
-				"precipitationChance": 1,
-				"temperature": 45,
-				"periods": [
-					{
-						"condition": "bkn",
-						"date": "2026-12-10",
-						"description": "Partly Sunny",
-						"isDay": true,
-						"precipitationChance": 1,
-						"temperature": 49,
-						"name": "This Afternoon"
-					},
-					{
-						"condition": "ovc",
-						"date": "2026-12-10",
-						"description": "Cloudy then Rain And Snow Showers Likely",
-						"isDay": false,
-						"precipitationChance": 63,
-						"temperature": 34,
-						"name": "Tonight"
-					},
-					{
-						"condition": "snow",
-						"date": "2026-12-11",
-						"description": "Chance Rain And Snow Showers then Mostly Cloudy",
-						"isDay": true,
-						"precipitationChance": 63,
-						"temperature": 40,
-						"name": "Friday"
-					},
-					{
-						"condition": "sct",
-						"date": "2026-12-11",
-						"description": "Partly Cloudy",
-						"isDay": false,
-						"precipitationChance": 11,
-						"temperature": 28,
-						"name": "Friday Night"
-					},
-					{
-						"condition": "few",
-						"date": "2026-12-12",
-						"description": "Sunny",
-						"isDay": true,
-						"precipitationChance": 0,
-						"temperature": 49,
-						"name": "Saturday"
-					},
-					{
-						"condition": "bkn",
-						"date": "2026-12-12",
-						"description": "Mostly Cloudy",
-						"isDay": false,
-						"precipitationChance": 6,
-						"temperature": 43,
-						"name": "Saturday Night"
-					},
-					{
-						"condition": "rain",
-						"date": "2026-12-13",
-						"description": "Light Rain Likely",
-						"isDay": true,
-						"precipitationChance": 73,
-						"temperature": 50,
-						"name": "Sunday"
-					},
-					{
-						"condition": "rain",
-						"date": "2026-12-13",
-						"description": "Light Rain",
-						"isDay": false,
-						"precipitationChance": 94,
-						"temperature": 42,
-						"name": "Sunday Night"
-					},
-					{
-						"condition": "rain",
-						"date": "2026-12-14",
-						"description": "Rain",
-						"isDay": true,
-						"precipitationChance": 94,
-						"temperature": 53,
-						"name": "Monday"
-					},
-					{
-						"condition": "rain",
-						"date": "2026-12-14",
-						"description": "Light Rain then Chance Rain And Snow",
-						"isDay": false,
-						"precipitationChance": 85,
-						"temperature": 32,
-						"name": "Monday Night"
-					}
-				],
-				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.3588&lon=-81.5636",
-				"history": [
-					{
-						"condition": "rain",
-						"date": "2026-12-07",
-						"description": "Heavy rain",
-						"high": 59,
-						"low": 33,
-						"precipitation": 0.35
-					},
-					{
-						"condition": "skc",
-						"date": "2026-12-08",
-						"description": "Clear",
-						"high": 46,
-						"low": 30,
-						"precipitation": 0
-					},
-					{
-						"condition": "fog",
-						"date": "2026-12-09",
-						"description": "Fog",
-						"high": 48,
-						"low": 31,
-						"precipitation": 0
-					}
-				]
-			}
-		},
-		{
-			"id": "bedford-farley",
-			"location": "9CFM+2R Walton Hills, Ohio",
-			"name": "Bedford - Farley Lot",
-			"source": {
-				"name": "CAMBA Trailmate",
-				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=2"
-			},
-			"condition": "No live data. Check the link below for current conditions.",
-			"status": "open",
-			"timestamp": 1796820799461,
-			"updatedAt": "34 hours ago",
-			"stale": false,
-			"weather": {
-				"condition": "bkn",
-				"date": "2026-12-10",
-				"description": "Partly Sunny",
-				"isDay": true,
-				"precipitationChance": 1,
-				"temperature": 45,
-				"periods": [
-					{
-						"condition": "bkn",
-						"date": "2026-12-10",
-						"description": "Partly Sunny",
-						"isDay": true,
-						"precipitationChance": 1,
-						"temperature": 49,
-						"name": "This Afternoon"
-					},
-					{
-						"condition": "ovc",
-						"date": "2026-12-10",
-						"description": "Cloudy then Rain And Snow Showers Likely",
-						"isDay": false,
-						"precipitationChance": 64,
-						"temperature": 35,
-						"name": "Tonight"
-					},
-					{
-						"condition": "snow",
-						"date": "2026-12-11",
-						"description": "Chance Rain And Snow Showers then Mostly Cloudy",
-						"isDay": true,
-						"precipitationChance": 63,
-						"temperature": 40,
-						"name": "Friday"
-					},
-					{
-						"condition": "sct",
-						"date": "2026-12-11",
-						"description": "Partly Cloudy",
-						"isDay": false,
-						"precipitationChance": 11,
-						"temperature": 28,
-						"name": "Friday Night"
-					},
-					{
-						"condition": "few",
-						"date": "2026-12-12",
-						"description": "Sunny",
-						"isDay": true,
-						"precipitationChance": 0,
-						"temperature": 49,
-						"name": "Saturday"
-					},
-					{
-						"condition": "bkn",
-						"date": "2026-12-12",
-						"description": "Mostly Cloudy",
-						"isDay": false,
-						"precipitationChance": 6,
-						"temperature": 43,
-						"name": "Saturday Night"
-					},
-					{
-						"condition": "rain",
-						"date": "2026-12-13",
-						"description": "Light Rain Likely",
-						"isDay": true,
-						"precipitationChance": 73,
-						"temperature": 50,
-						"name": "Sunday"
-					},
-					{
-						"condition": "rain",
-						"date": "2026-12-13",
-						"description": "Light Rain",
-						"isDay": false,
-						"precipitationChance": 94,
-						"temperature": 43,
-						"name": "Sunday Night"
-					},
-					{
-						"condition": "rain",
-						"date": "2026-12-14",
-						"description": "Rain",
-						"isDay": true,
-						"precipitationChance": 94,
-						"temperature": 53,
-						"name": "Monday"
-					},
-					{
-						"condition": "rain",
-						"date": "2026-12-14",
-						"description": "Light Rain then Chance Rain And Snow",
-						"isDay": false,
-						"precipitationChance": 85,
-						"temperature": 32,
-						"name": "Monday Night"
-					}
-				],
-				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.3726&lon=-81.5654",
-				"history": [
-					{
-						"condition": "rain",
-						"date": "2026-12-07",
-						"description": "Rain",
-						"high": 58,
-						"low": 33,
-						"precipitation": 0.17
-					},
-					{
-						"condition": "fog",
-						"date": "2026-12-08",
-						"description": "Fog",
-						"high": 46,
-						"low": 28,
-						"precipitation": 0
-					},
-					{
-						"condition": "fog",
-						"date": "2026-12-09",
-						"description": "Fog",
-						"high": 48,
-						"low": 31,
-						"precipitation": 0
-					}
-				]
-			}
-		},
-		{
-			"id": "oec-flow",
-			"location": "C8JQ+92 Cuyahoga Heights, Ohio",
-			"name": "Ohio & Erie Canal - Flow Trail",
-			"source": {
-				"name": "CAMBA Trailmate",
-				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=6"
-			},
-			"condition": "No live data. Check the link below for current conditions.",
-			"status": "closed",
-			"timestamp": 1796907199461,
-			"updatedAt": "10 hours ago",
-			"stale": false,
-			"weather": {
-				"condition": "bkn",
-				"date": "2026-12-10",
-				"description": "Partly Sunny",
-				"isDay": true,
-				"precipitationChance": 1,
-				"temperature": 45,
-				"periods": [
-					{
-						"condition": "sct",
-						"date": "2026-12-10",
-						"description": "Mostly Sunny",
-						"isDay": true,
-						"precipitationChance": 1,
-						"temperature": 50,
-						"name": "This Afternoon"
-					},
-					{
-						"condition": "ovc",
-						"date": "2026-12-10",
-						"description": "Cloudy then Rain And Snow Showers Likely",
-						"isDay": false,
-						"precipitationChance": 63,
-						"temperature": 36,
-						"name": "Tonight"
-					},
-					{
-						"condition": "rain_showers",
-						"date": "2026-12-11",
-						"description": "Rain Showers Likely then Mostly Cloudy",
-						"isDay": true,
-						"precipitationChance": 59,
-						"temperature": 40,
-						"name": "Friday"
-					},
-					{
-						"condition": "sct",
-						"date": "2026-12-11",
-						"description": "Partly Cloudy",
-						"isDay": false,
-						"precipitationChance": 9,
-						"temperature": 29,
-						"name": "Friday Night"
-					},
-					{
-						"condition": "few",
-						"date": "2026-12-12",
-						"description": "Sunny",
-						"isDay": true,
-						"precipitationChance": 0,
-						"temperature": 50,
-						"name": "Saturday"
-					},
-					{
-						"condition": "bkn",
-						"date": "2026-12-12",
-						"description": "Mostly Cloudy",
-						"isDay": false,
-						"precipitationChance": 7,
-						"temperature": 44,
-						"name": "Saturday Night"
-					},
-					{
-						"condition": "rain",
-						"date": "2026-12-13",
-						"description": "Light Rain",
-						"isDay": true,
-						"precipitationChance": 78,
-						"temperature": 50,
-						"name": "Sunday"
-					},
-					{
-						"condition": "rain",
-						"date": "2026-12-13",
-						"description": "Light Rain",
-						"isDay": false,
-						"precipitationChance": 94,
-						"temperature": 43,
-						"name": "Sunday Night"
-					},
-					{
-						"condition": "rain",
-						"date": "2026-12-14",
-						"description": "Rain",
-						"isDay": true,
-						"precipitationChance": 94,
-						"temperature": 53,
-						"name": "Monday"
-					},
-					{
-						"condition": "rain",
-						"date": "2026-12-14",
-						"description": "Light Rain then Chance Rain And Snow",
-						"isDay": false,
-						"precipitationChance": 85,
-						"temperature": 33,
-						"name": "Monday Night"
-					}
-				],
-				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.4309&lon=-81.6624",
-				"history": [
-					{
-						"condition": "ovc",
-						"date": "2026-12-07",
-						"description": "Overcast",
-						"high": 59,
-						"low": 33,
-						"precipitation": 0
-					},
-					{
-						"condition": "few",
-						"date": "2026-12-08",
-						"description": "Mostly clear",
-						"high": 47,
-						"low": 31,
-						"precipitation": 0
-					},
-					{
-						"condition": "ovc",
-						"date": "2026-12-09",
-						"description": "Overcast",
-						"high": 49,
-						"low": 32,
-						"precipitation": 0
-					}
-				]
-			}
-		},
-		{
-			"id": "oec-primitive",
-			"location": "C8JQ+92 Cuyahoga Heights, Ohio",
-			"name": "Ohio & Erie Canal - Primitive Loop & Canal Trail",
-			"source": {
-				"name": "CAMBA Trailmate",
-				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=4"
-			},
-			"condition": "No live data. Check the link below for current conditions.",
-			"status": "open",
-			"timestamp": 1796824399461,
-			"updatedAt": "33 hours ago",
-			"stale": false,
-			"weather": {
-				"condition": "bkn",
-				"date": "2026-12-10",
-				"description": "Partly Sunny",
-				"isDay": true,
-				"precipitationChance": 1,
-				"temperature": 45,
-				"periods": [
-					{
-						"condition": "sct",
-						"date": "2026-12-10",
-						"description": "Mostly Sunny",
-						"isDay": true,
-						"precipitationChance": 1,
-						"temperature": 50,
-						"name": "This Afternoon"
-					},
-					{
-						"condition": "ovc",
-						"date": "2026-12-10",
-						"description": "Cloudy then Rain And Snow Showers Likely",
-						"isDay": false,
-						"precipitationChance": 63,
-						"temperature": 36,
-						"name": "Tonight"
-					},
-					{
-						"condition": "rain_showers",
-						"date": "2026-12-11",
-						"description": "Rain Showers Likely then Mostly Cloudy",
-						"isDay": true,
-						"precipitationChance": 59,
-						"temperature": 40,
-						"name": "Friday"
-					},
-					{
-						"condition": "sct",
-						"date": "2026-12-11",
-						"description": "Partly Cloudy",
-						"isDay": false,
-						"precipitationChance": 9,
-						"temperature": 29,
-						"name": "Friday Night"
-					},
-					{
-						"condition": "few",
-						"date": "2026-12-12",
-						"description": "Sunny",
-						"isDay": true,
-						"precipitationChance": 0,
-						"temperature": 50,
-						"name": "Saturday"
-					},
-					{
-						"condition": "bkn",
-						"date": "2026-12-12",
-						"description": "Mostly Cloudy",
-						"isDay": false,
-						"precipitationChance": 7,
-						"temperature": 44,
-						"name": "Saturday Night"
-					},
-					{
-						"condition": "rain",
-						"date": "2026-12-13",
-						"description": "Light Rain",
-						"isDay": true,
-						"precipitationChance": 78,
-						"temperature": 50,
-						"name": "Sunday"
-					},
-					{
-						"condition": "rain",
-						"date": "2026-12-13",
-						"description": "Light Rain",
-						"isDay": false,
-						"precipitationChance": 94,
-						"temperature": 43,
-						"name": "Sunday Night"
-					},
-					{
-						"condition": "rain",
-						"date": "2026-12-14",
-						"description": "Rain",
-						"isDay": true,
-						"precipitationChance": 94,
-						"temperature": 53,
-						"name": "Monday"
-					},
-					{
-						"condition": "rain",
-						"date": "2026-12-14",
-						"description": "Light Rain then Chance Rain And Snow",
-						"isDay": false,
-						"precipitationChance": 85,
-						"temperature": 33,
-						"name": "Monday Night"
-					}
-				],
-				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.4309&lon=-81.6624",
-				"history": [
-					{
-						"condition": "ovc",
-						"date": "2026-12-07",
-						"description": "Overcast",
-						"high": 59,
-						"low": 33,
-						"precipitation": 0
-					},
-					{
-						"condition": "few",
-						"date": "2026-12-08",
-						"description": "Mostly clear",
-						"high": 47,
-						"low": 31,
-						"precipitation": 0
-					},
-					{
-						"condition": "ovc",
-						"date": "2026-12-09",
-						"description": "Overcast",
-						"high": 49,
-						"low": 32,
-						"precipitation": 0
-					}
-				]
-			}
-		},
-		{
-			"id": "oec-pump",
-			"location": "C8JQ+92 Cuyahoga Heights, Ohio",
-			"name": "Ohio & Erie Canal - Pump Track",
-			"source": {
-				"name": "CAMBA Trailmate",
-				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=7"
-			},
-			"condition": "No live data. Check the link below for current conditions.",
-			"status": "open",
-			"timestamp": 1796824399461,
-			"updatedAt": "33 hours ago",
-			"stale": false,
-			"weather": {
-				"condition": "bkn",
-				"date": "2026-12-10",
-				"description": "Partly Sunny",
-				"isDay": true,
-				"precipitationChance": 1,
-				"temperature": 45,
-				"periods": [
-					{
-						"condition": "sct",
-						"date": "2026-12-10",
-						"description": "Mostly Sunny",
-						"isDay": true,
-						"precipitationChance": 1,
-						"temperature": 50,
-						"name": "This Afternoon"
-					},
-					{
-						"condition": "ovc",
-						"date": "2026-12-10",
-						"description": "Cloudy then Rain And Snow Showers Likely",
-						"isDay": false,
-						"precipitationChance": 63,
-						"temperature": 36,
-						"name": "Tonight"
-					},
-					{
-						"condition": "rain_showers",
-						"date": "2026-12-11",
-						"description": "Rain Showers Likely then Mostly Cloudy",
-						"isDay": true,
-						"precipitationChance": 59,
-						"temperature": 40,
-						"name": "Friday"
-					},
-					{
-						"condition": "sct",
-						"date": "2026-12-11",
-						"description": "Partly Cloudy",
-						"isDay": false,
-						"precipitationChance": 9,
-						"temperature": 29,
-						"name": "Friday Night"
-					},
-					{
-						"condition": "few",
-						"date": "2026-12-12",
-						"description": "Sunny",
-						"isDay": true,
-						"precipitationChance": 0,
-						"temperature": 50,
-						"name": "Saturday"
-					},
-					{
-						"condition": "bkn",
-						"date": "2026-12-12",
-						"description": "Mostly Cloudy",
-						"isDay": false,
-						"precipitationChance": 7,
-						"temperature": 44,
-						"name": "Saturday Night"
-					},
-					{
-						"condition": "rain",
-						"date": "2026-12-13",
-						"description": "Light Rain",
-						"isDay": true,
-						"precipitationChance": 78,
-						"temperature": 50,
-						"name": "Sunday"
-					},
-					{
-						"condition": "rain",
-						"date": "2026-12-13",
-						"description": "Light Rain",
-						"isDay": false,
-						"precipitationChance": 94,
-						"temperature": 43,
-						"name": "Sunday Night"
-					},
-					{
-						"condition": "rain",
-						"date": "2026-12-14",
-						"description": "Rain",
-						"isDay": true,
-						"precipitationChance": 94,
-						"temperature": 53,
-						"name": "Monday"
-					},
-					{
-						"condition": "rain",
-						"date": "2026-12-14",
-						"description": "Light Rain then Chance Rain And Snow",
-						"isDay": false,
-						"precipitationChance": 85,
-						"temperature": 33,
-						"name": "Monday Night"
-					}
-				],
-				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.4309&lon=-81.6624",
-				"history": [
-					{
-						"condition": "ovc",
-						"date": "2026-12-07",
-						"description": "Overcast",
-						"high": 59,
-						"low": 33,
-						"precipitation": 0
-					},
-					{
-						"condition": "few",
-						"date": "2026-12-08",
-						"description": "Mostly clear",
-						"high": 47,
-						"low": 31,
-						"precipitation": 0
-					},
-					{
-						"condition": "ovc",
-						"date": "2026-12-09",
-						"description": "Overcast",
-						"high": 49,
-						"low": 32,
-						"precipitation": 0
-					}
-				]
-			}
-		},
-		{
-			"id": "royalview-red",
-			"location": "8664+8H Strongsville, Ohio",
-			"name": "Royalview - Red Loop",
-			"source": {
-				"name": "CAMBA Trailmate",
-				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=3"
-			},
-			"condition": "Still draining",
-			"status": "closed",
-			"timestamp": 1796820799462,
-			"updatedAt": "34 hours ago",
-			"stale": false,
-			"weather": {
-				"condition": "bkn",
-				"date": "2026-12-10",
-				"description": "Partly Sunny",
-				"isDay": true,
-				"precipitationChance": 1,
-				"temperature": 44,
-				"periods": [
-					{
-						"condition": "bkn",
-						"date": "2026-12-10",
-						"description": "Partly Sunny",
-						"isDay": true,
-						"precipitationChance": 1,
-						"temperature": 48,
-						"name": "This Afternoon"
-					},
-					{
-						"condition": "ovc",
-						"date": "2026-12-10",
-						"description": "Cloudy then Rain And Snow Showers Likely",
-						"isDay": false,
-						"precipitationChance": 64,
-						"temperature": 34,
-						"name": "Tonight"
-					},
-					{
-						"condition": "snow",
-						"date": "2026-12-11",
-						"description": "Chance Rain And Snow Showers then Mostly Cloudy",
-						"isDay": true,
-						"precipitationChance": 61,
-						"temperature": 39,
-						"name": "Friday"
-					},
-					{
-						"condition": "sct",
-						"date": "2026-12-11",
-						"description": "Partly Cloudy",
-						"isDay": false,
-						"precipitationChance": 11,
-						"temperature": 28,
-						"name": "Friday Night"
-					},
-					{
-						"condition": "few",
-						"date": "2026-12-12",
-						"description": "Sunny",
-						"isDay": true,
-						"precipitationChance": 0,
-						"temperature": 48,
-						"name": "Saturday"
-					},
-					{
-						"condition": "bkn",
-						"date": "2026-12-12",
-						"description": "Mostly Cloudy",
-						"isDay": false,
-						"precipitationChance": 7,
-						"temperature": 43,
-						"name": "Saturday Night"
-					},
-					{
-						"condition": "rain",
-						"date": "2026-12-13",
-						"description": "Light Rain",
-						"isDay": true,
-						"precipitationChance": 77,
-						"temperature": 49,
-						"name": "Sunday"
-					},
-					{
-						"condition": "rain",
-						"date": "2026-12-13",
-						"description": "Light Rain",
-						"isDay": false,
-						"precipitationChance": 94,
-						"temperature": 42,
-						"name": "Sunday Night"
-					},
-					{
-						"condition": "rain",
-						"date": "2026-12-14",
-						"description": "Rain",
-						"isDay": true,
-						"precipitationChance": 94,
-						"temperature": 51,
-						"name": "Monday"
-					},
-					{
-						"condition": "rain",
-						"date": "2026-12-14",
-						"description": "Light Rain then Chance Rain And Snow",
-						"isDay": false,
-						"precipitationChance": 85,
-						"temperature": 32,
-						"name": "Monday Night"
-					}
-				],
-				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.3108&lon=-81.7936",
-				"history": [
-					{
-						"condition": "ovc",
-						"date": "2026-12-07",
-						"description": "Overcast",
-						"high": 59,
-						"low": 34,
-						"precipitation": 0
-					},
-					{
-						"condition": "skc",
-						"date": "2026-12-08",
-						"description": "Clear",
-						"high": 46,
-						"low": 31,
-						"precipitation": 0
-					},
-					{
-						"condition": "ovc",
-						"date": "2026-12-09",
-						"description": "Overcast",
-						"high": 48,
-						"low": 31,
-						"precipitation": 0
-					}
-				]
-			}
-		},
-		{
-			"id": "royalview-yellow",
-			"location": "852W+87 Strongsville, Ohio",
-			"name": "Royalview - Yellow Loop",
-			"source": {
-				"name": "CAMBA Trailmate",
-				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=8"
-			},
-			"condition": "Still draining",
-			"status": "closed",
-			"timestamp": 1796820799462,
-			"updatedAt": "34 hours ago",
-			"stale": false,
-			"weather": {
-				"condition": "bkn",
-				"date": "2026-12-10",
-				"description": "Mostly Cloudy",
-				"isDay": true,
-				"precipitationChance": 1,
-				"temperature": 44,
-				"periods": [
-					{
-						"condition": "sct",
-						"date": "2026-12-10",
-						"description": "Mostly Sunny",
-						"isDay": true,
-						"precipitationChance": 1,
-						"temperature": 48,
-						"name": "This Afternoon"
-					},
-					{
-						"condition": "ovc",
-						"date": "2026-12-10",
-						"description": "Cloudy then Rain And Snow Showers Likely",
-						"isDay": false,
-						"precipitationChance": 64,
-						"temperature": 35,
-						"name": "Tonight"
-					},
-					{
-						"condition": "snow",
-						"date": "2026-12-11",
-						"description": "Chance Rain And Snow Showers then Mostly Cloudy",
-						"isDay": true,
-						"precipitationChance": 61,
-						"temperature": 39,
-						"name": "Friday"
-					},
-					{
-						"condition": "sct",
-						"date": "2026-12-11",
-						"description": "Partly Cloudy",
-						"isDay": false,
-						"precipitationChance": 10,
-						"temperature": 28,
-						"name": "Friday Night"
-					},
-					{
-						"condition": "few",
-						"date": "2026-12-12",
-						"description": "Sunny",
-						"isDay": true,
-						"precipitationChance": 0,
-						"temperature": 48,
-						"name": "Saturday"
-					},
-					{
-						"condition": "bkn",
-						"date": "2026-12-12",
-						"description": "Mostly Cloudy",
-						"isDay": false,
-						"precipitationChance": 8,
-						"temperature": 43,
-						"name": "Saturday Night"
-					},
-					{
-						"condition": "rain",
-						"date": "2026-12-13",
-						"description": "Light Rain",
-						"isDay": true,
-						"precipitationChance": 78,
-						"temperature": 48,
-						"name": "Sunday"
-					},
-					{
-						"condition": "rain",
-						"date": "2026-12-13",
-						"description": "Light Rain",
-						"isDay": false,
-						"precipitationChance": 94,
-						"temperature": 42,
-						"name": "Sunday Night"
-					},
-					{
-						"condition": "rain",
-						"date": "2026-12-14",
-						"description": "Rain",
-						"isDay": true,
-						"precipitationChance": 94,
-						"temperature": 51,
-						"name": "Monday"
-					},
-					{
-						"condition": "rain",
-						"date": "2026-12-14",
-						"description": "Light Rain then Chance Rain And Snow",
-						"isDay": false,
-						"precipitationChance": 85,
-						"temperature": 32,
-						"name": "Monday Night"
-					}
-				],
-				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.3008&lon=-81.8043",
-				"history": [
-					{
-						"condition": "ovc",
-						"date": "2026-12-07",
-						"description": "Overcast",
-						"high": 58,
-						"low": 33,
-						"precipitation": 0
-					},
-					{
-						"condition": "skc",
-						"date": "2026-12-08",
-						"description": "Clear",
-						"high": 45,
-						"low": 30,
-						"precipitation": 0
-					},
-					{
-						"condition": "ovc",
-						"date": "2026-12-09",
-						"description": "Overcast",
-						"high": 47,
-						"low": 30,
-						"precipitation": 0
-					}
-				]
-			}
-		},
-		{
-			"id": "west-creek",
-			"location": "98Q4+68 Parma, Ohio",
-			"name": "West Creek - Mountain Bike Trails",
-			"source": {
-				"name": "CAMBA Trailmate",
-				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=5"
-			},
-			"condition": "No live data. Check the link below for current conditions.",
-			"status": "open",
-			"timestamp": 1796917999460,
-			"updatedAt": "7 hours ago",
-			"stale": false,
-			"weather": {
-				"condition": "bkn",
-				"date": "2026-12-10",
-				"description": "Partly Sunny",
-				"isDay": true,
-				"precipitationChance": 1,
-				"temperature": 44,
-				"periods": [
-					{
-						"condition": "bkn",
-						"date": "2026-12-10",
-						"description": "Partly Sunny",
-						"isDay": true,
-						"precipitationChance": 1,
-						"temperature": 48,
-						"name": "This Afternoon"
-					},
-					{
-						"condition": "ovc",
-						"date": "2026-12-10",
-						"description": "Cloudy then Rain And Snow Showers Likely",
-						"isDay": false,
-						"precipitationChance": 64,
-						"temperature": 36,
-						"name": "Tonight"
-					},
-					{
-						"condition": "snow",
-						"date": "2026-12-11",
-						"description": "Chance Rain And Snow Showers then Mostly Cloudy",
-						"isDay": true,
-						"precipitationChance": 60,
-						"temperature": 39,
-						"name": "Friday"
-					},
-					{
-						"condition": "sct",
-						"date": "2026-12-11",
-						"description": "Partly Cloudy",
-						"isDay": false,
-						"precipitationChance": 10,
-						"temperature": 28,
-						"name": "Friday Night"
-					},
-					{
-						"condition": "few",
-						"date": "2026-12-12",
-						"description": "Sunny",
-						"isDay": true,
-						"precipitationChance": 0,
-						"temperature": 48,
-						"name": "Saturday"
-					},
-					{
-						"condition": "bkn",
-						"date": "2026-12-12",
-						"description": "Mostly Cloudy",
-						"isDay": false,
-						"precipitationChance": 7,
-						"temperature": 44,
-						"name": "Saturday Night"
-					},
-					{
-						"condition": "rain",
-						"date": "2026-12-13",
-						"description": "Light Rain",
-						"isDay": true,
-						"precipitationChance": 77,
-						"temperature": 48,
-						"name": "Sunday"
-					},
-					{
-						"condition": "rain",
-						"date": "2026-12-13",
-						"description": "Light Rain",
-						"isDay": false,
-						"precipitationChance": 94,
-						"temperature": 43,
-						"name": "Sunday Night"
-					},
-					{
-						"condition": "rain",
-						"date": "2026-12-14",
-						"description": "Rain",
-						"isDay": true,
-						"precipitationChance": 94,
-						"temperature": 51,
-						"name": "Monday"
-					},
-					{
-						"condition": "rain",
-						"date": "2026-12-14",
-						"description": "Light Rain",
-						"isDay": false,
-						"precipitationChance": 85,
-						"temperature": 33,
-						"name": "Monday Night"
-					}
-				],
-				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.3881&lon=-81.6942",
-				"history": [
-					{
-						"condition": "rain",
-						"date": "2026-12-07",
-						"description": "Light drizzle",
-						"high": 58,
-						"low": 33,
-						"precipitation": 0.02
-					},
-					{
-						"condition": "skc",
-						"date": "2026-12-08",
-						"description": "Clear",
-						"high": 46,
-						"low": 30,
-						"precipitation": 0
-					},
-					{
-						"condition": "fog",
-						"date": "2026-12-09",
-						"description": "Fog",
-						"high": 49,
-						"low": 32,
-						"precipitation": 0
-					}
-				]
-			}
-		},
-		{
 			"id": "cvnp-east-rim",
 			"location": "7F4J+3C Peninsula, Ohio",
 			"name": "CVNP East Rim",
@@ -3121,26 +2923,17 @@
 			},
 			"condition": "East Rim Trails remain closed 12-3-2026",
 			"status": "closed",
-			"timestamp": 1796338399463,
+			"timestamp": 1796342012330,
 			"updatedAt": "7 days ago",
 			"stale": true,
 			"weather": {
 				"condition": "bkn",
 				"date": "2026-12-10",
 				"description": "Mostly Cloudy",
-				"isDay": true,
+				"isDay": false,
 				"precipitationChance": 1,
-				"temperature": 44,
+				"temperature": 41,
 				"periods": [
-					{
-						"condition": "sct",
-						"date": "2026-12-10",
-						"description": "Mostly Sunny",
-						"isDay": true,
-						"precipitationChance": 1,
-						"temperature": 49,
-						"name": "This Afternoon"
-					},
 					{
 						"condition": "ovc",
 						"date": "2026-12-10",
