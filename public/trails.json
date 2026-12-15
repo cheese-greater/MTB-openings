@@ -1,11 +1,11 @@
 {
-	"cachedAt": 1797337939277,
+	"cachedAt": 1797345158143,
 	"sources": {
 		"bsky": 1,
 		"cambaHome": 21,
-		"history": 0,
+		"history": 21,
 		"metroparks": 7,
-		"trailforks": 1,
+		"trailforks": 0,
 		"weather": 20
 	},
 	"trails": [
@@ -23,12 +23,12 @@
 			"updatedAt": "Dec 14, 08:28 AM",
 			"stale": false,
 			"weather": {
-				"condition": "rain_showers",
+				"condition": "snow",
 				"date": "2026-12-15",
-				"description": "Chance Rain Showers",
+				"description": "Chance Rain And Snow Showers",
 				"isDay": true,
-				"precipitationChance": 33,
-				"temperature": 35,
+				"precipitationChance": 43,
+				"temperature": 36,
 				"periods": [
 					{
 						"condition": "snow",
@@ -122,7 +122,32 @@
 					}
 				],
 				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.3588&lon=-81.5636",
-				"history": []
+				"history": [
+					{
+						"condition": "fog",
+						"date": "2026-12-12",
+						"description": "Fog",
+						"high": 51,
+						"low": 30,
+						"precipitation": 0
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-13",
+						"description": "Light drizzle",
+						"high": 49,
+						"low": 44,
+						"precipitation": 0.03
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-14",
+						"description": "Rain",
+						"high": 46,
+						"low": 38,
+						"precipitation": 0.97
+					}
+				]
 			}
 		},
 		{
@@ -139,12 +164,12 @@
 			"updatedAt": "Dec 14, 08:28 AM",
 			"stale": false,
 			"weather": {
-				"condition": "rain_showers",
+				"condition": "snow",
 				"date": "2026-12-15",
-				"description": "Chance Rain Showers",
+				"description": "Chance Rain And Snow Showers",
 				"isDay": true,
-				"precipitationChance": 34,
-				"temperature": 35,
+				"precipitationChance": 43,
+				"temperature": 36,
 				"periods": [
 					{
 						"condition": "snow",
@@ -238,11 +263,36 @@
 					}
 				],
 				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.3726&lon=-81.5654",
-				"history": []
+				"history": [
+					{
+						"condition": "fog",
+						"date": "2026-12-12",
+						"description": "Fog",
+						"high": 50,
+						"low": 30,
+						"precipitation": 0
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-13",
+						"description": "Light drizzle",
+						"high": 50,
+						"low": 44,
+						"precipitation": 0.02
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-14",
+						"description": "Rain",
+						"high": 46,
+						"low": 37,
+						"precipitation": 0.99
+					}
+				]
 			}
 		},
 		{
-			"condition": "No additional notes",
+			"condition": "Do not ride on the Flow Trail.  Wet and muddy.",
 			"id": "oec-flow",
 			"location": "C8JQ+92 Cuyahoga Heights, Ohio",
 			"name": "Ohio & Erie Canal - Flow Trail",
@@ -251,15 +301,15 @@
 				"url": "https://www.clevelandmetroparks.com/parks/visit/activities/mountain-biking/trail-status"
 			},
 			"status": "closed",
-			"timestamp": 1797257460000,
-			"updatedAt": "Dec 14, 09:11 AM",
+			"timestamp": 1797343800000,
+			"updatedAt": "Dec 15, 09:10 AM",
 			"stale": false,
 			"weather": {
-				"condition": "rain_showers",
+				"condition": "snow",
 				"date": "2026-12-15",
-				"description": "Chance Rain Showers",
+				"description": "Chance Rain And Snow Showers",
 				"isDay": true,
-				"precipitationChance": 37,
+				"precipitationChance": 45,
 				"temperature": 36,
 				"periods": [
 					{
@@ -354,11 +404,36 @@
 					}
 				],
 				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.4309&lon=-81.6624",
-				"history": []
+				"history": [
+					{
+						"condition": "ovc",
+						"date": "2026-12-12",
+						"description": "Overcast",
+						"high": 52,
+						"low": 30,
+						"precipitation": 0
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-13",
+						"description": "Drizzle",
+						"high": 52,
+						"low": 45,
+						"precipitation": 0.04
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-14",
+						"description": "Rain",
+						"high": 46,
+						"low": 38,
+						"precipitation": 0.87
+					}
+				]
 			}
 		},
 		{
-			"condition": "Wet and muddy. Ride respectively.",
+			"condition": "Many wet and muddy areas. Ride through not around. Beginner Flow is dryer than Canal or Primitive.",
 			"id": "oec-primitive",
 			"location": "C8JQ+92 Cuyahoga Heights, Ohio",
 			"name": "Ohio & Erie Canal - Primitive Loop & Canal Trail",
@@ -367,15 +442,15 @@
 				"url": "https://www.clevelandmetroparks.com/parks/visit/activities/mountain-biking/trail-status"
 			},
 			"status": "open",
-			"timestamp": 1797257340000,
-			"updatedAt": "Dec 14, 09:09 AM",
+			"timestamp": 1797343980000,
+			"updatedAt": "Dec 15, 09:13 AM",
 			"stale": false,
 			"weather": {
-				"condition": "rain_showers",
+				"condition": "snow",
 				"date": "2026-12-15",
-				"description": "Chance Rain Showers",
+				"description": "Chance Rain And Snow Showers",
 				"isDay": true,
-				"precipitationChance": 37,
+				"precipitationChance": 45,
 				"temperature": 36,
 				"periods": [
 					{
@@ -470,11 +545,36 @@
 					}
 				],
 				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.4309&lon=-81.6624",
-				"history": []
+				"history": [
+					{
+						"condition": "ovc",
+						"date": "2026-12-12",
+						"description": "Overcast",
+						"high": 52,
+						"low": 30,
+						"precipitation": 0
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-13",
+						"description": "Drizzle",
+						"high": 52,
+						"low": 45,
+						"precipitation": 0.04
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-14",
+						"description": "Rain",
+						"high": 46,
+						"low": 38,
+						"precipitation": 0.87
+					}
+				]
 			}
 		},
 		{
-			"condition": "Wet and slick!",
+			"condition": "Wet conditions. Ride carefully.",
 			"id": "oec-pump",
 			"location": "C8JQ+92 Cuyahoga Heights, Ohio",
 			"name": "Ohio & Erie Canal - Pump Track",
@@ -483,15 +583,15 @@
 				"url": "https://www.clevelandmetroparks.com/parks/visit/activities/mountain-biking/trail-status"
 			},
 			"status": "open",
-			"timestamp": 1797257520000,
-			"updatedAt": "Dec 14, 09:12 AM",
+			"timestamp": 1797343740000,
+			"updatedAt": "Dec 15, 09:09 AM",
 			"stale": false,
 			"weather": {
-				"condition": "rain_showers",
+				"condition": "snow",
 				"date": "2026-12-15",
-				"description": "Chance Rain Showers",
+				"description": "Chance Rain And Snow Showers",
 				"isDay": true,
-				"precipitationChance": 37,
+				"precipitationChance": 45,
 				"temperature": 36,
 				"periods": [
 					{
@@ -586,7 +686,32 @@
 					}
 				],
 				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.4309&lon=-81.6624",
-				"history": []
+				"history": [
+					{
+						"condition": "ovc",
+						"date": "2026-12-12",
+						"description": "Overcast",
+						"high": 52,
+						"low": 30,
+						"precipitation": 0
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-13",
+						"description": "Drizzle",
+						"high": 52,
+						"low": 45,
+						"precipitation": 0.04
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-14",
+						"description": "Rain",
+						"high": 46,
+						"low": 38,
+						"precipitation": 0.87
+					}
+				]
 			}
 		},
 		{
@@ -607,7 +732,7 @@
 				"date": "2026-12-15",
 				"description": "Chance Rain And Snow Showers",
 				"isDay": true,
-				"precipitationChance": 38,
+				"precipitationChance": 46,
 				"temperature": 35,
 				"periods": [
 					{
@@ -702,7 +827,32 @@
 					}
 				],
 				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.3108&lon=-81.7936",
-				"history": []
+				"history": [
+					{
+						"condition": "fog",
+						"date": "2026-12-12",
+						"description": "Fog",
+						"high": 50,
+						"low": 31,
+						"precipitation": 0
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-13",
+						"description": "Light drizzle",
+						"high": 50,
+						"low": 45,
+						"precipitation": 0.03
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-14",
+						"description": "Rain",
+						"high": 45,
+						"low": 38,
+						"precipitation": 0.74
+					}
+				]
 			}
 		},
 		{
@@ -723,8 +873,8 @@
 				"date": "2026-12-15",
 				"description": "Chance Rain And Snow Showers",
 				"isDay": true,
-				"precipitationChance": 39,
-				"temperature": 34,
+				"precipitationChance": 46,
+				"temperature": 35,
 				"periods": [
 					{
 						"condition": "snow",
@@ -818,11 +968,36 @@
 					}
 				],
 				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.3008&lon=-81.8043",
-				"history": []
+				"history": [
+					{
+						"condition": "fog",
+						"date": "2026-12-12",
+						"description": "Fog",
+						"high": 50,
+						"low": 30,
+						"precipitation": 0
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-13",
+						"description": "Drizzle",
+						"high": 50,
+						"low": 44,
+						"precipitation": 0.04
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-14",
+						"description": "Rain",
+						"high": 45,
+						"low": 37,
+						"precipitation": 0.87
+					}
+				]
 			}
 		},
 		{
-			"condition": "Closed due to wet conditions.",
+			"condition": "Trails remain closed due to conditions.",
 			"id": "west-creek",
 			"location": "98Q4+68 Parma, Ohio",
 			"name": "West Creek - Mountain Bike Trails",
@@ -831,16 +1006,16 @@
 				"url": "https://www.clevelandmetroparks.com/parks/visit/activities/mountain-biking/trail-status"
 			},
 			"status": "closed",
-			"timestamp": 1797262200000,
-			"updatedAt": "Dec 14, 10:30 AM",
+			"timestamp": 1797343020000,
+			"updatedAt": "Dec 15, 08:57 AM",
 			"stale": false,
 			"weather": {
-				"condition": "rain_showers",
+				"condition": "snow",
 				"date": "2026-12-15",
-				"description": "Chance Rain Showers",
+				"description": "Chance Rain And Snow Showers",
 				"isDay": true,
-				"precipitationChance": 37,
-				"temperature": 35,
+				"precipitationChance": 46,
+				"temperature": 36,
 				"periods": [
 					{
 						"condition": "snow",
@@ -934,7 +1109,32 @@
 					}
 				],
 				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.3881&lon=-81.6942",
-				"history": []
+				"history": [
+					{
+						"condition": "fog",
+						"date": "2026-12-12",
+						"description": "Fog",
+						"high": 52,
+						"low": 30,
+						"precipitation": 0
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-13",
+						"description": "Drizzle",
+						"high": 52,
+						"low": 45,
+						"precipitation": 0.04
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-14",
+						"description": "Rain",
+						"high": 45,
+						"low": 37,
+						"precipitation": 1.13
+					}
+				]
 			}
 		},
 		{
@@ -951,12 +1151,12 @@
 			"updatedAt": "Dec 7, 6:48 AM",
 			"stale": true,
 			"weather": {
-				"condition": "rain_showers",
+				"condition": "snow",
 				"date": "2026-12-15",
-				"description": "Chance Rain Showers",
+				"description": "Chance Rain And Snow Showers",
 				"isDay": true,
-				"precipitationChance": 25,
-				"temperature": 34,
+				"precipitationChance": 32,
+				"temperature": 35,
 				"periods": [
 					{
 						"condition": "snow",
@@ -1050,7 +1250,32 @@
 					}
 				],
 				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.1512&lon=-81.5507",
-				"history": []
+				"history": [
+					{
+						"condition": "fog",
+						"date": "2026-12-12",
+						"description": "Fog",
+						"high": 50,
+						"low": 30,
+						"precipitation": 0
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-13",
+						"description": "Drizzle",
+						"high": 48,
+						"low": 43,
+						"precipitation": 0.06
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-14",
+						"description": "Heavy rain",
+						"high": 48,
+						"low": 38,
+						"precipitation": 1.99
+					}
+				]
 			}
 		},
 		{
@@ -1063,15 +1288,15 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=105"
 			},
 			"status": "open",
-			"timestamp": 1789561929657,
 			"updatedAt": "3 months ago",
+			"timestamp": 1789569157630,
 			"stale": true,
 			"weather": {
 				"condition": "snow",
 				"date": "2026-12-15",
 				"description": "Chance Rain And Snow Showers",
 				"isDay": true,
-				"precipitationChance": 30,
+				"precipitationChance": 35,
 				"temperature": 34,
 				"periods": [
 					{
@@ -1166,7 +1391,32 @@
 					}
 				],
 				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.1181&lon=-81.8129",
-				"history": []
+				"history": [
+					{
+						"condition": "fog",
+						"date": "2026-12-12",
+						"description": "Fog",
+						"high": 49,
+						"low": 28,
+						"precipitation": 0
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-13",
+						"description": "Drizzle",
+						"high": 47,
+						"low": 43,
+						"precipitation": 0.04
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-14",
+						"description": "Rain",
+						"high": 45,
+						"low": 37,
+						"precipitation": 0.82
+					}
+				]
 			}
 		},
 		{
@@ -1179,16 +1429,16 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=109"
 			},
 			"status": "closed",
-			"timestamp": 1797201129655,
-			"updatedAt": "38 hours ago",
+			"timestamp": 1797201157628,
+			"updatedAt": "40 hours ago",
 			"stale": false,
 			"weather": {
-				"condition": "bkn",
+				"condition": "ovc",
 				"date": "2026-12-15",
-				"description": "Mostly Cloudy",
+				"description": "Cloudy",
 				"isDay": true,
-				"precipitationChance": 12,
-				"temperature": 37,
+				"precipitationChance": 14,
+				"temperature": 36,
 				"periods": [
 					{
 						"condition": "ovc",
@@ -1282,7 +1532,32 @@
 					}
 				],
 				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=40.5463&lon=-81.3999",
-				"history": []
+				"history": [
+					{
+						"condition": "ovc",
+						"date": "2026-12-12",
+						"description": "Overcast",
+						"high": 50,
+						"low": 26,
+						"precipitation": 0
+					},
+					{
+						"condition": "ovc",
+						"date": "2026-12-13",
+						"description": "Overcast",
+						"high": 49,
+						"low": 44,
+						"precipitation": 0
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-14",
+						"description": "Heavy rain",
+						"high": 56,
+						"low": 41,
+						"precipitation": 1.84
+					}
+				]
 			}
 		},
 		{
@@ -1295,7 +1570,7 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=115"
 			},
 			"status": "closed",
-			"timestamp": 1797078729655,
+			"timestamp": 1797085957629,
 			"updatedAt": "3 days ago",
 			"stale": false,
 			"weather": {
@@ -1303,7 +1578,7 @@
 				"date": "2026-12-15",
 				"description": "Slight Chance Rain Showers",
 				"isDay": true,
-				"precipitationChance": 17,
+				"precipitationChance": 20,
 				"temperature": 36,
 				"periods": [
 					{
@@ -1398,7 +1673,32 @@
 					}
 				],
 				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.1322&lon=-81.1422",
-				"history": []
+				"history": [
+					{
+						"condition": "fog",
+						"date": "2026-12-12",
+						"description": "Fog",
+						"high": 51,
+						"low": 27,
+						"precipitation": 0
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-13",
+						"description": "Heavy drizzle",
+						"high": 50,
+						"low": 45,
+						"precipitation": 0.06
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-14",
+						"description": "Rain",
+						"high": 56,
+						"low": 40,
+						"precipitation": 1.01
+					}
+				]
 			}
 		},
 		{
@@ -1411,7 +1711,7 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=112"
 			},
 			"status": "closed",
-			"timestamp": 1796733129655,
+			"timestamp": 1796740357629,
 			"updatedAt": "7 days ago",
 			"stale": true,
 			"weather": {
@@ -1419,8 +1719,8 @@
 				"date": "2026-12-15",
 				"description": "Slight Chance Rain Showers",
 				"isDay": true,
-				"precipitationChance": 16,
-				"temperature": 37,
+				"precipitationChance": 18,
+				"temperature": 38,
 				"periods": [
 					{
 						"condition": "rain_showers",
@@ -1514,7 +1814,32 @@
 					}
 				],
 				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.0564&lon=-80.9674",
-				"history": []
+				"history": [
+					{
+						"condition": "ovc",
+						"date": "2026-12-12",
+						"description": "Overcast",
+						"high": 51,
+						"low": 30,
+						"precipitation": 0
+					},
+					{
+						"condition": "ovc",
+						"date": "2026-12-13",
+						"description": "Overcast",
+						"high": 51,
+						"low": 45,
+						"precipitation": 0
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-14",
+						"description": "Rain",
+						"high": 57,
+						"low": 41,
+						"precipitation": 0.99
+					}
+				]
 			}
 		},
 		{
@@ -1527,15 +1852,15 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=117"
 			},
 			"status": "closed",
-			"timestamp": 1796128329656,
+			"timestamp": 1796135557629,
 			"updatedAt": "2 weeks ago",
 			"stale": true,
 			"weather": {
-				"condition": "rain_showers",
+				"condition": "snow",
 				"date": "2026-12-15",
-				"description": "Chance Rain Showers",
+				"description": "Chance Rain And Snow Showers",
 				"isDay": true,
-				"precipitationChance": 29,
+				"precipitationChance": 35,
 				"temperature": 35,
 				"periods": [
 					{
@@ -1630,7 +1955,32 @@
 					}
 				],
 				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.6183&lon=-81.2066",
-				"history": []
+				"history": [
+					{
+						"condition": "fog",
+						"date": "2026-12-12",
+						"description": "Fog",
+						"high": 50,
+						"low": 30,
+						"precipitation": 0
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-13",
+						"description": "Drizzle",
+						"high": 50,
+						"low": 44,
+						"precipitation": 0.04
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-14",
+						"description": "Rain",
+						"high": 47,
+						"low": 37,
+						"precipitation": 0.69
+					}
+				]
 			}
 		},
 		{
@@ -1643,7 +1993,7 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=116"
 			},
 			"status": "open",
-			"timestamp": 1796128329656,
+			"timestamp": 1796135557629,
 			"updatedAt": "2 weeks ago",
 			"stale": true,
 			"weather": {
@@ -1651,7 +2001,7 @@
 				"date": "2026-12-15",
 				"description": "Slight Chance Rain Showers",
 				"isDay": true,
-				"precipitationChance": 17,
+				"precipitationChance": 21,
 				"temperature": 36,
 				"periods": [
 					{
@@ -1746,7 +2096,32 @@
 					}
 				],
 				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=40.9768&lon=-81.3104",
-				"history": []
+				"history": [
+					{
+						"condition": "ovc",
+						"date": "2026-12-12",
+						"description": "Overcast",
+						"high": 49,
+						"low": 29,
+						"precipitation": 0
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-13",
+						"description": "Light drizzle",
+						"high": 46,
+						"low": 44,
+						"precipitation": 0.02
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-14",
+						"description": "Heavy rain",
+						"high": 55,
+						"low": 39,
+						"precipitation": 1.38
+					}
+				]
 			}
 		},
 		{
@@ -1759,21 +2134,21 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=106"
 			},
 			"status": "open",
-			"timestamp": 1795523529656,
+			"timestamp": 1795530757629,
 			"updatedAt": "3 weeks ago",
 			"stale": true,
 			"weather": {
 				"condition": "snow",
 				"date": "2026-12-15",
-				"description": "Slight Chance Rain And Snow Showers",
+				"description": "Chance Snow Showers",
 				"isDay": true,
-				"precipitationChance": 19,
+				"precipitationChance": 25,
 				"temperature": 32,
 				"periods": [
 					{
 						"condition": "snow",
 						"date": "2026-12-15",
-						"description": "Chance Rain And Snow Showers",
+						"description": "Chance Snow Showers",
 						"isDay": true,
 						"precipitationChance": 42,
 						"temperature": 34,
@@ -1862,7 +2237,32 @@
 					}
 				],
 				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=40.6081&lon=-82.2581",
-				"history": []
+				"history": [
+					{
+						"condition": "ovc",
+						"date": "2026-12-12",
+						"description": "Overcast",
+						"high": 50,
+						"low": 28,
+						"precipitation": 0
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-13",
+						"description": "Light rain",
+						"high": 47,
+						"low": 44,
+						"precipitation": 0.17
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-14",
+						"description": "Rain",
+						"high": 45,
+						"low": 38,
+						"precipitation": 1.14
+					}
+				]
 			}
 		},
 		{
@@ -1875,7 +2275,7 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=110"
 			},
 			"status": "open",
-			"timestamp": 1795523529656,
+			"timestamp": 1795530757629,
 			"updatedAt": "3 weeks ago",
 			"stale": true,
 			"weather": {
@@ -1883,7 +2283,7 @@
 				"date": "2026-12-15",
 				"description": "Chance Snow Showers",
 				"isDay": true,
-				"precipitationChance": 36,
+				"precipitationChance": 37,
 				"temperature": 33,
 				"periods": [
 					{
@@ -1978,7 +2378,32 @@
 					}
 				],
 				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.1384&lon=-82.2142",
-				"history": []
+				"history": [
+					{
+						"condition": "fog",
+						"date": "2026-12-12",
+						"description": "Fog",
+						"high": 51,
+						"low": 31,
+						"precipitation": 0
+					},
+					{
+						"condition": "ovc",
+						"date": "2026-12-13",
+						"description": "Overcast",
+						"high": 51,
+						"low": 44,
+						"precipitation": 0
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-14",
+						"description": "Rain",
+						"high": 44,
+						"low": 36,
+						"precipitation": 1.08
+					}
+				]
 			}
 		},
 		{
@@ -1991,7 +2416,7 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=113"
 			},
 			"status": "closed",
-			"timestamp": 1794313929656,
+			"timestamp": 1794321157629,
 			"updatedAt": "5 weeks ago",
 			"stale": true,
 			"weather": {
@@ -1999,7 +2424,7 @@
 				"date": "2026-12-15",
 				"description": "Cloudy",
 				"isDay": true,
-				"precipitationChance": 10,
+				"precipitationChance": 5,
 				"temperature": 30,
 				"periods": [
 					{
@@ -2094,7 +2519,32 @@
 					}
 				],
 				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=39.8051&lon=-84.0933",
-				"history": []
+				"history": [
+					{
+						"condition": "ovc",
+						"date": "2026-12-12",
+						"description": "Overcast",
+						"high": 57,
+						"low": 31,
+						"precipitation": 0
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-13",
+						"description": "Drizzle",
+						"high": 51,
+						"low": 44,
+						"precipitation": 0.09
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-14",
+						"description": "Rain",
+						"high": 46,
+						"low": 35,
+						"precipitation": 1.25
+					}
+				]
 			}
 		},
 		{
@@ -2107,7 +2557,7 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=114"
 			},
 			"status": "open",
-			"timestamp": 1793709129656,
+			"timestamp": 1793716357629,
 			"updatedAt": "6 weeks ago",
 			"stale": true,
 			"weather": {
@@ -2115,7 +2565,7 @@
 				"date": "2026-12-15",
 				"description": "Chance Rain And Snow Showers",
 				"isDay": true,
-				"precipitationChance": 32,
+				"precipitationChance": 39,
 				"temperature": 34,
 				"periods": [
 					{
@@ -2210,7 +2660,32 @@
 					}
 				],
 				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.1534&lon=-81.8402",
-				"history": []
+				"history": [
+					{
+						"condition": "ovc",
+						"date": "2026-12-12",
+						"description": "Overcast",
+						"high": 49,
+						"low": 28,
+						"precipitation": 0
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-13",
+						"description": "Drizzle",
+						"high": 48,
+						"low": 44,
+						"precipitation": 0.04
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-14",
+						"description": "Rain",
+						"high": 45,
+						"low": 37,
+						"precipitation": 1.09
+					}
+				]
 			}
 		},
 		{
@@ -2223,7 +2698,7 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=114"
 			},
 			"status": "open",
-			"timestamp": 1793709129656,
+			"timestamp": 1793716357629,
 			"updatedAt": "6 weeks ago",
 			"stale": true,
 			"weather": {
@@ -2231,7 +2706,7 @@
 				"date": "2026-12-15",
 				"description": "Chance Rain And Snow Showers",
 				"isDay": true,
-				"precipitationChance": 32,
+				"precipitationChance": 39,
 				"temperature": 34,
 				"periods": [
 					{
@@ -2326,7 +2801,32 @@
 					}
 				],
 				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.1554&lon=-81.8319",
-				"history": []
+				"history": [
+					{
+						"condition": "ovc",
+						"date": "2026-12-12",
+						"description": "Overcast",
+						"high": 49,
+						"low": 28,
+						"precipitation": 0
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-13",
+						"description": "Drizzle",
+						"high": 48,
+						"low": 44,
+						"precipitation": 0.04
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-14",
+						"description": "Rain",
+						"high": 46,
+						"low": 38,
+						"precipitation": 1.09
+					}
+				]
 			}
 		},
 		{
@@ -2339,21 +2839,21 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=107"
 			},
 			"status": "caution",
-			"timestamp": 1789561929657,
+			"timestamp": 1789569157630,
 			"updatedAt": "3 months ago",
 			"stale": true,
 			"weather": {
-				"condition": "rain_showers",
+				"condition": "snow",
 				"date": "2026-12-15",
-				"description": "Slight Chance Rain Showers",
+				"description": "Chance Rain And Snow Showers",
 				"isDay": true,
-				"precipitationChance": 22,
-				"temperature": 32,
+				"precipitationChance": 29,
+				"temperature": 33,
 				"periods": [
 					{
 						"condition": "snow",
 						"date": "2026-12-15",
-						"description": "Chance Snow Showers",
+						"description": "Chance Rain And Snow Showers",
 						"isDay": true,
 						"precipitationChance": 50,
 						"temperature": 35,
@@ -2442,7 +2942,32 @@
 					}
 				],
 				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=40.8509&lon=-81.9804",
-				"history": []
+				"history": [
+					{
+						"condition": "ovc",
+						"date": "2026-12-12",
+						"description": "Overcast",
+						"high": 48,
+						"low": 26,
+						"precipitation": 0
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-13",
+						"description": "Heavy drizzle",
+						"high": 46,
+						"low": 43,
+						"precipitation": 0.08
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-14",
+						"description": "Rain",
+						"high": 46,
+						"low": 37,
+						"precipitation": 0.96
+					}
+				]
 			}
 		},
 		{
@@ -2455,21 +2980,21 @@
 			},
 			"condition": "Opens today at 12:00 PM. Today's hours 12:00 PM-10:00 PM - Regular season.",
 			"status": "caution",
-			"timestamp": 1797310819277,
+			"timestamp": 1797310838143,
 			"updatedAt": "Updated daily from the published schedule",
 			"stale": false,
 			"weather": {
-				"condition": "rain_showers",
+				"condition": "snow",
 				"date": "2026-12-15",
-				"description": "Chance Rain Showers",
+				"description": "Chance Rain And Snow Showers",
 				"isDay": true,
-				"precipitationChance": 39,
-				"temperature": 35,
+				"precipitationChance": 45,
+				"temperature": 36,
 				"periods": [
 					{
 						"condition": "snow",
 						"date": "2026-12-15",
-						"description": "Chance Rain And Snow Showers then Rain And Snow Showers",
+						"description": "Rain And Snow Showers",
 						"isDay": true,
 						"precipitationChance": 82,
 						"temperature": 37,
@@ -2558,7 +3083,32 @@
 					}
 				],
 				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.4547&lon=-81.7523",
-				"history": []
+				"history": [
+					{
+						"condition": "ovc",
+						"date": "2026-12-12",
+						"description": "Overcast",
+						"high": 52,
+						"low": 30,
+						"precipitation": 0
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-13",
+						"description": "Light drizzle",
+						"high": 52,
+						"low": 45,
+						"precipitation": 0.05
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-14",
+						"description": "Rain",
+						"high": 45,
+						"low": 38,
+						"precipitation": 0.98
+					}
+				]
 			}
 		},
 		{
@@ -2571,16 +3121,16 @@
 			},
 			"condition": "East Rim Trails remain closed 12-3-2026",
 			"status": "closed",
-			"timestamp": 1796387529656,
+			"timestamp": 1796394757629,
 			"updatedAt": "11 days ago",
 			"stale": true,
 			"weather": {
-				"condition": "rain_showers",
+				"condition": "snow",
 				"date": "2026-12-15",
-				"description": "Chance Rain Showers",
+				"description": "Chance Rain And Snow Showers",
 				"isDay": true,
-				"precipitationChance": 29,
-				"temperature": 34,
+				"precipitationChance": 37,
+				"temperature": 36,
 				"periods": [
 					{
 						"condition": "snow",
@@ -2674,7 +3224,32 @@
 					}
 				],
 				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.2552&lon=-81.5189",
-				"history": []
+				"history": [
+					{
+						"condition": "fog",
+						"date": "2026-12-12",
+						"description": "Fog",
+						"high": 50,
+						"low": 28,
+						"precipitation": 0
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-13",
+						"description": "Drizzle",
+						"high": 48,
+						"low": 44,
+						"precipitation": 0.07
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-14",
+						"description": "Rain",
+						"high": 46,
+						"low": 38,
+						"precipitation": 0.66
+					}
+				]
 			}
 		}
 	]
