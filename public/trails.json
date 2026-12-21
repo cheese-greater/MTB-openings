@@ -1,5 +1,5 @@
 {
-	"cachedAt": 1797863622015,
+	"cachedAt": 1797867232072,
 	"sources": {
 		"bsky": 1,
 		"cambaHome": 21,
@@ -23,12 +23,12 @@
 			"updatedAt": "Dec 20, 10:32 AM",
 			"stale": false,
 			"weather": {
-				"condition": "sct",
+				"condition": "few",
 				"date": "2026-12-21",
-				"description": "Mostly Sunny",
+				"description": "Sunny",
 				"isDay": true,
 				"precipitationChance": 0,
-				"temperature": 36,
+				"temperature": 38,
 				"periods": [
 					{
 						"condition": "few",
@@ -169,7 +169,7 @@
 				"description": "Sunny",
 				"isDay": true,
 				"precipitationChance": 0,
-				"temperature": 36,
+				"temperature": 38,
 				"periods": [
 					{
 						"condition": "few",
@@ -292,7 +292,7 @@
 			}
 		},
 		{
-			"condition": "No additional notes",
+			"condition": "Remains closed due to mud and puddles thawing. Maybe a warmer day and sun today will dry things out.",
 			"id": "oec-flow",
 			"location": "C8JQ+92 Cuyahoga Heights, Ohio",
 			"name": "Ohio & Erie Canal - Flow Trail",
@@ -301,8 +301,8 @@
 				"url": "https://www.clevelandmetroparks.com/parks/visit/activities/mountain-biking/trail-status"
 			},
 			"status": "closed",
-			"timestamp": 1797598800000,
-			"updatedAt": "Dec 18, 08:00 AM",
+			"timestamp": 1797865200000,
+			"updatedAt": "Dec 21, 10:00 AM",
 			"stale": false,
 			"weather": {
 				"condition": "few",
@@ -310,7 +310,7 @@
 				"description": "Sunny",
 				"isDay": true,
 				"precipitationChance": 0,
-				"temperature": 37,
+				"temperature": 40,
 				"periods": [
 					{
 						"condition": "few",
@@ -433,7 +433,7 @@
 			}
 		},
 		{
-			"condition": "Slick. Please take care.",
+			"condition": "Mud and puddles thawing so ride respectably.",
 			"id": "oec-primitive",
 			"location": "C8JQ+92 Cuyahoga Heights, Ohio",
 			"name": "Ohio & Erie Canal - Primitive Loop & Canal Trail",
@@ -442,8 +442,8 @@
 				"url": "https://www.clevelandmetroparks.com/parks/visit/activities/mountain-biking/trail-status"
 			},
 			"status": "open",
-			"timestamp": 1797598320000,
-			"updatedAt": "Dec 18, 07:52 AM",
+			"timestamp": 1797865080000,
+			"updatedAt": "Dec 21, 09:58 AM",
 			"stale": false,
 			"weather": {
 				"condition": "few",
@@ -451,7 +451,148 @@
 				"description": "Sunny",
 				"isDay": true,
 				"precipitationChance": 0,
-				"temperature": 37,
+				"temperature": 40,
+				"periods": [
+					{
+						"condition": "few",
+						"date": "2026-12-21",
+						"description": "Sunny",
+						"isDay": true,
+						"precipitationChance": 0,
+						"temperature": 44,
+						"name": "Today"
+					},
+					{
+						"condition": "sct",
+						"date": "2026-12-21",
+						"description": "Partly Cloudy",
+						"isDay": false,
+						"precipitationChance": 3,
+						"temperature": 31,
+						"name": "Tonight"
+					},
+					{
+						"condition": "bkn",
+						"date": "2026-12-22",
+						"description": "Partly Sunny",
+						"isDay": true,
+						"precipitationChance": 2,
+						"temperature": 55,
+						"name": "Tuesday"
+					},
+					{
+						"condition": "bkn",
+						"date": "2026-12-22",
+						"description": "Mostly Cloudy",
+						"isDay": false,
+						"precipitationChance": 14,
+						"temperature": 47,
+						"name": "Tuesday Night"
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-23",
+						"description": "Light Rain",
+						"isDay": true,
+						"precipitationChance": 99,
+						"temperature": 61,
+						"name": "Wednesday"
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-23",
+						"description": "Light Rain",
+						"isDay": false,
+						"precipitationChance": 97,
+						"temperature": 41,
+						"name": "Wednesday Night"
+					},
+					{
+						"condition": "rain",
+						"date": "2026-12-24",
+						"description": "Light Rain Likely",
+						"isDay": true,
+						"precipitationChance": 62,
+						"temperature": 46,
+						"name": "Thursday"
+					},
+					{
+						"condition": "bkn",
+						"date": "2026-12-24",
+						"description": "Mostly Cloudy",
+						"isDay": false,
+						"precipitationChance": 1,
+						"temperature": 25,
+						"name": "Thursday Night"
+					},
+					{
+						"condition": "bkn",
+						"date": "2026-12-25",
+						"description": "Partly Sunny then Slight Chance Light Snow",
+						"isDay": true,
+						"precipitationChance": 18,
+						"temperature": 34,
+						"name": "Christmas Day"
+					},
+					{
+						"condition": "snow",
+						"date": "2026-12-25",
+						"description": "Slight Chance Light Snow then Partly Cloudy",
+						"isDay": false,
+						"precipitationChance": 18,
+						"temperature": 28,
+						"name": "Friday Night"
+					}
+				],
+				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.4309&lon=-81.6624",
+				"history": [
+					{
+						"condition": "snow",
+						"date": "2026-12-18",
+						"description": "Heavy snow",
+						"high": 36,
+						"low": 31,
+						"precipitation": 0.13
+					},
+					{
+						"condition": "ovc",
+						"date": "2026-12-19",
+						"description": "Overcast",
+						"high": 34,
+						"low": 31,
+						"precipitation": 0
+					},
+					{
+						"condition": "ovc",
+						"date": "2026-12-20",
+						"description": "Overcast",
+						"high": 43,
+						"low": 33,
+						"precipitation": 0
+					}
+				]
+			}
+		},
+		{
+			"condition": "Dry and in good shape. Enjoy!",
+			"id": "oec-pump",
+			"location": "C8JQ+92 Cuyahoga Heights, Ohio",
+			"name": "Ohio & Erie Canal - Pump Track",
+			"source": {
+				"name": "Cleveland Metroparks",
+				"url": "https://www.clevelandmetroparks.com/parks/visit/activities/mountain-biking/trail-status"
+			},
+			"status": "open",
+			"timestamp": 1797865260000,
+			"updatedAt": "Dec 21, 10:01 AM",
+			"stale": false,
+			"weather": {
+				"condition": "few",
+				"date": "2026-12-21",
+				"description": "Sunny",
+				"isDay": true,
+				"precipitationChance": 0,
+				"temperature": 40,
 				"periods": [
 					{
 						"condition": "few",
@@ -575,147 +716,6 @@
 		},
 		{
 			"condition": "No issues reported",
-			"id": "oec-pump",
-			"location": "C8JQ+92 Cuyahoga Heights, Ohio",
-			"name": "Ohio & Erie Canal - Pump Track",
-			"source": {
-				"name": "Cleveland Metroparks",
-				"url": "https://www.clevelandmetroparks.com/parks/visit/activities/mountain-biking/trail-status"
-			},
-			"status": "open",
-			"timestamp": 1797598860000,
-			"updatedAt": "Dec 18, 08:01 AM",
-			"stale": false,
-			"weather": {
-				"condition": "few",
-				"date": "2026-12-21",
-				"description": "Sunny",
-				"isDay": true,
-				"precipitationChance": 0,
-				"temperature": 37,
-				"periods": [
-					{
-						"condition": "few",
-						"date": "2026-12-21",
-						"description": "Sunny",
-						"isDay": true,
-						"precipitationChance": 0,
-						"temperature": 44,
-						"name": "Today"
-					},
-					{
-						"condition": "sct",
-						"date": "2026-12-21",
-						"description": "Partly Cloudy",
-						"isDay": false,
-						"precipitationChance": 3,
-						"temperature": 31,
-						"name": "Tonight"
-					},
-					{
-						"condition": "bkn",
-						"date": "2026-12-22",
-						"description": "Partly Sunny",
-						"isDay": true,
-						"precipitationChance": 2,
-						"temperature": 55,
-						"name": "Tuesday"
-					},
-					{
-						"condition": "bkn",
-						"date": "2026-12-22",
-						"description": "Mostly Cloudy",
-						"isDay": false,
-						"precipitationChance": 14,
-						"temperature": 47,
-						"name": "Tuesday Night"
-					},
-					{
-						"condition": "rain",
-						"date": "2026-12-23",
-						"description": "Light Rain",
-						"isDay": true,
-						"precipitationChance": 99,
-						"temperature": 61,
-						"name": "Wednesday"
-					},
-					{
-						"condition": "rain",
-						"date": "2026-12-23",
-						"description": "Light Rain",
-						"isDay": false,
-						"precipitationChance": 97,
-						"temperature": 41,
-						"name": "Wednesday Night"
-					},
-					{
-						"condition": "rain",
-						"date": "2026-12-24",
-						"description": "Light Rain Likely",
-						"isDay": true,
-						"precipitationChance": 62,
-						"temperature": 46,
-						"name": "Thursday"
-					},
-					{
-						"condition": "bkn",
-						"date": "2026-12-24",
-						"description": "Mostly Cloudy",
-						"isDay": false,
-						"precipitationChance": 1,
-						"temperature": 25,
-						"name": "Thursday Night"
-					},
-					{
-						"condition": "bkn",
-						"date": "2026-12-25",
-						"description": "Partly Sunny then Slight Chance Light Snow",
-						"isDay": true,
-						"precipitationChance": 18,
-						"temperature": 34,
-						"name": "Christmas Day"
-					},
-					{
-						"condition": "snow",
-						"date": "2026-12-25",
-						"description": "Slight Chance Light Snow then Partly Cloudy",
-						"isDay": false,
-						"precipitationChance": 18,
-						"temperature": 28,
-						"name": "Friday Night"
-					}
-				],
-				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.4309&lon=-81.6624",
-				"history": [
-					{
-						"condition": "snow",
-						"date": "2026-12-18",
-						"description": "Heavy snow",
-						"high": 36,
-						"low": 31,
-						"precipitation": 0.13
-					},
-					{
-						"condition": "ovc",
-						"date": "2026-12-19",
-						"description": "Overcast",
-						"high": 34,
-						"low": 31,
-						"precipitation": 0
-					},
-					{
-						"condition": "ovc",
-						"date": "2026-12-20",
-						"description": "Overcast",
-						"high": 43,
-						"low": 33,
-						"precipitation": 0
-					}
-				]
-			}
-		},
-		{
-			"condition": "The trails are in fair condition damp, muddy in a few spots.",
 			"id": "royalview-red",
 			"location": "8664+8H Strongsville, Ohio",
 			"name": "Royalview - Red Loop",
@@ -724,16 +724,16 @@
 				"url": "https://www.clevelandmetroparks.com/parks/visit/activities/mountain-biking/trail-status"
 			},
 			"status": "open",
-			"timestamp": 1797782220000,
-			"updatedAt": "Dec 20, 10:57 AM",
+			"timestamp": 1797864480000,
+			"updatedAt": "Dec 21, 09:48 AM",
 			"stale": false,
 			"weather": {
-				"condition": "sct",
+				"condition": "few",
 				"date": "2026-12-21",
-				"description": "Mostly Sunny",
+				"description": "Sunny",
 				"isDay": true,
 				"precipitationChance": 0,
-				"temperature": 35,
+				"temperature": 37,
 				"periods": [
 					{
 						"condition": "few",
@@ -856,7 +856,7 @@
 			}
 		},
 		{
-			"condition": "The bridges and boardwalks were icy in the morning.",
+			"condition": "No issues reported",
 			"id": "royalview-yellow",
 			"location": "852W+87 Strongsville, Ohio",
 			"name": "Royalview - Yellow Loop",
@@ -865,16 +865,16 @@
 				"url": "https://www.clevelandmetroparks.com/parks/visit/activities/mountain-biking/trail-status"
 			},
 			"status": "open",
-			"timestamp": 1797782340000,
-			"updatedAt": "Dec 20, 10:59 AM",
+			"timestamp": 1797864420000,
+			"updatedAt": "Dec 21, 09:47 AM",
 			"stale": false,
 			"weather": {
-				"condition": "sct",
+				"condition": "few",
 				"date": "2026-12-21",
-				"description": "Mostly Sunny",
+				"description": "Sunny",
 				"isDay": true,
 				"precipitationChance": 0,
-				"temperature": 35,
+				"temperature": 37,
 				"periods": [
 					{
 						"condition": "few",
@@ -997,7 +997,7 @@
 			}
 		},
 		{
-			"condition": "WEST CREEK TRAILS ARE CLOSED! Plenty of soft spots. surfaces are melting and temps heading towards the 40’s today and tomorrow with rain later this afternoon",
+			"condition": "CLOSED!. The tread is soft and getting mucky as temps rise.",
 			"id": "west-creek",
 			"location": "98Q4+68 Parma, Ohio",
 			"name": "West Creek - Mountain Bike Trails",
@@ -1006,16 +1006,16 @@
 				"url": "https://www.clevelandmetroparks.com/parks/visit/activities/mountain-biking/trail-status"
 			},
 			"status": "closed",
-			"timestamp": 1797775500000,
-			"updatedAt": "Dec 20, 09:05 AM",
+			"timestamp": 1797864840000,
+			"updatedAt": "Dec 21, 09:54 AM",
 			"stale": false,
 			"weather": {
-				"condition": "sct",
+				"condition": "few",
 				"date": "2026-12-21",
-				"description": "Mostly Sunny",
+				"description": "Sunny",
 				"isDay": true,
 				"precipitationChance": 0,
-				"temperature": 36,
+				"temperature": 37,
 				"periods": [
 					{
 						"condition": "few",
@@ -1151,12 +1151,12 @@
 			"updatedAt": "Dec 7, 6:48 AM",
 			"stale": true,
 			"weather": {
-				"condition": "sct",
+				"condition": "few",
 				"date": "2026-12-21",
-				"description": "Mostly Sunny",
+				"description": "Sunny",
 				"isDay": true,
 				"precipitationChance": 0,
-				"temperature": 35,
+				"temperature": 38,
 				"periods": [
 					{
 						"condition": "few",
@@ -1288,16 +1288,16 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=105"
 			},
 			"status": "open",
-			"timestamp": 1790087620466,
+			"timestamp": 1790091231428,
 			"updatedAt": "3 months ago",
 			"stale": true,
 			"weather": {
-				"condition": "sct",
+				"condition": "few",
 				"date": "2026-12-21",
-				"description": "Mostly Sunny",
+				"description": "Sunny",
 				"isDay": true,
 				"precipitationChance": 0,
-				"temperature": 35,
+				"temperature": 37,
 				"periods": [
 					{
 						"condition": "few",
@@ -1429,7 +1429,7 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=109"
 			},
 			"status": "closed",
-			"timestamp": 1797258820464,
+			"timestamp": 1797262431426,
 			"updatedAt": "7 days ago",
 			"stale": true,
 			"weather": {
@@ -1438,7 +1438,7 @@
 				"description": "Sunny",
 				"isDay": true,
 				"precipitationChance": 0,
-				"temperature": 38,
+				"temperature": 39,
 				"periods": [
 					{
 						"condition": "few",
@@ -1570,16 +1570,16 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=115"
 			},
 			"status": "closed",
-			"timestamp": 1797086020465,
-			"updatedAt": "9 days ago",
+			"timestamp": 1797003231427,
+			"updatedAt": "10 days ago",
 			"stale": true,
 			"weather": {
-				"condition": "sct",
+				"condition": "few",
 				"date": "2026-12-21",
-				"description": "Mostly Sunny",
+				"description": "Sunny",
 				"isDay": true,
 				"precipitationChance": 0,
-				"temperature": 36,
+				"temperature": 38,
 				"periods": [
 					{
 						"condition": "few",
@@ -1711,16 +1711,16 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=112"
 			},
 			"status": "closed",
-			"timestamp": 1796740420465,
-			"updatedAt": "13 days ago",
+			"timestamp": 1796657631427,
+			"updatedAt": "2 weeks ago",
 			"stale": true,
 			"weather": {
-				"condition": "sct",
+				"condition": "few",
 				"date": "2026-12-21",
-				"description": "Mostly Sunny",
+				"description": "Sunny",
 				"isDay": true,
 				"precipitationChance": 0,
-				"temperature": 36,
+				"temperature": 39,
 				"periods": [
 					{
 						"condition": "few",
@@ -1852,7 +1852,7 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=117"
 			},
 			"status": "closed",
-			"timestamp": 1796049220465,
+			"timestamp": 1796052831427,
 			"updatedAt": "3 weeks ago",
 			"stale": true,
 			"weather": {
@@ -1861,7 +1861,7 @@
 				"description": "Sunny",
 				"isDay": true,
 				"precipitationChance": 0,
-				"temperature": 37,
+				"temperature": 39,
 				"periods": [
 					{
 						"condition": "few",
@@ -1993,16 +1993,16 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=116"
 			},
 			"status": "open",
-			"timestamp": 1796049220465,
+			"timestamp": 1796052831427,
 			"updatedAt": "3 weeks ago",
 			"stale": true,
 			"weather": {
-				"condition": "sct",
+				"condition": "few",
 				"date": "2026-12-21",
-				"description": "Mostly Sunny",
+				"description": "Sunny",
 				"isDay": true,
 				"precipitationChance": 0,
-				"temperature": 35,
+				"temperature": 37,
 				"periods": [
 					{
 						"condition": "few",
@@ -2134,16 +2134,16 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=106"
 			},
 			"status": "closed",
-			"timestamp": 1795444420466,
+			"timestamp": 1795448031428,
 			"updatedAt": "4 weeks ago",
 			"stale": true,
 			"weather": {
-				"condition": "sct",
+				"condition": "few",
 				"date": "2026-12-21",
-				"description": "Mostly Sunny",
+				"description": "Sunny",
 				"isDay": true,
 				"precipitationChance": 0,
-				"temperature": 36,
+				"temperature": 38,
 				"periods": [
 					{
 						"condition": "few",
@@ -2275,16 +2275,16 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=110"
 			},
 			"status": "caution",
-			"timestamp": 1795444420466,
+			"timestamp": 1795448031428,
 			"updatedAt": "4 weeks ago",
 			"stale": true,
 			"weather": {
-				"condition": "sct",
+				"condition": "few",
 				"date": "2026-12-21",
-				"description": "Mostly Sunny",
+				"description": "Sunny",
 				"isDay": true,
 				"precipitationChance": 0,
-				"temperature": 35,
+				"temperature": 37,
 				"periods": [
 					{
 						"condition": "few",
@@ -2416,7 +2416,7 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=113"
 			},
 			"status": "closed",
-			"timestamp": 1794839620466,
+			"timestamp": 1794843231428,
 			"updatedAt": "5 weeks ago",
 			"stale": true,
 			"weather": {
@@ -2425,7 +2425,7 @@
 				"description": "Mostly Sunny",
 				"isDay": true,
 				"precipitationChance": 0,
-				"temperature": 37,
+				"temperature": 40,
 				"periods": [
 					{
 						"condition": "few",
@@ -2557,16 +2557,16 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=114"
 			},
 			"status": "open",
-			"timestamp": 1793630020466,
+			"timestamp": 1793633631428,
 			"updatedAt": "7 weeks ago",
 			"stale": true,
 			"weather": {
-				"condition": "sct",
+				"condition": "few",
 				"date": "2026-12-21",
-				"description": "Mostly Sunny",
+				"description": "Sunny",
 				"isDay": true,
 				"precipitationChance": 0,
-				"temperature": 35,
+				"temperature": 37,
 				"periods": [
 					{
 						"condition": "few",
@@ -2698,16 +2698,16 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=114"
 			},
 			"status": "open",
-			"timestamp": 1793630020466,
+			"timestamp": 1793633631428,
 			"updatedAt": "7 weeks ago",
 			"stale": true,
 			"weather": {
-				"condition": "sct",
+				"condition": "few",
 				"date": "2026-12-21",
-				"description": "Mostly Sunny",
+				"description": "Sunny",
 				"isDay": true,
 				"precipitationChance": 0,
-				"temperature": 35,
+				"temperature": 37,
 				"periods": [
 					{
 						"condition": "few",
@@ -2839,16 +2839,16 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=107"
 			},
 			"status": "caution",
-			"timestamp": 1787495620467,
+			"timestamp": 1787499231428,
 			"updatedAt": "4 months ago",
 			"stale": true,
 			"weather": {
-				"condition": "sct",
+				"condition": "few",
 				"date": "2026-12-21",
-				"description": "Mostly Sunny",
+				"description": "Sunny",
 				"isDay": true,
 				"precipitationChance": 0,
-				"temperature": 35,
+				"temperature": 37,
 				"periods": [
 					{
 						"condition": "few",
@@ -2980,7 +2980,7 @@
 			},
 			"condition": "Open now until 10:00 PM. Today's hours 9:00 AM-10:00 PM - Extended holiday hours.",
 			"status": "open",
-			"timestamp": 1797829242015,
+			"timestamp": 1797829252072,
 			"updatedAt": "Updated daily from the published schedule",
 			"stale": false,
 			"weather": {
@@ -2989,7 +2989,7 @@
 				"description": "Sunny",
 				"isDay": true,
 				"precipitationChance": 0,
-				"temperature": 37,
+				"temperature": 39,
 				"periods": [
 					{
 						"condition": "few",
@@ -3121,16 +3121,16 @@
 			},
 			"condition": "East Rim Trails remain closed 12-3-2026",
 			"status": "closed",
-			"timestamp": 1796654020465,
+			"timestamp": 1796657631427,
 			"updatedAt": "2 weeks ago",
 			"stale": true,
 			"weather": {
-				"condition": "sct",
+				"condition": "few",
 				"date": "2026-12-21",
-				"description": "Mostly Sunny",
+				"description": "Sunny",
 				"isDay": true,
 				"precipitationChance": 0,
-				"temperature": 35,
+				"temperature": 38,
 				"periods": [
 					{
 						"condition": "few",
