@@ -1,11 +1,11 @@
 {
-	"cachedAt": 1798695778857,
+	"cachedAt": 1798726950047,
 	"sources": {
 		"bsky": 1,
 		"cambaHome": 21,
 		"history": 21,
 		"metroparks": 7,
-		"trailforks": 0,
+		"trailforks": 1,
 		"weather": 20
 	},
 	"trails": [
@@ -23,22 +23,13 @@
 			"updatedAt": "Dec 30, 08:30 AM",
 			"stale": false,
 			"weather": {
-				"condition": "sct",
+				"condition": "few",
 				"date": "2026-12-31",
-				"description": "Partly Cloudy",
-				"isDay": false,
+				"description": "Sunny",
+				"isDay": true,
 				"precipitationChance": 0,
-				"temperature": 30,
+				"temperature": 28,
 				"periods": [
-					{
-						"condition": "sct",
-						"date": "2026-12-31",
-						"description": "Partly Cloudy",
-						"isDay": false,
-						"precipitationChance": 1,
-						"temperature": 26,
-						"name": "Tonight"
-					},
 					{
 						"condition": "few",
 						"date": "2026-12-31",
@@ -46,23 +37,23 @@
 						"isDay": true,
 						"precipitationChance": 0,
 						"temperature": 44,
-						"name": "Thursday"
+						"name": "Today"
 					},
 					{
-						"condition": "sct",
+						"condition": "bkn",
 						"date": "2026-12-31",
-						"description": "Partly Cloudy",
+						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 0,
-						"temperature": 31,
-						"name": "Thursday Night"
+						"precipitationChance": 1,
+						"temperature": 30,
+						"name": "Tonight"
 					},
 					{
 						"condition": "bkn",
 						"date": "2027-01-01",
-						"description": "Partly Sunny",
+						"description": "Mostly Cloudy",
 						"isDay": true,
-						"precipitationChance": 2,
+						"precipitationChance": 4,
 						"temperature": 44,
 						"name": "New Year's Day"
 					},
@@ -71,8 +62,8 @@
 						"date": "2027-01-01",
 						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 14,
-						"temperature": 35,
+						"precipitationChance": 10,
+						"temperature": 34,
 						"name": "Friday Night"
 					},
 					{
@@ -80,53 +71,53 @@
 						"date": "2027-01-02",
 						"description": "Mostly Cloudy",
 						"isDay": true,
-						"precipitationChance": 14,
+						"precipitationChance": 3,
 						"temperature": 42,
 						"name": "Saturday"
 					},
 					{
-						"condition": "bkn",
+						"condition": "sct",
 						"date": "2027-01-02",
-						"description": "Mostly Cloudy",
+						"description": "Partly Cloudy",
 						"isDay": false,
-						"precipitationChance": 1,
-						"temperature": 29,
+						"precipitationChance": 0,
+						"temperature": 28,
 						"name": "Saturday Night"
 					},
 					{
-						"condition": "sct",
+						"condition": "few",
 						"date": "2027-01-03",
-						"description": "Mostly Sunny",
+						"description": "Sunny",
 						"isDay": true,
 						"precipitationChance": 0,
 						"temperature": 43,
 						"name": "Sunday"
 					},
 					{
-						"condition": "sct",
+						"condition": "few",
 						"date": "2027-01-03",
-						"description": "Partly Cloudy",
+						"description": "Mostly Clear",
 						"isDay": false,
-						"precipitationChance": 5,
-						"temperature": 31,
+						"precipitationChance": 3,
+						"temperature": 29,
 						"name": "Sunday Night"
 					},
 					{
 						"condition": "sct",
 						"date": "2027-01-04",
-						"description": "Mostly Sunny then Slight Chance Light Rain",
+						"description": "Mostly Sunny",
 						"isDay": true,
-						"precipitationChance": 19,
-						"temperature": 47,
+						"precipitationChance": 9,
+						"temperature": 48,
 						"name": "Monday"
 					},
 					{
-						"condition": "rain",
+						"condition": "bkn",
 						"date": "2027-01-04",
-						"description": "Slight Chance Light Rain",
+						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 22,
-						"temperature": 37,
+						"precipitationChance": 13,
+						"temperature": 36,
 						"name": "Monday Night"
 					}
 				],
@@ -173,110 +164,101 @@
 			"updatedAt": "Dec 30, 08:30 AM",
 			"stale": false,
 			"weather": {
-				"condition": "sct",
+				"condition": "few",
 				"date": "2026-12-31",
-				"description": "Partly Cloudy",
-				"isDay": false,
+				"description": "Sunny",
+				"isDay": true,
 				"precipitationChance": 0,
-				"temperature": 30,
+				"temperature": 28,
 				"periods": [
-					{
-						"condition": "sct",
-						"date": "2026-12-31",
-						"description": "Partly Cloudy",
-						"isDay": false,
-						"precipitationChance": 1,
-						"temperature": 26,
-						"name": "Tonight"
-					},
 					{
 						"condition": "few",
 						"date": "2026-12-31",
 						"description": "Sunny",
 						"isDay": true,
 						"precipitationChance": 0,
-						"temperature": 43,
-						"name": "Thursday"
+						"temperature": 44,
+						"name": "Today"
 					},
 					{
-						"condition": "sct",
+						"condition": "bkn",
 						"date": "2026-12-31",
-						"description": "Partly Cloudy",
+						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 0,
+						"precipitationChance": 1,
 						"temperature": 31,
-						"name": "Thursday Night"
+						"name": "Tonight"
 					},
 					{
 						"condition": "bkn",
 						"date": "2027-01-01",
-						"description": "Partly Sunny",
+						"description": "Mostly Cloudy",
 						"isDay": true,
-						"precipitationChance": 2,
+						"precipitationChance": 5,
 						"temperature": 44,
 						"name": "New Year's Day"
 					},
 					{
 						"condition": "bkn",
 						"date": "2027-01-01",
-						"description": "Mostly Cloudy then Slight Chance Light Snow",
+						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 15,
-						"temperature": 35,
+						"precipitationChance": 11,
+						"temperature": 34,
 						"name": "Friday Night"
-					},
-					{
-						"condition": "snow",
-						"date": "2027-01-02",
-						"description": "Slight Chance Light Snow then Mostly Cloudy",
-						"isDay": true,
-						"precipitationChance": 15,
-						"temperature": 42,
-						"name": "Saturday"
 					},
 					{
 						"condition": "bkn",
 						"date": "2027-01-02",
 						"description": "Mostly Cloudy",
-						"isDay": false,
-						"precipitationChance": 1,
-						"temperature": 30,
-						"name": "Saturday Night"
+						"isDay": true,
+						"precipitationChance": 3,
+						"temperature": 42,
+						"name": "Saturday"
 					},
 					{
 						"condition": "sct",
+						"date": "2027-01-02",
+						"description": "Partly Cloudy",
+						"isDay": false,
+						"precipitationChance": 0,
+						"temperature": 28,
+						"name": "Saturday Night"
+					},
+					{
+						"condition": "few",
 						"date": "2027-01-03",
-						"description": "Mostly Sunny",
+						"description": "Sunny",
 						"isDay": true,
 						"precipitationChance": 0,
 						"temperature": 43,
 						"name": "Sunday"
 					},
 					{
-						"condition": "sct",
+						"condition": "few",
 						"date": "2027-01-03",
-						"description": "Partly Cloudy",
+						"description": "Mostly Clear",
 						"isDay": false,
-						"precipitationChance": 5,
-						"temperature": 31,
+						"precipitationChance": 3,
+						"temperature": 29,
 						"name": "Sunday Night"
 					},
 					{
 						"condition": "sct",
 						"date": "2027-01-04",
-						"description": "Mostly Sunny then Slight Chance Light Rain",
+						"description": "Mostly Sunny",
 						"isDay": true,
-						"precipitationChance": 19,
+						"precipitationChance": 9,
 						"temperature": 47,
 						"name": "Monday"
 					},
 					{
-						"condition": "rain",
+						"condition": "bkn",
 						"date": "2027-01-04",
-						"description": "Slight Chance Light Rain",
+						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 22,
-						"temperature": 37,
+						"precipitationChance": 13,
+						"temperature": 36,
 						"name": "Monday Night"
 					}
 				],
@@ -323,22 +305,13 @@
 			"updatedAt": "Dec 30, 08:47 AM",
 			"stale": false,
 			"weather": {
-				"condition": "sct",
+				"condition": "few",
 				"date": "2026-12-31",
-				"description": "Partly Cloudy",
-				"isDay": false,
+				"description": "Sunny",
+				"isDay": true,
 				"precipitationChance": 0,
-				"temperature": 31,
+				"temperature": 29,
 				"periods": [
-					{
-						"condition": "sct",
-						"date": "2026-12-31",
-						"description": "Partly Cloudy",
-						"isDay": false,
-						"precipitationChance": 1,
-						"temperature": 26,
-						"name": "Overnight"
-					},
 					{
 						"condition": "few",
 						"date": "2026-12-31",
@@ -346,87 +319,87 @@
 						"isDay": true,
 						"precipitationChance": 0,
 						"temperature": 44,
-						"name": "Thursday"
+						"name": "Today"
 					},
 					{
-						"condition": "sct",
+						"condition": "bkn",
 						"date": "2026-12-31",
-						"description": "Partly Cloudy",
+						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 0,
-						"temperature": 32,
-						"name": "Thursday Night"
+						"precipitationChance": 1,
+						"temperature": 31,
+						"name": "Tonight"
 					},
 					{
 						"condition": "bkn",
 						"date": "2027-01-01",
-						"description": "Partly Sunny",
+						"description": "Mostly Cloudy",
 						"isDay": true,
-						"precipitationChance": 2,
+						"precipitationChance": 5,
 						"temperature": 44,
 						"name": "New Year's Day"
 					},
 					{
-						"condition": "rain",
+						"condition": "bkn",
 						"date": "2027-01-01",
-						"description": "Slight Chance Light Rain then Slight Chance Rain And Snow",
+						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 16,
-						"temperature": 36,
+						"precipitationChance": 11,
+						"temperature": 35,
 						"name": "Friday Night"
-					},
-					{
-						"condition": "snow",
-						"date": "2027-01-02",
-						"description": "Slight Chance Rain And Snow then Mostly Cloudy",
-						"isDay": true,
-						"precipitationChance": 15,
-						"temperature": 42,
-						"name": "Saturday"
 					},
 					{
 						"condition": "bkn",
 						"date": "2027-01-02",
 						"description": "Mostly Cloudy",
-						"isDay": false,
-						"precipitationChance": 1,
-						"temperature": 30,
-						"name": "Saturday Night"
+						"isDay": true,
+						"precipitationChance": 2,
+						"temperature": 42,
+						"name": "Saturday"
 					},
 					{
 						"condition": "sct",
+						"date": "2027-01-02",
+						"description": "Partly Cloudy",
+						"isDay": false,
+						"precipitationChance": 0,
+						"temperature": 29,
+						"name": "Saturday Night"
+					},
+					{
+						"condition": "few",
 						"date": "2027-01-03",
-						"description": "Mostly Sunny",
+						"description": "Sunny",
 						"isDay": true,
 						"precipitationChance": 0,
 						"temperature": 43,
 						"name": "Sunday"
 					},
 					{
-						"condition": "sct",
+						"condition": "few",
 						"date": "2027-01-03",
-						"description": "Partly Cloudy",
+						"description": "Mostly Clear",
 						"isDay": false,
-						"precipitationChance": 5,
-						"temperature": 32,
+						"precipitationChance": 3,
+						"temperature": 30,
 						"name": "Sunday Night"
 					},
 					{
 						"condition": "sct",
 						"date": "2027-01-04",
-						"description": "Mostly Sunny then Slight Chance Light Rain",
+						"description": "Mostly Sunny",
 						"isDay": true,
-						"precipitationChance": 19,
+						"precipitationChance": 10,
 						"temperature": 48,
 						"name": "Monday"
 					},
 					{
-						"condition": "rain",
+						"condition": "bkn",
 						"date": "2027-01-04",
-						"description": "Slight Chance Light Rain",
+						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 21,
-						"temperature": 38,
+						"precipitationChance": 13,
+						"temperature": 37,
 						"name": "Monday Night"
 					}
 				],
@@ -473,22 +446,13 @@
 			"updatedAt": "Dec 30, 08:47 AM",
 			"stale": false,
 			"weather": {
-				"condition": "sct",
+				"condition": "few",
 				"date": "2026-12-31",
-				"description": "Partly Cloudy",
-				"isDay": false,
+				"description": "Sunny",
+				"isDay": true,
 				"precipitationChance": 0,
-				"temperature": 31,
+				"temperature": 29,
 				"periods": [
-					{
-						"condition": "sct",
-						"date": "2026-12-31",
-						"description": "Partly Cloudy",
-						"isDay": false,
-						"precipitationChance": 1,
-						"temperature": 26,
-						"name": "Overnight"
-					},
 					{
 						"condition": "few",
 						"date": "2026-12-31",
@@ -496,87 +460,87 @@
 						"isDay": true,
 						"precipitationChance": 0,
 						"temperature": 44,
-						"name": "Thursday"
+						"name": "Today"
 					},
 					{
-						"condition": "sct",
+						"condition": "bkn",
 						"date": "2026-12-31",
-						"description": "Partly Cloudy",
+						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 0,
-						"temperature": 32,
-						"name": "Thursday Night"
+						"precipitationChance": 1,
+						"temperature": 31,
+						"name": "Tonight"
 					},
 					{
 						"condition": "bkn",
 						"date": "2027-01-01",
-						"description": "Partly Sunny",
+						"description": "Mostly Cloudy",
 						"isDay": true,
-						"precipitationChance": 2,
+						"precipitationChance": 5,
 						"temperature": 44,
 						"name": "New Year's Day"
 					},
 					{
-						"condition": "rain",
+						"condition": "bkn",
 						"date": "2027-01-01",
-						"description": "Slight Chance Light Rain then Slight Chance Rain And Snow",
+						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 16,
-						"temperature": 36,
+						"precipitationChance": 11,
+						"temperature": 35,
 						"name": "Friday Night"
-					},
-					{
-						"condition": "snow",
-						"date": "2027-01-02",
-						"description": "Slight Chance Rain And Snow then Mostly Cloudy",
-						"isDay": true,
-						"precipitationChance": 15,
-						"temperature": 42,
-						"name": "Saturday"
 					},
 					{
 						"condition": "bkn",
 						"date": "2027-01-02",
 						"description": "Mostly Cloudy",
-						"isDay": false,
-						"precipitationChance": 1,
-						"temperature": 30,
-						"name": "Saturday Night"
+						"isDay": true,
+						"precipitationChance": 2,
+						"temperature": 42,
+						"name": "Saturday"
 					},
 					{
 						"condition": "sct",
+						"date": "2027-01-02",
+						"description": "Partly Cloudy",
+						"isDay": false,
+						"precipitationChance": 0,
+						"temperature": 29,
+						"name": "Saturday Night"
+					},
+					{
+						"condition": "few",
 						"date": "2027-01-03",
-						"description": "Mostly Sunny",
+						"description": "Sunny",
 						"isDay": true,
 						"precipitationChance": 0,
 						"temperature": 43,
 						"name": "Sunday"
 					},
 					{
-						"condition": "sct",
+						"condition": "few",
 						"date": "2027-01-03",
-						"description": "Partly Cloudy",
+						"description": "Mostly Clear",
 						"isDay": false,
-						"precipitationChance": 5,
-						"temperature": 32,
+						"precipitationChance": 3,
+						"temperature": 30,
 						"name": "Sunday Night"
 					},
 					{
 						"condition": "sct",
 						"date": "2027-01-04",
-						"description": "Mostly Sunny then Slight Chance Light Rain",
+						"description": "Mostly Sunny",
 						"isDay": true,
-						"precipitationChance": 19,
+						"precipitationChance": 10,
 						"temperature": 48,
 						"name": "Monday"
 					},
 					{
-						"condition": "rain",
+						"condition": "bkn",
 						"date": "2027-01-04",
-						"description": "Slight Chance Light Rain",
+						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 21,
-						"temperature": 38,
+						"precipitationChance": 13,
+						"temperature": 37,
 						"name": "Monday Night"
 					}
 				],
@@ -623,22 +587,13 @@
 			"updatedAt": "Dec 30, 08:47 AM",
 			"stale": false,
 			"weather": {
-				"condition": "sct",
+				"condition": "few",
 				"date": "2026-12-31",
-				"description": "Partly Cloudy",
-				"isDay": false,
+				"description": "Sunny",
+				"isDay": true,
 				"precipitationChance": 0,
-				"temperature": 31,
+				"temperature": 29,
 				"periods": [
-					{
-						"condition": "sct",
-						"date": "2026-12-31",
-						"description": "Partly Cloudy",
-						"isDay": false,
-						"precipitationChance": 1,
-						"temperature": 26,
-						"name": "Overnight"
-					},
 					{
 						"condition": "few",
 						"date": "2026-12-31",
@@ -646,87 +601,87 @@
 						"isDay": true,
 						"precipitationChance": 0,
 						"temperature": 44,
-						"name": "Thursday"
+						"name": "Today"
 					},
 					{
-						"condition": "sct",
+						"condition": "bkn",
 						"date": "2026-12-31",
-						"description": "Partly Cloudy",
+						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 0,
-						"temperature": 32,
-						"name": "Thursday Night"
+						"precipitationChance": 1,
+						"temperature": 31,
+						"name": "Tonight"
 					},
 					{
 						"condition": "bkn",
 						"date": "2027-01-01",
-						"description": "Partly Sunny",
+						"description": "Mostly Cloudy",
 						"isDay": true,
-						"precipitationChance": 2,
+						"precipitationChance": 5,
 						"temperature": 44,
 						"name": "New Year's Day"
 					},
 					{
-						"condition": "rain",
+						"condition": "bkn",
 						"date": "2027-01-01",
-						"description": "Slight Chance Light Rain then Slight Chance Rain And Snow",
+						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 16,
-						"temperature": 36,
+						"precipitationChance": 11,
+						"temperature": 35,
 						"name": "Friday Night"
-					},
-					{
-						"condition": "snow",
-						"date": "2027-01-02",
-						"description": "Slight Chance Rain And Snow then Mostly Cloudy",
-						"isDay": true,
-						"precipitationChance": 15,
-						"temperature": 42,
-						"name": "Saturday"
 					},
 					{
 						"condition": "bkn",
 						"date": "2027-01-02",
 						"description": "Mostly Cloudy",
-						"isDay": false,
-						"precipitationChance": 1,
-						"temperature": 30,
-						"name": "Saturday Night"
+						"isDay": true,
+						"precipitationChance": 2,
+						"temperature": 42,
+						"name": "Saturday"
 					},
 					{
 						"condition": "sct",
+						"date": "2027-01-02",
+						"description": "Partly Cloudy",
+						"isDay": false,
+						"precipitationChance": 0,
+						"temperature": 29,
+						"name": "Saturday Night"
+					},
+					{
+						"condition": "few",
 						"date": "2027-01-03",
-						"description": "Mostly Sunny",
+						"description": "Sunny",
 						"isDay": true,
 						"precipitationChance": 0,
 						"temperature": 43,
 						"name": "Sunday"
 					},
 					{
-						"condition": "sct",
+						"condition": "few",
 						"date": "2027-01-03",
-						"description": "Partly Cloudy",
+						"description": "Mostly Clear",
 						"isDay": false,
-						"precipitationChance": 5,
-						"temperature": 32,
+						"precipitationChance": 3,
+						"temperature": 30,
 						"name": "Sunday Night"
 					},
 					{
 						"condition": "sct",
 						"date": "2027-01-04",
-						"description": "Mostly Sunny then Slight Chance Light Rain",
+						"description": "Mostly Sunny",
 						"isDay": true,
-						"precipitationChance": 19,
+						"precipitationChance": 10,
 						"temperature": 48,
 						"name": "Monday"
 					},
 					{
-						"condition": "rain",
+						"condition": "bkn",
 						"date": "2027-01-04",
-						"description": "Slight Chance Light Rain",
+						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 21,
-						"temperature": 38,
+						"precipitationChance": 13,
+						"temperature": 37,
 						"name": "Monday Night"
 					}
 				],
@@ -773,46 +728,37 @@
 			"updatedAt": "Dec 30, 08:27 AM",
 			"stale": false,
 			"weather": {
-				"condition": "sct",
+				"condition": "few",
 				"date": "2026-12-31",
-				"description": "Partly Cloudy",
-				"isDay": false,
+				"description": "Sunny",
+				"isDay": true,
 				"precipitationChance": 0,
-				"temperature": 29,
+				"temperature": 28,
 				"periods": [
 					{
 						"condition": "sct",
 						"date": "2026-12-31",
-						"description": "Partly Cloudy",
-						"isDay": false,
-						"precipitationChance": 0,
-						"temperature": 24,
-						"name": "Tonight"
-					},
-					{
-						"condition": "few",
-						"date": "2026-12-31",
-						"description": "Sunny",
+						"description": "Mostly Sunny",
 						"isDay": true,
 						"precipitationChance": 0,
 						"temperature": 43,
-						"name": "Thursday"
+						"name": "Today"
 					},
 					{
-						"condition": "sct",
+						"condition": "bkn",
 						"date": "2026-12-31",
-						"description": "Partly Cloudy",
+						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 0,
-						"temperature": 31,
-						"name": "Thursday Night"
+						"precipitationChance": 1,
+						"temperature": 30,
+						"name": "Tonight"
 					},
 					{
 						"condition": "bkn",
 						"date": "2027-01-01",
-						"description": "Partly Sunny",
+						"description": "Mostly Cloudy",
 						"isDay": true,
-						"precipitationChance": 2,
+						"precipitationChance": 3,
 						"temperature": 43,
 						"name": "New Year's Day"
 					},
@@ -821,8 +767,8 @@
 						"date": "2027-01-01",
 						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 13,
-						"temperature": 35,
+						"precipitationChance": 8,
+						"temperature": 34,
 						"name": "Friday Night"
 					},
 					{
@@ -830,53 +776,53 @@
 						"date": "2027-01-02",
 						"description": "Mostly Cloudy",
 						"isDay": true,
-						"precipitationChance": 13,
+						"precipitationChance": 2,
 						"temperature": 41,
 						"name": "Saturday"
 					},
 					{
-						"condition": "bkn",
+						"condition": "sct",
 						"date": "2027-01-02",
-						"description": "Mostly Cloudy",
+						"description": "Partly Cloudy",
 						"isDay": false,
-						"precipitationChance": 1,
-						"temperature": 29,
+						"precipitationChance": 0,
+						"temperature": 28,
 						"name": "Saturday Night"
 					},
 					{
-						"condition": "sct",
+						"condition": "few",
 						"date": "2027-01-03",
-						"description": "Mostly Sunny",
+						"description": "Sunny",
 						"isDay": true,
 						"precipitationChance": 0,
 						"temperature": 42,
 						"name": "Sunday"
 					},
 					{
-						"condition": "sct",
+						"condition": "few",
 						"date": "2027-01-03",
-						"description": "Partly Cloudy",
+						"description": "Mostly Clear",
 						"isDay": false,
-						"precipitationChance": 5,
-						"temperature": 31,
+						"precipitationChance": 3,
+						"temperature": 29,
 						"name": "Sunday Night"
 					},
 					{
-						"condition": "rain",
+						"condition": "sct",
 						"date": "2027-01-04",
-						"description": "Slight Chance Light Rain",
+						"description": "Mostly Sunny",
 						"isDay": true,
-						"precipitationChance": 19,
-						"temperature": 47,
+						"precipitationChance": 11,
+						"temperature": 46,
 						"name": "Monday"
 					},
 					{
-						"condition": "rain",
+						"condition": "bkn",
 						"date": "2027-01-04",
-						"description": "Slight Chance Light Rain",
+						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 21,
-						"temperature": 37,
+						"precipitationChance": 14,
+						"temperature": 36,
 						"name": "Monday Night"
 					}
 				],
@@ -923,47 +869,38 @@
 			"updatedAt": "Dec 29, 11:32 AM",
 			"stale": false,
 			"weather": {
-				"condition": "sct",
+				"condition": "few",
 				"date": "2026-12-31",
-				"description": "Partly Cloudy",
-				"isDay": false,
+				"description": "Sunny",
+				"isDay": true,
 				"precipitationChance": 0,
-				"temperature": 29,
+				"temperature": 28,
 				"periods": [
 					{
 						"condition": "sct",
 						"date": "2026-12-31",
-						"description": "Partly Cloudy",
-						"isDay": false,
-						"precipitationChance": 0,
-						"temperature": 24,
-						"name": "Tonight"
-					},
-					{
-						"condition": "few",
-						"date": "2026-12-31",
-						"description": "Sunny",
+						"description": "Mostly Sunny",
 						"isDay": true,
 						"precipitationChance": 0,
 						"temperature": 42,
-						"name": "Thursday"
+						"name": "Today"
 					},
 					{
-						"condition": "sct",
+						"condition": "bkn",
 						"date": "2026-12-31",
-						"description": "Partly Cloudy",
+						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 0,
+						"precipitationChance": 1,
 						"temperature": 30,
-						"name": "Thursday Night"
+						"name": "Tonight"
 					},
 					{
 						"condition": "bkn",
 						"date": "2027-01-01",
-						"description": "Partly Sunny",
+						"description": "Mostly Cloudy",
 						"isDay": true,
-						"precipitationChance": 2,
-						"temperature": 43,
+						"precipitationChance": 3,
+						"temperature": 42,
 						"name": "New Year's Day"
 					},
 					{
@@ -971,7 +908,7 @@
 						"date": "2027-01-01",
 						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 13,
+						"precipitationChance": 8,
 						"temperature": 34,
 						"name": "Friday Night"
 					},
@@ -980,53 +917,53 @@
 						"date": "2027-01-02",
 						"description": "Mostly Cloudy",
 						"isDay": true,
-						"precipitationChance": 13,
-						"temperature": 41,
+						"precipitationChance": 2,
+						"temperature": 40,
 						"name": "Saturday"
 					},
 					{
-						"condition": "bkn",
+						"condition": "sct",
 						"date": "2027-01-02",
-						"description": "Mostly Cloudy",
+						"description": "Partly Cloudy",
 						"isDay": false,
-						"precipitationChance": 1,
-						"temperature": 29,
+						"precipitationChance": 0,
+						"temperature": 28,
 						"name": "Saturday Night"
 					},
 					{
-						"condition": "sct",
+						"condition": "few",
 						"date": "2027-01-03",
-						"description": "Mostly Sunny",
+						"description": "Sunny",
 						"isDay": true,
 						"precipitationChance": 0,
-						"temperature": 42,
+						"temperature": 41,
 						"name": "Sunday"
 					},
 					{
-						"condition": "sct",
+						"condition": "few",
 						"date": "2027-01-03",
-						"description": "Partly Cloudy",
+						"description": "Mostly Clear",
 						"isDay": false,
-						"precipitationChance": 5,
-						"temperature": 30,
+						"precipitationChance": 3,
+						"temperature": 29,
 						"name": "Sunday Night"
 					},
 					{
-						"condition": "snow",
+						"condition": "sct",
 						"date": "2027-01-04",
-						"description": "Slight Chance Rain And Snow",
+						"description": "Mostly Sunny",
 						"isDay": true,
-						"precipitationChance": 19,
+						"precipitationChance": 11,
 						"temperature": 46,
 						"name": "Monday"
 					},
 					{
-						"condition": "rain",
+						"condition": "bkn",
 						"date": "2027-01-04",
-						"description": "Slight Chance Light Rain",
+						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 21,
-						"temperature": 37,
+						"precipitationChance": 14,
+						"temperature": 36,
 						"name": "Monday Night"
 					}
 				],
@@ -1053,7 +990,7 @@
 						"date": "2026-12-30",
 						"description": "Overcast",
 						"high": 41,
-						"low": 25,
+						"low": 24,
 						"precipitation": 0
 					}
 				]
@@ -1073,22 +1010,13 @@
 			"updatedAt": "Dec 30, 09:51 AM",
 			"stale": false,
 			"weather": {
-				"condition": "sct",
+				"condition": "few",
 				"date": "2026-12-31",
-				"description": "Partly Cloudy",
-				"isDay": false,
+				"description": "Sunny",
+				"isDay": true,
 				"precipitationChance": 0,
-				"temperature": 30,
+				"temperature": 29,
 				"periods": [
-					{
-						"condition": "sct",
-						"date": "2026-12-31",
-						"description": "Partly Cloudy",
-						"isDay": false,
-						"precipitationChance": 1,
-						"temperature": 25,
-						"name": "Tonight"
-					},
 					{
 						"condition": "few",
 						"date": "2026-12-31",
@@ -1096,87 +1024,87 @@
 						"isDay": true,
 						"precipitationChance": 0,
 						"temperature": 42,
-						"name": "Thursday"
+						"name": "Today"
 					},
 					{
-						"condition": "sct",
+						"condition": "bkn",
 						"date": "2026-12-31",
-						"description": "Partly Cloudy",
+						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 0,
+						"precipitationChance": 1,
 						"temperature": 31,
-						"name": "Thursday Night"
+						"name": "Tonight"
 					},
 					{
 						"condition": "bkn",
 						"date": "2027-01-01",
-						"description": "Partly Sunny",
+						"description": "Mostly Cloudy",
 						"isDay": true,
-						"precipitationChance": 2,
-						"temperature": 43,
+						"precipitationChance": 4,
+						"temperature": 42,
 						"name": "New Year's Day"
 					},
 					{
 						"condition": "bkn",
 						"date": "2027-01-01",
-						"description": "Mostly Cloudy then Slight Chance Rain And Snow",
+						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 15,
-						"temperature": 35,
+						"precipitationChance": 10,
+						"temperature": 34,
 						"name": "Friday Night"
-					},
-					{
-						"condition": "snow",
-						"date": "2027-01-02",
-						"description": "Slight Chance Light Snow then Mostly Cloudy",
-						"isDay": true,
-						"precipitationChance": 15,
-						"temperature": 41,
-						"name": "Saturday"
 					},
 					{
 						"condition": "bkn",
 						"date": "2027-01-02",
 						"description": "Mostly Cloudy",
+						"isDay": true,
+						"precipitationChance": 2,
+						"temperature": 40,
+						"name": "Saturday"
+					},
+					{
+						"condition": "sct",
+						"date": "2027-01-02",
+						"description": "Partly Cloudy",
 						"isDay": false,
-						"precipitationChance": 1,
-						"temperature": 29,
+						"precipitationChance": 0,
+						"temperature": 28,
 						"name": "Saturday Night"
 					},
 					{
-						"condition": "sct",
+						"condition": "few",
 						"date": "2027-01-03",
-						"description": "Mostly Sunny",
+						"description": "Sunny",
 						"isDay": true,
 						"precipitationChance": 0,
-						"temperature": 42,
+						"temperature": 41,
 						"name": "Sunday"
 					},
 					{
-						"condition": "sct",
+						"condition": "few",
 						"date": "2027-01-03",
-						"description": "Partly Cloudy",
+						"description": "Mostly Clear",
 						"isDay": false,
-						"precipitationChance": 5,
-						"temperature": 31,
+						"precipitationChance": 3,
+						"temperature": 29,
 						"name": "Sunday Night"
 					},
 					{
 						"condition": "sct",
 						"date": "2027-01-04",
-						"description": "Mostly Sunny then Slight Chance Light Rain",
+						"description": "Mostly Sunny",
 						"isDay": true,
-						"precipitationChance": 19,
+						"precipitationChance": 10,
 						"temperature": 46,
 						"name": "Monday"
 					},
 					{
-						"condition": "rain",
+						"condition": "bkn",
 						"date": "2027-01-04",
-						"description": "Slight Chance Light Rain",
+						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 21,
-						"temperature": 37,
+						"precipitationChance": 13,
+						"temperature": 36,
 						"name": "Monday Night"
 					}
 				],
@@ -1223,46 +1151,37 @@
 			"updatedAt": "Dec 29, 2:34 PM",
 			"stale": false,
 			"weather": {
-				"condition": "fog",
+				"condition": "few",
 				"date": "2026-12-31",
-				"description": "Patchy Freezing Fog",
-				"isDay": false,
+				"description": "Sunny",
+				"isDay": true,
 				"precipitationChance": 0,
-				"temperature": 28,
+				"temperature": 27,
 				"periods": [
 					{
-						"condition": "fog",
+						"condition": "few",
 						"date": "2026-12-31",
-						"description": "Patchy Freezing Fog",
-						"isDay": false,
-						"precipitationChance": 0,
-						"temperature": 23,
-						"name": "Tonight"
-					},
-					{
-						"condition": "fog",
-						"date": "2026-12-31",
-						"description": "Patchy Freezing Fog then Sunny",
+						"description": "Sunny",
 						"isDay": true,
 						"precipitationChance": 0,
-						"temperature": 42,
-						"name": "Thursday"
+						"temperature": 43,
+						"name": "Today"
 					},
 					{
-						"condition": "sct",
+						"condition": "bkn",
 						"date": "2026-12-31",
-						"description": "Partly Cloudy",
+						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 0,
-						"temperature": 29,
-						"name": "Thursday Night"
+						"precipitationChance": 1,
+						"temperature": 28,
+						"name": "Tonight"
 					},
 					{
 						"condition": "bkn",
 						"date": "2027-01-01",
-						"description": "Partly Sunny",
+						"description": "Mostly Cloudy",
 						"isDay": true,
-						"precipitationChance": 2,
+						"precipitationChance": 3,
 						"temperature": 43,
 						"name": "New Year's Day"
 					},
@@ -1271,8 +1190,8 @@
 						"date": "2027-01-01",
 						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 11,
-						"temperature": 33,
+						"precipitationChance": 8,
+						"temperature": 32,
 						"name": "Friday Night"
 					},
 					{
@@ -1280,53 +1199,53 @@
 						"date": "2027-01-02",
 						"description": "Mostly Cloudy",
 						"isDay": true,
-						"precipitationChance": 11,
+						"precipitationChance": 3,
 						"temperature": 42,
 						"name": "Saturday"
 					},
 					{
-						"condition": "bkn",
+						"condition": "sct",
 						"date": "2027-01-02",
-						"description": "Mostly Cloudy",
+						"description": "Partly Cloudy",
 						"isDay": false,
-						"precipitationChance": 1,
-						"temperature": 27,
+						"precipitationChance": 0,
+						"temperature": 26,
 						"name": "Saturday Night"
 					},
 					{
-						"condition": "sct",
+						"condition": "few",
 						"date": "2027-01-03",
-						"description": "Mostly Sunny",
+						"description": "Sunny",
 						"isDay": true,
 						"precipitationChance": 0,
-						"temperature": 43,
+						"temperature": 42,
 						"name": "Sunday"
 					},
 					{
-						"condition": "sct",
+						"condition": "few",
 						"date": "2027-01-03",
-						"description": "Partly Cloudy",
+						"description": "Mostly Clear",
 						"isDay": false,
-						"precipitationChance": 5,
-						"temperature": 29,
+						"precipitationChance": 3,
+						"temperature": 27,
 						"name": "Sunday Night"
 					},
 					{
 						"condition": "sct",
 						"date": "2027-01-04",
-						"description": "Mostly Sunny then Slight Chance Light Rain",
+						"description": "Mostly Sunny",
 						"isDay": true,
-						"precipitationChance": 19,
+						"precipitationChance": 9,
 						"temperature": 47,
 						"name": "Monday"
 					},
 					{
-						"condition": "rain",
+						"condition": "bkn",
 						"date": "2027-01-04",
-						"description": "Slight Chance Light Rain",
+						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 22,
-						"temperature": 35,
+						"precipitationChance": 13,
+						"temperature": 34,
 						"name": "Monday Night"
 					}
 				],
@@ -1369,48 +1288,39 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=105"
 			},
 			"status": "open",
+			"timestamp": 1788358949604,
 			"updatedAt": "4 months ago",
-			"timestamp": 1788327778289,
 			"stale": true,
 			"weather": {
-				"condition": "fog",
+				"condition": "few",
 				"date": "2026-12-31",
-				"description": "Patchy Freezing Fog",
-				"isDay": false,
+				"description": "Sunny",
+				"isDay": true,
 				"precipitationChance": 0,
-				"temperature": 28,
+				"temperature": 27,
 				"periods": [
-					{
-						"condition": "fog",
-						"date": "2026-12-31",
-						"description": "Patchy Freezing Fog",
-						"isDay": false,
-						"precipitationChance": 0,
-						"temperature": 23,
-						"name": "Overnight"
-					},
-					{
-						"condition": "fog",
-						"date": "2026-12-31",
-						"description": "Patchy Freezing Fog then Sunny",
-						"isDay": true,
-						"precipitationChance": 0,
-						"temperature": 42,
-						"name": "Thursday"
-					},
 					{
 						"condition": "sct",
 						"date": "2026-12-31",
-						"description": "Partly Cloudy",
-						"isDay": false,
+						"description": "Mostly Sunny",
+						"isDay": true,
 						"precipitationChance": 0,
+						"temperature": 42,
+						"name": "Today"
+					},
+					{
+						"condition": "bkn",
+						"date": "2026-12-31",
+						"description": "Mostly Cloudy",
+						"isDay": false,
+						"precipitationChance": 1,
 						"temperature": 29,
-						"name": "Thursday Night"
+						"name": "Tonight"
 					},
 					{
 						"condition": "bkn",
 						"date": "2027-01-01",
-						"description": "Partly Sunny",
+						"description": "Mostly Cloudy",
 						"isDay": true,
 						"precipitationChance": 2,
 						"temperature": 42,
@@ -1421,8 +1331,8 @@
 						"date": "2027-01-01",
 						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 9,
-						"temperature": 34,
+						"precipitationChance": 7,
+						"temperature": 33,
 						"name": "Friday Night"
 					},
 					{
@@ -1430,7 +1340,7 @@
 						"date": "2027-01-02",
 						"description": "Mostly Cloudy",
 						"isDay": true,
-						"precipitationChance": 9,
+						"precipitationChance": 1,
 						"temperature": 41,
 						"name": "Saturday"
 					},
@@ -1440,43 +1350,43 @@
 						"description": "Partly Cloudy",
 						"isDay": false,
 						"precipitationChance": 0,
-						"temperature": 28,
+						"temperature": 27,
 						"name": "Saturday Night"
 					},
 					{
-						"condition": "sct",
+						"condition": "few",
 						"date": "2027-01-03",
-						"description": "Mostly Sunny",
+						"description": "Sunny",
 						"isDay": true,
 						"precipitationChance": 0,
-						"temperature": 42,
+						"temperature": 41,
 						"name": "Sunday"
 					},
 					{
-						"condition": "sct",
+						"condition": "few",
 						"date": "2027-01-03",
-						"description": "Partly Cloudy",
+						"description": "Mostly Clear",
 						"isDay": false,
-						"precipitationChance": 5,
-						"temperature": 30,
+						"precipitationChance": 3,
+						"temperature": 28,
 						"name": "Sunday Night"
 					},
 					{
-						"condition": "rain",
+						"condition": "sct",
 						"date": "2027-01-04",
-						"description": "Slight Chance Light Rain",
+						"description": "Mostly Sunny",
 						"isDay": true,
-						"precipitationChance": 20,
+						"precipitationChance": 12,
 						"temperature": 46,
 						"name": "Monday"
 					},
 					{
-						"condition": "rain",
+						"condition": "bkn",
 						"date": "2027-01-04",
-						"description": "Slight Chance Light Rain",
+						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 22,
-						"temperature": 36,
+						"precipitationChance": 14,
+						"temperature": 35,
 						"name": "Monday Night"
 					}
 				],
@@ -1519,69 +1429,60 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=117"
 			},
 			"status": "closed",
-			"timestamp": 1798436578288,
+			"timestamp": 1798467749603,
 			"updatedAt": "3 days ago",
 			"stale": false,
 			"weather": {
-				"condition": "bkn",
+				"condition": "few",
 				"date": "2026-12-31",
-				"description": "Mostly Cloudy",
-				"isDay": false,
-				"precipitationChance": 2,
-				"temperature": 31,
+				"description": "Sunny",
+				"isDay": true,
+				"precipitationChance": 0,
+				"temperature": 29,
 				"periods": [
-					{
-						"condition": "sct",
-						"date": "2026-12-31",
-						"description": "Partly Cloudy",
-						"isDay": false,
-						"precipitationChance": 2,
-						"temperature": 27,
-						"name": "Overnight"
-					},
 					{
 						"condition": "few",
 						"date": "2026-12-31",
 						"description": "Sunny",
 						"isDay": true,
-						"precipitationChance": 1,
+						"precipitationChance": 0,
 						"temperature": 41,
-						"name": "Thursday"
+						"name": "Today"
 					},
 					{
-						"condition": "sct",
+						"condition": "bkn",
 						"date": "2026-12-31",
-						"description": "Partly Cloudy",
+						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 0,
+						"precipitationChance": 2,
 						"temperature": 30,
-						"name": "Thursday Night"
+						"name": "Tonight"
 					},
 					{
 						"condition": "bkn",
 						"date": "2027-01-01",
-						"description": "Partly Sunny",
+						"description": "Mostly Cloudy then Slight Chance Light Snow",
 						"isDay": true,
-						"precipitationChance": 3,
-						"temperature": 42,
+						"precipitationChance": 16,
+						"temperature": 41,
 						"name": "New Year's Day"
 					},
 					{
-						"condition": "rain",
+						"condition": "snow",
 						"date": "2027-01-01",
-						"description": "Chance Light Rain then Chance Rain And Snow",
+						"description": "Slight Chance Rain And Snow",
 						"isDay": false,
-						"precipitationChance": 30,
-						"temperature": 34,
+						"precipitationChance": 22,
+						"temperature": 33,
 						"name": "Friday Night"
 					},
 					{
 						"condition": "snow",
 						"date": "2027-01-02",
-						"description": "Chance Light Snow then Mostly Cloudy",
+						"description": "Slight Chance Light Snow then Mostly Cloudy",
 						"isDay": true,
-						"precipitationChance": 25,
-						"temperature": 40,
+						"precipitationChance": 15,
+						"temperature": 39,
 						"name": "Saturday"
 					},
 					{
@@ -1589,44 +1490,44 @@
 						"date": "2027-01-02",
 						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 1,
-						"temperature": 28,
+						"precipitationChance": 0,
+						"temperature": 27,
 						"name": "Saturday Night"
 					},
 					{
-						"condition": "sct",
+						"condition": "few",
 						"date": "2027-01-03",
-						"description": "Mostly Sunny",
+						"description": "Sunny",
 						"isDay": true,
 						"precipitationChance": 0,
 						"temperature": 40,
 						"name": "Sunday"
 					},
 					{
-						"condition": "sct",
+						"condition": "few",
 						"date": "2027-01-03",
-						"description": "Partly Cloudy",
+						"description": "Mostly Clear",
 						"isDay": false,
-						"precipitationChance": 5,
-						"temperature": 29,
+						"precipitationChance": 2,
+						"temperature": 28,
 						"name": "Sunday Night"
 					},
 					{
 						"condition": "sct",
 						"date": "2027-01-04",
-						"description": "Mostly Sunny then Slight Chance Light Rain",
+						"description": "Mostly Sunny",
 						"isDay": true,
-						"precipitationChance": 17,
-						"temperature": 45,
+						"precipitationChance": 9,
+						"temperature": 46,
 						"name": "Monday"
 					},
 					{
-						"condition": "rain",
+						"condition": "bkn",
 						"date": "2027-01-04",
-						"description": "Slight Chance Light Rain",
+						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 23,
-						"temperature": 35,
+						"precipitationChance": 14,
+						"temperature": 34,
 						"name": "Monday Night"
 					}
 				],
@@ -1669,50 +1570,41 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=112"
 			},
 			"status": "closed",
-			"timestamp": 1798436578288,
+			"timestamp": 1798467749603,
 			"updatedAt": "3 days ago",
 			"stale": false,
 			"weather": {
-				"condition": "bkn",
+				"condition": "few",
 				"date": "2026-12-31",
-				"description": "Mostly Cloudy",
-				"isDay": false,
+				"description": "Sunny",
+				"isDay": true,
 				"precipitationChance": 0,
-				"temperature": 29,
+				"temperature": 27,
 				"periods": [
 					{
-						"condition": "bkn",
+						"condition": "few",
 						"date": "2026-12-31",
-						"description": "Mostly Cloudy then Patchy Freezing Fog",
-						"isDay": false,
-						"precipitationChance": 0,
-						"temperature": 24,
-						"name": "Tonight"
-					},
-					{
-						"condition": "fog",
-						"date": "2026-12-31",
-						"description": "Patchy Freezing Fog then Sunny",
+						"description": "Sunny",
 						"isDay": true,
 						"precipitationChance": 0,
 						"temperature": 42,
-						"name": "Thursday"
+						"name": "Today"
 					},
 					{
-						"condition": "sct",
+						"condition": "bkn",
 						"date": "2026-12-31",
-						"description": "Partly Cloudy",
+						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 0,
-						"temperature": 28,
-						"name": "Thursday Night"
+						"precipitationChance": 1,
+						"temperature": 27,
+						"name": "Tonight"
 					},
 					{
 						"condition": "bkn",
 						"date": "2027-01-01",
-						"description": "Partly Sunny",
+						"description": "Mostly Cloudy",
 						"isDay": true,
-						"precipitationChance": 3,
+						"precipitationChance": 4,
 						"temperature": 42,
 						"name": "New Year's Day"
 					},
@@ -1721,8 +1613,8 @@
 						"date": "2027-01-01",
 						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 13,
-						"temperature": 34,
+						"precipitationChance": 11,
+						"temperature": 32,
 						"name": "Friday Night"
 					},
 					{
@@ -1730,7 +1622,7 @@
 						"date": "2027-01-02",
 						"description": "Mostly Cloudy",
 						"isDay": true,
-						"precipitationChance": 13,
+						"precipitationChance": 5,
 						"temperature": 42,
 						"name": "Saturday"
 					},
@@ -1739,14 +1631,14 @@
 						"date": "2027-01-02",
 						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 1,
-						"temperature": 27,
+						"precipitationChance": 0,
+						"temperature": 25,
 						"name": "Saturday Night"
 					},
 					{
-						"condition": "sct",
+						"condition": "few",
 						"date": "2027-01-03",
-						"description": "Mostly Sunny",
+						"description": "Sunny",
 						"isDay": true,
 						"precipitationChance": 0,
 						"temperature": 42,
@@ -1757,26 +1649,26 @@
 						"date": "2027-01-03",
 						"description": "Mostly Clear",
 						"isDay": false,
-						"precipitationChance": 4,
-						"temperature": 28,
+						"precipitationChance": 2,
+						"temperature": 26,
 						"name": "Sunday Night"
 					},
 					{
 						"condition": "sct",
 						"date": "2027-01-04",
-						"description": "Mostly Sunny then Slight Chance Light Rain",
+						"description": "Mostly Sunny",
 						"isDay": true,
-						"precipitationChance": 18,
+						"precipitationChance": 9,
 						"temperature": 47,
 						"name": "Monday"
 					},
 					{
-						"condition": "rain",
+						"condition": "bkn",
 						"date": "2027-01-04",
-						"description": "Slight Chance Light Rain",
+						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 22,
-						"temperature": 34,
+						"precipitationChance": 12,
+						"temperature": 33,
 						"name": "Monday Night"
 					}
 				],
@@ -1819,26 +1711,17 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=109"
 			},
 			"status": "closed",
-			"timestamp": 1798263778288,
+			"timestamp": 1798294949603,
 			"updatedAt": "5 days ago",
 			"stale": false,
 			"weather": {
-				"condition": "sct",
+				"condition": "few",
 				"date": "2026-12-31",
-				"description": "Partly Cloudy",
-				"isDay": false,
+				"description": "Sunny",
+				"isDay": true,
 				"precipitationChance": 0,
-				"temperature": 28,
+				"temperature": 25,
 				"periods": [
-					{
-						"condition": "few",
-						"date": "2026-12-31",
-						"description": "Mostly Clear",
-						"isDay": false,
-						"precipitationChance": 0,
-						"temperature": 22,
-						"name": "Overnight"
-					},
 					{
 						"condition": "few",
 						"date": "2026-12-31",
@@ -1846,7 +1729,7 @@
 						"isDay": true,
 						"precipitationChance": 0,
 						"temperature": 41,
-						"name": "Thursday"
+						"name": "Today"
 					},
 					{
 						"condition": "bkn",
@@ -1855,7 +1738,7 @@
 						"isDay": false,
 						"precipitationChance": 1,
 						"temperature": 27,
-						"name": "Thursday Night"
+						"name": "Tonight"
 					},
 					{
 						"condition": "bkn",
@@ -1872,7 +1755,7 @@
 						"description": "Mostly Cloudy",
 						"isDay": false,
 						"precipitationChance": 7,
-						"temperature": 34,
+						"temperature": 33,
 						"name": "Friday Night"
 					},
 					{
@@ -1890,7 +1773,7 @@
 						"description": "Partly Cloudy",
 						"isDay": false,
 						"precipitationChance": 0,
-						"temperature": 28,
+						"temperature": 26,
 						"name": "Saturday Night"
 					},
 					{
@@ -1899,7 +1782,7 @@
 						"description": "Sunny",
 						"isDay": true,
 						"precipitationChance": 0,
-						"temperature": 43,
+						"temperature": 42,
 						"name": "Sunday"
 					},
 					{
@@ -1908,7 +1791,7 @@
 						"description": "Mostly Clear",
 						"isDay": false,
 						"precipitationChance": 3,
-						"temperature": 30,
+						"temperature": 28,
 						"name": "Sunday Night"
 					},
 					{
@@ -1926,7 +1809,7 @@
 						"description": "Slight Chance Light Rain",
 						"isDay": false,
 						"precipitationChance": 19,
-						"temperature": 36,
+						"temperature": 34,
 						"name": "Monday Night"
 					}
 				],
@@ -1969,51 +1852,42 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=115"
 			},
 			"status": "closed",
-			"timestamp": 1798090978288,
+			"timestamp": 1798122149603,
 			"updatedAt": "7 days ago",
 			"stale": true,
 			"weather": {
-				"condition": "sct",
+				"condition": "few",
 				"date": "2026-12-31",
-				"description": "Partly Cloudy",
-				"isDay": false,
+				"description": "Sunny",
+				"isDay": true,
 				"precipitationChance": 0,
-				"temperature": 28,
+				"temperature": 27,
 				"periods": [
 					{
-						"condition": "bkn",
+						"condition": "few",
 						"date": "2026-12-31",
-						"description": "Mostly Cloudy then Patchy Freezing Fog",
-						"isDay": false,
-						"precipitationChance": 0,
-						"temperature": 24,
-						"name": "Tonight"
-					},
-					{
-						"condition": "fog",
-						"date": "2026-12-31",
-						"description": "Patchy Freezing Fog then Sunny",
+						"description": "Sunny",
 						"isDay": true,
 						"precipitationChance": 0,
 						"temperature": 42,
-						"name": "Thursday"
+						"name": "Today"
 					},
 					{
-						"condition": "sct",
+						"condition": "bkn",
 						"date": "2026-12-31",
-						"description": "Partly Cloudy",
+						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 0,
-						"temperature": 28,
-						"name": "Thursday Night"
+						"precipitationChance": 1,
+						"temperature": 27,
+						"name": "Tonight"
 					},
 					{
 						"condition": "bkn",
 						"date": "2027-01-01",
-						"description": "Partly Sunny",
+						"description": "Mostly Cloudy",
 						"isDay": true,
-						"precipitationChance": 3,
-						"temperature": 42,
+						"precipitationChance": 4,
+						"temperature": 41,
 						"name": "New Year's Day"
 					},
 					{
@@ -2021,8 +1895,8 @@
 						"date": "2027-01-01",
 						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 12,
-						"temperature": 33,
+						"precipitationChance": 10,
+						"temperature": 32,
 						"name": "Friday Night"
 					},
 					{
@@ -2030,26 +1904,26 @@
 						"date": "2027-01-02",
 						"description": "Mostly Cloudy",
 						"isDay": true,
-						"precipitationChance": 12,
+						"precipitationChance": 5,
 						"temperature": 41,
 						"name": "Saturday"
 					},
 					{
-						"condition": "bkn",
+						"condition": "sct",
 						"date": "2027-01-02",
-						"description": "Mostly Cloudy",
+						"description": "Partly Cloudy",
 						"isDay": false,
-						"precipitationChance": 1,
-						"temperature": 27,
+						"precipitationChance": 0,
+						"temperature": 25,
 						"name": "Saturday Night"
 					},
 					{
-						"condition": "sct",
+						"condition": "few",
 						"date": "2027-01-03",
-						"description": "Mostly Sunny",
+						"description": "Sunny",
 						"isDay": true,
 						"precipitationChance": 0,
-						"temperature": 42,
+						"temperature": 41,
 						"name": "Sunday"
 					},
 					{
@@ -2057,26 +1931,26 @@
 						"date": "2027-01-03",
 						"description": "Mostly Clear",
 						"isDay": false,
-						"precipitationChance": 4,
-						"temperature": 28,
+						"precipitationChance": 2,
+						"temperature": 26,
 						"name": "Sunday Night"
 					},
 					{
 						"condition": "sct",
 						"date": "2027-01-04",
-						"description": "Mostly Sunny then Slight Chance Light Rain",
+						"description": "Mostly Sunny",
 						"isDay": true,
-						"precipitationChance": 18,
+						"precipitationChance": 9,
 						"temperature": 46,
 						"name": "Monday"
 					},
 					{
-						"condition": "rain",
+						"condition": "bkn",
 						"date": "2027-01-04",
-						"description": "Slight Chance Light Rain",
+						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 24,
-						"temperature": 34,
+						"precipitationChance": 13,
+						"temperature": 33,
 						"name": "Monday Night"
 					}
 				],
@@ -2119,50 +1993,41 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=116"
 			},
 			"status": "caution",
-			"timestamp": 1796276578288,
+			"timestamp": 1796307749603,
 			"updatedAt": "4 weeks ago",
 			"stale": true,
 			"weather": {
-				"condition": "sct",
+				"condition": "few",
 				"date": "2026-12-31",
-				"description": "Partly Cloudy",
-				"isDay": false,
+				"description": "Sunny",
+				"isDay": true,
 				"precipitationChance": 0,
-				"temperature": 28,
+				"temperature": 27,
 				"periods": [
 					{
-						"condition": "sct",
+						"condition": "few",
 						"date": "2026-12-31",
-						"description": "Partly Cloudy then Patchy Freezing Fog",
-						"isDay": false,
-						"precipitationChance": 0,
-						"temperature": 23,
-						"name": "Tonight"
-					},
-					{
-						"condition": "fog",
-						"date": "2026-12-31",
-						"description": "Patchy Freezing Fog then Sunny",
+						"description": "Sunny",
 						"isDay": true,
 						"precipitationChance": 0,
 						"temperature": 41,
-						"name": "Thursday"
+						"name": "Today"
 					},
 					{
-						"condition": "sct",
+						"condition": "bkn",
 						"date": "2026-12-31",
-						"description": "Partly Cloudy",
+						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 0,
-						"temperature": 28,
-						"name": "Thursday Night"
+						"precipitationChance": 1,
+						"temperature": 27,
+						"name": "Tonight"
 					},
 					{
-						"condition": "sct",
+						"condition": "bkn",
 						"date": "2027-01-01",
-						"description": "Mostly Sunny",
+						"description": "Mostly Cloudy",
 						"isDay": true,
-						"precipitationChance": 2,
+						"precipitationChance": 3,
 						"temperature": 41,
 						"name": "New Year's Day"
 					},
@@ -2171,8 +2036,8 @@
 						"date": "2027-01-01",
 						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 12,
-						"temperature": 33,
+						"precipitationChance": 8,
+						"temperature": 32,
 						"name": "Friday Night"
 					},
 					{
@@ -2180,7 +2045,7 @@
 						"date": "2027-01-02",
 						"description": "Mostly Cloudy",
 						"isDay": true,
-						"precipitationChance": 12,
+						"precipitationChance": 3,
 						"temperature": 41,
 						"name": "Saturday"
 					},
@@ -2189,17 +2054,17 @@
 						"date": "2027-01-02",
 						"description": "Partly Cloudy",
 						"isDay": false,
-						"precipitationChance": 1,
-						"temperature": 27,
+						"precipitationChance": 0,
+						"temperature": 26,
 						"name": "Saturday Night"
 					},
 					{
-						"condition": "sct",
+						"condition": "few",
 						"date": "2027-01-03",
-						"description": "Mostly Sunny",
+						"description": "Sunny",
 						"isDay": true,
 						"precipitationChance": 0,
-						"temperature": 42,
+						"temperature": 41,
 						"name": "Sunday"
 					},
 					{
@@ -2207,26 +2072,26 @@
 						"date": "2027-01-03",
 						"description": "Mostly Clear",
 						"isDay": false,
-						"precipitationChance": 5,
-						"temperature": 28,
+						"precipitationChance": 3,
+						"temperature": 27,
 						"name": "Sunday Night"
 					},
 					{
 						"condition": "sct",
 						"date": "2027-01-04",
-						"description": "Mostly Sunny then Slight Chance Light Rain",
+						"description": "Mostly Sunny",
 						"isDay": true,
-						"precipitationChance": 18,
+						"precipitationChance": 9,
 						"temperature": 46,
 						"name": "Monday"
 					},
 					{
-						"condition": "rain",
+						"condition": "bkn",
 						"date": "2027-01-04",
-						"description": "Chance Light Rain",
+						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 25,
-						"temperature": 35,
+						"precipitationChance": 14,
+						"temperature": 33,
 						"name": "Monday Night"
 					}
 				],
@@ -2269,48 +2134,39 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=106"
 			},
 			"status": "closed",
-			"timestamp": 1795671778288,
+			"timestamp": 1795702949603,
 			"updatedAt": "5 weeks ago",
 			"stale": true,
 			"weather": {
-				"condition": "skc",
+				"condition": "few",
 				"date": "2026-12-31",
-				"description": "Clear",
-				"isDay": false,
+				"description": "Sunny",
+				"isDay": true,
 				"precipitationChance": 0,
-				"temperature": 28,
+				"temperature": 26,
 				"periods": [
 					{
 						"condition": "sct",
 						"date": "2026-12-31",
-						"description": "Partly Cloudy",
-						"isDay": false,
-						"precipitationChance": 0,
-						"temperature": 23,
-						"name": "Tonight"
-					},
-					{
-						"condition": "few",
-						"date": "2026-12-31",
-						"description": "Sunny",
+						"description": "Mostly Sunny",
 						"isDay": true,
 						"precipitationChance": 0,
 						"temperature": 42,
-						"name": "Thursday"
+						"name": "Today"
 					},
 					{
-						"condition": "sct",
+						"condition": "bkn",
 						"date": "2026-12-31",
-						"description": "Partly Cloudy",
+						"description": "Mostly Cloudy",
 						"isDay": false,
 						"precipitationChance": 0,
 						"temperature": 28,
-						"name": "Thursday Night"
+						"name": "Tonight"
 					},
 					{
-						"condition": "sct",
+						"condition": "bkn",
 						"date": "2027-01-01",
-						"description": "Mostly Sunny",
+						"description": "Partly Sunny",
 						"isDay": true,
 						"precipitationChance": 2,
 						"temperature": 43,
@@ -2321,8 +2177,8 @@
 						"date": "2027-01-01",
 						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 12,
-						"temperature": 34,
+						"precipitationChance": 7,
+						"temperature": 32,
 						"name": "Friday Night"
 					},
 					{
@@ -2330,7 +2186,7 @@
 						"date": "2027-01-02",
 						"description": "Partly Sunny",
 						"isDay": true,
-						"precipitationChance": 11,
+						"precipitationChance": 3,
 						"temperature": 42,
 						"name": "Saturday"
 					},
@@ -2340,43 +2196,43 @@
 						"description": "Partly Cloudy",
 						"isDay": false,
 						"precipitationChance": 0,
-						"temperature": 28,
+						"temperature": 26,
 						"name": "Saturday Night"
 					},
 					{
-						"condition": "sct",
+						"condition": "few",
 						"date": "2027-01-03",
-						"description": "Mostly Sunny",
+						"description": "Sunny",
 						"isDay": true,
 						"precipitationChance": 0,
-						"temperature": 43,
+						"temperature": 42,
 						"name": "Sunday"
 					},
 					{
-						"condition": "sct",
+						"condition": "few",
 						"date": "2027-01-03",
-						"description": "Partly Cloudy",
+						"description": "Mostly Clear",
 						"isDay": false,
-						"precipitationChance": 6,
-						"temperature": 30,
+						"precipitationChance": 4,
+						"temperature": 28,
 						"name": "Sunday Night"
 					},
 					{
-						"condition": "rain",
+						"condition": "sct",
 						"date": "2027-01-04",
-						"description": "Chance Light Rain",
+						"description": "Mostly Sunny",
 						"isDay": true,
-						"precipitationChance": 28,
+						"precipitationChance": 14,
 						"temperature": 47,
 						"name": "Monday"
 					},
 					{
 						"condition": "rain",
 						"date": "2027-01-04",
-						"description": "Chance Light Rain",
+						"description": "Slight Chance Light Rain",
 						"isDay": false,
-						"precipitationChance": 33,
-						"temperature": 36,
+						"precipitationChance": 23,
+						"temperature": 35,
 						"name": "Monday Night"
 					}
 				],
@@ -2419,48 +2275,39 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=110"
 			},
 			"status": "caution",
-			"timestamp": 1795066978288,
+			"timestamp": 1795098149603,
 			"updatedAt": "6 weeks ago",
 			"stale": true,
 			"weather": {
 				"condition": "few",
 				"date": "2026-12-31",
-				"description": "Mostly Clear",
-				"isDay": false,
+				"description": "Sunny",
+				"isDay": true,
 				"precipitationChance": 0,
-				"temperature": 28,
+				"temperature": 27,
 				"periods": [
 					{
 						"condition": "sct",
 						"date": "2026-12-31",
-						"description": "Partly Cloudy",
-						"isDay": false,
-						"precipitationChance": 0,
-						"temperature": 23,
-						"name": "Tonight"
-					},
-					{
-						"condition": "fog",
-						"date": "2026-12-31",
-						"description": "Patchy Freezing Fog then Sunny",
+						"description": "Mostly Sunny",
 						"isDay": true,
-						"precipitationChance": 1,
+						"precipitationChance": 0,
 						"temperature": 42,
-						"name": "Thursday"
+						"name": "Today"
 					},
 					{
-						"condition": "sct",
+						"condition": "bkn",
 						"date": "2026-12-31",
-						"description": "Partly Cloudy",
+						"description": "Mostly Cloudy",
 						"isDay": false,
 						"precipitationChance": 1,
 						"temperature": 30,
-						"name": "Thursday Night"
+						"name": "Tonight"
 					},
 					{
 						"condition": "bkn",
 						"date": "2027-01-01",
-						"description": "Partly Sunny",
+						"description": "Mostly Cloudy",
 						"isDay": true,
 						"precipitationChance": 2,
 						"temperature": 43,
@@ -2471,8 +2318,8 @@
 						"date": "2027-01-01",
 						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 7,
-						"temperature": 34,
+						"precipitationChance": 6,
+						"temperature": 33,
 						"name": "Friday Night"
 					},
 					{
@@ -2480,8 +2327,8 @@
 						"date": "2027-01-02",
 						"description": "Mostly Cloudy",
 						"isDay": true,
-						"precipitationChance": 6,
-						"temperature": 41,
+						"precipitationChance": 1,
+						"temperature": 40,
 						"name": "Saturday"
 					},
 					{
@@ -2490,34 +2337,34 @@
 						"description": "Partly Cloudy",
 						"isDay": false,
 						"precipitationChance": 0,
-						"temperature": 28,
+						"temperature": 27,
 						"name": "Saturday Night"
 					},
 					{
-						"condition": "sct",
+						"condition": "few",
 						"date": "2027-01-03",
-						"description": "Mostly Sunny",
+						"description": "Sunny",
 						"isDay": true,
 						"precipitationChance": 0,
 						"temperature": 42,
 						"name": "Sunday"
 					},
 					{
-						"condition": "sct",
+						"condition": "few",
 						"date": "2027-01-03",
-						"description": "Partly Cloudy",
+						"description": "Mostly Clear",
 						"isDay": false,
-						"precipitationChance": 5,
-						"temperature": 30,
+						"precipitationChance": 2,
+						"temperature": 28,
 						"name": "Sunday Night"
 					},
 					{
-						"condition": "rain",
+						"condition": "sct",
 						"date": "2027-01-04",
-						"description": "Slight Chance Light Rain",
+						"description": "Mostly Sunny",
 						"isDay": true,
-						"precipitationChance": 21,
-						"temperature": 47,
+						"precipitationChance": 14,
+						"temperature": 46,
 						"name": "Monday"
 					},
 					{
@@ -2525,8 +2372,8 @@
 						"date": "2027-01-04",
 						"description": "Slight Chance Light Rain",
 						"isDay": false,
-						"precipitationChance": 22,
-						"temperature": 37,
+						"precipitationChance": 15,
+						"temperature": 36,
 						"name": "Monday Night"
 					}
 				],
@@ -2569,34 +2416,25 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=113"
 			},
 			"status": "closed",
-			"timestamp": 1794462178289,
+			"timestamp": 1794493349603,
 			"updatedAt": "7 weeks ago",
 			"stale": true,
 			"weather": {
-				"condition": "skc",
+				"condition": "fog",
 				"date": "2026-12-31",
-				"description": "Clear",
-				"isDay": false,
+				"description": "Areas Of Fog",
+				"isDay": true,
 				"precipitationChance": 0,
 				"temperature": 25,
 				"periods": [
 					{
-						"condition": "few",
+						"condition": "fog",
 						"date": "2026-12-31",
-						"description": "Mostly Clear",
-						"isDay": false,
-						"precipitationChance": 0,
-						"temperature": 22,
-						"name": "Overnight"
-					},
-					{
-						"condition": "sct",
-						"date": "2026-12-31",
-						"description": "Mostly Sunny",
+						"description": "Areas Of Fog then Partly Sunny",
 						"isDay": true,
 						"precipitationChance": 1,
 						"temperature": 42,
-						"name": "Thursday"
+						"name": "Today"
 					},
 					{
 						"condition": "bkn",
@@ -2605,7 +2443,7 @@
 						"isDay": false,
 						"precipitationChance": 1,
 						"temperature": 30,
-						"name": "Thursday Night"
+						"name": "Tonight"
 					},
 					{
 						"condition": "bkn",
@@ -2653,11 +2491,11 @@
 						"name": "Sunday"
 					},
 					{
-						"condition": "bkn",
+						"condition": "sct",
 						"date": "2027-01-03",
-						"description": "Mostly Cloudy",
+						"description": "Partly Cloudy",
 						"isDay": false,
-						"precipitationChance": 10,
+						"precipitationChance": 9,
 						"temperature": 33,
 						"name": "Sunday Night"
 					},
@@ -2719,48 +2557,39 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=114"
 			},
 			"status": "open",
-			"timestamp": 1793511778289,
+			"timestamp": 1793542949603,
 			"updatedAt": "2 months ago",
 			"stale": true,
 			"weather": {
-				"condition": "fog",
+				"condition": "few",
 				"date": "2026-12-31",
-				"description": "Patchy Freezing Fog",
-				"isDay": false,
+				"description": "Sunny",
+				"isDay": true,
 				"precipitationChance": 0,
-				"temperature": 28,
+				"temperature": 27,
 				"periods": [
 					{
 						"condition": "sct",
 						"date": "2026-12-31",
-						"description": "Partly Cloudy then Patchy Freezing Fog",
-						"isDay": false,
-						"precipitationChance": 0,
-						"temperature": 23,
-						"name": "Tonight"
-					},
-					{
-						"condition": "fog",
-						"date": "2026-12-31",
-						"description": "Patchy Freezing Fog then Sunny",
+						"description": "Mostly Sunny",
 						"isDay": true,
 						"precipitationChance": 0,
-						"temperature": 42,
-						"name": "Thursday"
+						"temperature": 43,
+						"name": "Today"
 					},
 					{
-						"condition": "sct",
+						"condition": "bkn",
 						"date": "2026-12-31",
-						"description": "Partly Cloudy",
+						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 0,
-						"temperature": 30,
-						"name": "Thursday Night"
+						"precipitationChance": 1,
+						"temperature": 29,
+						"name": "Tonight"
 					},
 					{
 						"condition": "bkn",
 						"date": "2027-01-01",
-						"description": "Partly Sunny",
+						"description": "Mostly Cloudy",
 						"isDay": true,
 						"precipitationChance": 2,
 						"temperature": 43,
@@ -2771,8 +2600,8 @@
 						"date": "2027-01-01",
 						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 9,
-						"temperature": 34,
+						"precipitationChance": 7,
+						"temperature": 33,
 						"name": "Friday Night"
 					},
 					{
@@ -2780,7 +2609,7 @@
 						"date": "2027-01-02",
 						"description": "Mostly Cloudy",
 						"isDay": true,
-						"precipitationChance": 9,
+						"precipitationChance": 1,
 						"temperature": 41,
 						"name": "Saturday"
 					},
@@ -2790,43 +2619,43 @@
 						"description": "Partly Cloudy",
 						"isDay": false,
 						"precipitationChance": 0,
-						"temperature": 28,
+						"temperature": 27,
 						"name": "Saturday Night"
 					},
 					{
-						"condition": "sct",
+						"condition": "few",
 						"date": "2027-01-03",
-						"description": "Mostly Sunny",
+						"description": "Sunny",
 						"isDay": true,
 						"precipitationChance": 0,
 						"temperature": 42,
 						"name": "Sunday"
 					},
 					{
-						"condition": "sct",
+						"condition": "few",
 						"date": "2027-01-03",
-						"description": "Partly Cloudy",
+						"description": "Mostly Clear",
 						"isDay": false,
-						"precipitationChance": 5,
-						"temperature": 30,
+						"precipitationChance": 3,
+						"temperature": 28,
 						"name": "Sunday Night"
 					},
 					{
-						"condition": "snow",
+						"condition": "sct",
 						"date": "2027-01-04",
-						"description": "Slight Chance Rain And Snow",
+						"description": "Mostly Sunny",
 						"isDay": true,
-						"precipitationChance": 19,
+						"precipitationChance": 12,
 						"temperature": 47,
 						"name": "Monday"
 					},
 					{
-						"condition": "rain",
+						"condition": "bkn",
 						"date": "2027-01-04",
-						"description": "Slight Chance Light Rain",
+						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 21,
-						"temperature": 37,
+						"precipitationChance": 13,
+						"temperature": 35,
 						"name": "Monday Night"
 					}
 				],
@@ -2869,48 +2698,39 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=114"
 			},
 			"status": "open",
-			"timestamp": 1793511778289,
+			"timestamp": 1793542949603,
 			"updatedAt": "2 months ago",
 			"stale": true,
 			"weather": {
-				"condition": "fog",
+				"condition": "few",
 				"date": "2026-12-31",
-				"description": "Patchy Freezing Fog",
-				"isDay": false,
+				"description": "Sunny",
+				"isDay": true,
 				"precipitationChance": 0,
-				"temperature": 28,
+				"temperature": 27,
 				"periods": [
 					{
 						"condition": "sct",
 						"date": "2026-12-31",
-						"description": "Partly Cloudy then Patchy Freezing Fog",
-						"isDay": false,
-						"precipitationChance": 0,
-						"temperature": 23,
-						"name": "Tonight"
-					},
-					{
-						"condition": "fog",
-						"date": "2026-12-31",
-						"description": "Patchy Freezing Fog then Sunny",
+						"description": "Mostly Sunny",
 						"isDay": true,
 						"precipitationChance": 0,
-						"temperature": 42,
-						"name": "Thursday"
+						"temperature": 43,
+						"name": "Today"
 					},
 					{
-						"condition": "sct",
+						"condition": "bkn",
 						"date": "2026-12-31",
-						"description": "Partly Cloudy",
+						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 0,
-						"temperature": 30,
-						"name": "Thursday Night"
+						"precipitationChance": 1,
+						"temperature": 29,
+						"name": "Tonight"
 					},
 					{
 						"condition": "bkn",
 						"date": "2027-01-01",
-						"description": "Partly Sunny",
+						"description": "Mostly Cloudy",
 						"isDay": true,
 						"precipitationChance": 2,
 						"temperature": 43,
@@ -2921,8 +2741,8 @@
 						"date": "2027-01-01",
 						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 9,
-						"temperature": 34,
+						"precipitationChance": 7,
+						"temperature": 33,
 						"name": "Friday Night"
 					},
 					{
@@ -2930,7 +2750,7 @@
 						"date": "2027-01-02",
 						"description": "Mostly Cloudy",
 						"isDay": true,
-						"precipitationChance": 9,
+						"precipitationChance": 1,
 						"temperature": 41,
 						"name": "Saturday"
 					},
@@ -2940,43 +2760,43 @@
 						"description": "Partly Cloudy",
 						"isDay": false,
 						"precipitationChance": 0,
-						"temperature": 28,
+						"temperature": 27,
 						"name": "Saturday Night"
 					},
 					{
-						"condition": "sct",
+						"condition": "few",
 						"date": "2027-01-03",
-						"description": "Mostly Sunny",
+						"description": "Sunny",
 						"isDay": true,
 						"precipitationChance": 0,
 						"temperature": 42,
 						"name": "Sunday"
 					},
 					{
-						"condition": "sct",
+						"condition": "few",
 						"date": "2027-01-03",
-						"description": "Partly Cloudy",
+						"description": "Mostly Clear",
 						"isDay": false,
-						"precipitationChance": 5,
-						"temperature": 30,
+						"precipitationChance": 3,
+						"temperature": 28,
 						"name": "Sunday Night"
 					},
 					{
-						"condition": "snow",
+						"condition": "sct",
 						"date": "2027-01-04",
-						"description": "Slight Chance Rain And Snow",
+						"description": "Mostly Sunny",
 						"isDay": true,
-						"precipitationChance": 19,
+						"precipitationChance": 12,
 						"temperature": 47,
 						"name": "Monday"
 					},
 					{
-						"condition": "rain",
+						"condition": "bkn",
 						"date": "2027-01-04",
-						"description": "Slight Chance Light Rain",
+						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 21,
-						"temperature": 37,
+						"precipitationChance": 13,
+						"temperature": 35,
 						"name": "Monday Night"
 					}
 				],
@@ -3019,48 +2839,39 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=107"
 			},
 			"status": "caution",
-			"timestamp": 1788327778290,
+			"timestamp": 1788358949604,
 			"updatedAt": "4 months ago",
 			"stale": true,
 			"weather": {
 				"condition": "few",
 				"date": "2026-12-31",
-				"description": "Mostly Clear",
-				"isDay": false,
+				"description": "Sunny",
+				"isDay": true,
 				"precipitationChance": 0,
-				"temperature": 28,
+				"temperature": 26,
 				"periods": [
 					{
 						"condition": "sct",
 						"date": "2026-12-31",
-						"description": "Partly Cloudy then Patchy Freezing Fog",
-						"isDay": false,
-						"precipitationChance": 0,
-						"temperature": 22,
-						"name": "Tonight"
-					},
-					{
-						"condition": "fog",
-						"date": "2026-12-31",
-						"description": "Patchy Freezing Fog then Sunny",
+						"description": "Mostly Sunny",
 						"isDay": true,
 						"precipitationChance": 0,
 						"temperature": 42,
-						"name": "Thursday"
+						"name": "Today"
 					},
 					{
-						"condition": "sct",
+						"condition": "bkn",
 						"date": "2026-12-31",
-						"description": "Partly Cloudy",
+						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 0,
-						"temperature": 28,
-						"name": "Thursday Night"
+						"precipitationChance": 1,
+						"temperature": 27,
+						"name": "Tonight"
 					},
 					{
-						"condition": "sct",
+						"condition": "bkn",
 						"date": "2027-01-01",
-						"description": "Mostly Sunny",
+						"description": "Partly Sunny",
 						"isDay": true,
 						"precipitationChance": 2,
 						"temperature": 42,
@@ -3071,16 +2882,16 @@
 						"date": "2027-01-01",
 						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 8,
-						"temperature": 33,
+						"precipitationChance": 6,
+						"temperature": 32,
 						"name": "Friday Night"
 					},
 					{
 						"condition": "bkn",
 						"date": "2027-01-02",
-						"description": "Partly Sunny",
+						"description": "Mostly Cloudy",
 						"isDay": true,
-						"precipitationChance": 6,
+						"precipitationChance": 1,
 						"temperature": 41,
 						"name": "Saturday"
 					},
@@ -3089,44 +2900,44 @@
 						"date": "2027-01-02",
 						"description": "Partly Cloudy",
 						"isDay": false,
-						"precipitationChance": 1,
-						"temperature": 27,
+						"precipitationChance": 0,
+						"temperature": 26,
 						"name": "Saturday Night"
 					},
 					{
-						"condition": "sct",
+						"condition": "few",
 						"date": "2027-01-03",
-						"description": "Mostly Sunny",
+						"description": "Sunny",
 						"isDay": true,
 						"precipitationChance": 0,
-						"temperature": 42,
+						"temperature": 41,
 						"name": "Sunday"
 					},
 					{
-						"condition": "sct",
+						"condition": "few",
 						"date": "2027-01-03",
-						"description": "Partly Cloudy",
+						"description": "Mostly Clear",
 						"isDay": false,
-						"precipitationChance": 5,
-						"temperature": 29,
+						"precipitationChance": 3,
+						"temperature": 27,
 						"name": "Sunday Night"
 					},
 					{
-						"condition": "rain",
+						"condition": "sct",
 						"date": "2027-01-04",
-						"description": "Slight Chance Light Rain",
+						"description": "Mostly Sunny",
 						"isDay": true,
-						"precipitationChance": 22,
+						"precipitationChance": 13,
 						"temperature": 46,
 						"name": "Monday"
 					},
 					{
 						"condition": "rain",
 						"date": "2027-01-04",
-						"description": "Chance Light Rain",
+						"description": "Slight Chance Light Rain",
 						"isDay": false,
-						"precipitationChance": 27,
-						"temperature": 36,
+						"precipitationChance": 17,
+						"temperature": 34,
 						"name": "Monday Night"
 					}
 				],
@@ -3153,7 +2964,7 @@
 						"date": "2026-12-30",
 						"description": "Overcast",
 						"high": 40,
-						"low": 26,
+						"low": 25,
 						"precipitation": 0
 					}
 				]
@@ -3167,28 +2978,19 @@
 				"name": "Ray's prices, hours, and directions",
 				"url": "https://www.raysmtb.com/about/prices-hours-and-directions-pg141.htm"
 			},
-			"condition": "Opens today at 9:00 AM. Today's hours 9:00 AM-10:00 PM - Extended holiday hours.",
-			"status": "caution",
-			"timestamp": 1798693258857,
+			"condition": "Open now until 10:00 PM. Today's hours 9:00 AM-10:00 PM - Extended holiday hours.",
+			"status": "open",
+			"timestamp": 1798693230047,
 			"updatedAt": "Updated daily from the published schedule",
 			"stale": false,
 			"weather": {
-				"condition": "sct",
+				"condition": "few",
 				"date": "2026-12-31",
-				"description": "Partly Cloudy",
-				"isDay": false,
+				"description": "Sunny",
+				"isDay": true,
 				"precipitationChance": 0,
-				"temperature": 31,
+				"temperature": 29,
 				"periods": [
-					{
-						"condition": "sct",
-						"date": "2026-12-31",
-						"description": "Partly Cloudy",
-						"isDay": false,
-						"precipitationChance": 1,
-						"temperature": 26,
-						"name": "Tonight"
-					},
 					{
 						"condition": "few",
 						"date": "2026-12-31",
@@ -3196,87 +2998,87 @@
 						"isDay": true,
 						"precipitationChance": 0,
 						"temperature": 43,
-						"name": "Thursday"
+						"name": "Today"
 					},
 					{
-						"condition": "sct",
+						"condition": "bkn",
 						"date": "2026-12-31",
-						"description": "Partly Cloudy",
+						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 0,
-						"temperature": 32,
-						"name": "Thursday Night"
+						"precipitationChance": 1,
+						"temperature": 31,
+						"name": "Tonight"
 					},
 					{
 						"condition": "bkn",
 						"date": "2027-01-01",
-						"description": "Partly Sunny",
+						"description": "Mostly Cloudy",
 						"isDay": true,
-						"precipitationChance": 2,
+						"precipitationChance": 4,
 						"temperature": 44,
 						"name": "New Year's Day"
 					},
 					{
-						"condition": "rain",
+						"condition": "bkn",
 						"date": "2027-01-01",
-						"description": "Slight Chance Light Rain",
+						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 16,
-						"temperature": 35,
+						"precipitationChance": 10,
+						"temperature": 34,
 						"name": "Friday Night"
-					},
-					{
-						"condition": "rain",
-						"date": "2027-01-02",
-						"description": "Slight Chance Light Rain then Mostly Cloudy",
-						"isDay": true,
-						"precipitationChance": 15,
-						"temperature": 42,
-						"name": "Saturday"
 					},
 					{
 						"condition": "bkn",
 						"date": "2027-01-02",
 						"description": "Mostly Cloudy",
-						"isDay": false,
-						"precipitationChance": 1,
-						"temperature": 30,
-						"name": "Saturday Night"
+						"isDay": true,
+						"precipitationChance": 2,
+						"temperature": 41,
+						"name": "Saturday"
 					},
 					{
 						"condition": "sct",
+						"date": "2027-01-02",
+						"description": "Partly Cloudy",
+						"isDay": false,
+						"precipitationChance": 0,
+						"temperature": 29,
+						"name": "Saturday Night"
+					},
+					{
+						"condition": "few",
 						"date": "2027-01-03",
-						"description": "Mostly Sunny",
+						"description": "Sunny",
 						"isDay": true,
 						"precipitationChance": 0,
 						"temperature": 42,
 						"name": "Sunday"
 					},
 					{
-						"condition": "sct",
+						"condition": "few",
 						"date": "2027-01-03",
-						"description": "Partly Cloudy",
+						"description": "Mostly Clear",
 						"isDay": false,
-						"precipitationChance": 5,
-						"temperature": 31,
+						"precipitationChance": 3,
+						"temperature": 30,
 						"name": "Sunday Night"
 					},
 					{
 						"condition": "sct",
 						"date": "2027-01-04",
-						"description": "Mostly Sunny then Slight Chance Light Rain",
+						"description": "Mostly Sunny",
 						"isDay": true,
-						"precipitationChance": 19,
+						"precipitationChance": 10,
 						"temperature": 47,
 						"name": "Monday"
 					},
 					{
-						"condition": "rain",
+						"condition": "bkn",
 						"date": "2027-01-04",
-						"description": "Slight Chance Light Rain",
+						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 22,
-						"temperature": 38,
+						"precipitationChance": 14,
+						"temperature": 36,
 						"name": "Monday Night"
 					}
 				],
@@ -3319,50 +3121,41 @@
 			},
 			"condition": "East Rim Trails remain CLOSED 12/30/26. Ground is still saturated and soft and subject to damage.",
 			"status": "closed",
-			"timestamp": 1798641778287,
-			"updatedAt": "15 hours ago",
+			"timestamp": 1798640549602,
+			"updatedAt": "24 hours ago",
 			"stale": false,
 			"weather": {
-				"condition": "sct",
+				"condition": "few",
 				"date": "2026-12-31",
-				"description": "Partly Cloudy",
-				"isDay": false,
+				"description": "Sunny",
+				"isDay": true,
 				"precipitationChance": 0,
-				"temperature": 29,
+				"temperature": 27,
 				"periods": [
 					{
-						"condition": "sct",
+						"condition": "few",
 						"date": "2026-12-31",
-						"description": "Partly Cloudy then Patchy Freezing Fog",
-						"isDay": false,
-						"precipitationChance": 0,
-						"temperature": 24,
-						"name": "Tonight"
-					},
-					{
-						"condition": "fog",
-						"date": "2026-12-31",
-						"description": "Patchy Freezing Fog then Sunny",
+						"description": "Sunny",
 						"isDay": true,
 						"precipitationChance": 0,
 						"temperature": 43,
-						"name": "Thursday"
+						"name": "Today"
 					},
 					{
-						"condition": "sct",
+						"condition": "bkn",
 						"date": "2026-12-31",
-						"description": "Partly Cloudy",
+						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 0,
+						"precipitationChance": 1,
 						"temperature": 29,
-						"name": "Thursday Night"
+						"name": "Tonight"
 					},
 					{
 						"condition": "bkn",
 						"date": "2027-01-01",
-						"description": "Partly Sunny",
+						"description": "Mostly Cloudy",
 						"isDay": true,
-						"precipitationChance": 2,
+						"precipitationChance": 4,
 						"temperature": 43,
 						"name": "New Year's Day"
 					},
@@ -3371,8 +3164,8 @@
 						"date": "2027-01-01",
 						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 13,
-						"temperature": 34,
+						"precipitationChance": 9,
+						"temperature": 33,
 						"name": "Friday Night"
 					},
 					{
@@ -3380,53 +3173,53 @@
 						"date": "2027-01-02",
 						"description": "Mostly Cloudy",
 						"isDay": true,
-						"precipitationChance": 13,
+						"precipitationChance": 4,
 						"temperature": 42,
 						"name": "Saturday"
 					},
 					{
-						"condition": "bkn",
+						"condition": "sct",
 						"date": "2027-01-02",
-						"description": "Mostly Cloudy",
+						"description": "Partly Cloudy",
 						"isDay": false,
-						"precipitationChance": 1,
-						"temperature": 28,
+						"precipitationChance": 0,
+						"temperature": 27,
 						"name": "Saturday Night"
 					},
 					{
-						"condition": "sct",
+						"condition": "few",
 						"date": "2027-01-03",
-						"description": "Mostly Sunny",
+						"description": "Sunny",
 						"isDay": true,
 						"precipitationChance": 0,
-						"temperature": 43,
+						"temperature": 42,
 						"name": "Sunday"
 					},
 					{
-						"condition": "sct",
+						"condition": "few",
 						"date": "2027-01-03",
-						"description": "Partly Cloudy",
+						"description": "Mostly Clear",
 						"isDay": false,
-						"precipitationChance": 5,
-						"temperature": 29,
+						"precipitationChance": 3,
+						"temperature": 28,
 						"name": "Sunday Night"
 					},
 					{
 						"condition": "sct",
 						"date": "2027-01-04",
-						"description": "Mostly Sunny then Slight Chance Light Rain",
+						"description": "Mostly Sunny",
 						"isDay": true,
-						"precipitationChance": 19,
+						"precipitationChance": 9,
 						"temperature": 47,
 						"name": "Monday"
 					},
 					{
-						"condition": "rain",
+						"condition": "bkn",
 						"date": "2027-01-04",
-						"description": "Slight Chance Light Rain",
+						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 22,
-						"temperature": 36,
+						"precipitationChance": 13,
+						"temperature": 34,
 						"name": "Monday Night"
 					}
 				],
