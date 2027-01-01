@@ -1,5 +1,5 @@
 {
-	"cachedAt": 1798774352154,
+	"cachedAt": 1798781576215,
 	"sources": {
 		"bsky": 1,
 		"cambaHome": 21,
@@ -23,16 +23,16 @@
 			"updatedAt": "Dec 31, 09:52 AM",
 			"stale": false,
 			"weather": {
-				"condition": "bkn",
-				"date": "2026-12-31",
-				"description": "Mostly Cloudy",
+				"condition": "sct",
+				"date": "2027-01-01",
+				"description": "Partly Cloudy",
 				"isDay": false,
-				"precipitationChance": 0,
-				"temperature": 33,
+				"precipitationChance": 1,
+				"temperature": 32,
 				"periods": [
 					{
 						"condition": "sct",
-						"date": "2026-12-31",
+						"date": "2027-01-01",
 						"description": "Partly Cloudy",
 						"isDay": false,
 						"precipitationChance": 1,
@@ -110,18 +110,28 @@
 						"precipitationChance": 12,
 						"temperature": 38,
 						"name": "Monday Night"
+					},
+					{
+						"condition": "bkn",
+						"date": "2027-01-05",
+						"description": "Mostly Cloudy then Slight Chance Light Rain",
+						"isDay": true,
+						"precipitationChance": 23,
+						"temperature": 51,
+						"name": "Tuesday"
+					},
+					{
+						"condition": "rain",
+						"date": "2027-01-05",
+						"description": "Chance Light Rain",
+						"isDay": false,
+						"precipitationChance": 39,
+						"temperature": 40,
+						"name": "Tuesday Night"
 					}
 				],
 				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.3588&lon=-81.5636",
 				"history": [
-					{
-						"condition": "fog",
-						"date": "2026-12-28",
-						"description": "Fog",
-						"high": 42,
-						"low": 32,
-						"precipitation": 0
-					},
 					{
 						"condition": "ovc",
 						"date": "2026-12-29",
@@ -136,6 +146,14 @@
 						"description": "Overcast",
 						"high": 41,
 						"low": 25,
+						"precipitation": 0
+					},
+					{
+						"condition": "ovc",
+						"date": "2026-12-31",
+						"description": "Overcast",
+						"high": 43,
+						"low": 22,
 						"precipitation": 0
 					}
 				]
@@ -155,16 +173,16 @@
 			"updatedAt": "Dec 31, 09:52 AM",
 			"stale": false,
 			"weather": {
-				"condition": "bkn",
-				"date": "2026-12-31",
-				"description": "Mostly Cloudy",
+				"condition": "sct",
+				"date": "2027-01-01",
+				"description": "Partly Cloudy",
 				"isDay": false,
-				"precipitationChance": 0,
+				"precipitationChance": 1,
 				"temperature": 33,
 				"periods": [
 					{
 						"condition": "sct",
-						"date": "2026-12-31",
+						"date": "2027-01-01",
 						"description": "Partly Cloudy",
 						"isDay": false,
 						"precipitationChance": 1,
@@ -242,18 +260,28 @@
 						"precipitationChance": 12,
 						"temperature": 38,
 						"name": "Monday Night"
+					},
+					{
+						"condition": "bkn",
+						"date": "2027-01-05",
+						"description": "Mostly Cloudy then Slight Chance Light Rain",
+						"isDay": true,
+						"precipitationChance": 23,
+						"temperature": 51,
+						"name": "Tuesday"
+					},
+					{
+						"condition": "rain",
+						"date": "2027-01-05",
+						"description": "Chance Light Rain",
+						"isDay": false,
+						"precipitationChance": 39,
+						"temperature": 40,
+						"name": "Tuesday Night"
 					}
 				],
 				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.3726&lon=-81.5654",
 				"history": [
-					{
-						"condition": "fog",
-						"date": "2026-12-28",
-						"description": "Fog",
-						"high": 41,
-						"low": 32,
-						"precipitation": 0
-					},
 					{
 						"condition": "ovc",
 						"date": "2026-12-29",
@@ -268,6 +296,14 @@
 						"description": "Overcast",
 						"high": 41,
 						"low": 25,
+						"precipitation": 0
+					},
+					{
+						"condition": "ovc",
+						"date": "2026-12-31",
+						"description": "Overcast",
+						"high": 43,
+						"low": 21,
 						"precipitation": 0
 					}
 				]
@@ -287,16 +323,16 @@
 			"updatedAt": "Dec 31, 03:10 PM",
 			"stale": false,
 			"weather": {
-				"condition": "bkn",
-				"date": "2026-12-31",
-				"description": "Mostly Cloudy",
+				"condition": "sct",
+				"date": "2027-01-01",
+				"description": "Partly Cloudy",
 				"isDay": false,
-				"precipitationChance": 0,
-				"temperature": 34,
+				"precipitationChance": 1,
+				"temperature": 33,
 				"periods": [
 					{
 						"condition": "sct",
-						"date": "2026-12-31",
+						"date": "2027-01-01",
 						"description": "Partly Cloudy",
 						"isDay": false,
 						"precipitationChance": 1,
@@ -374,18 +410,28 @@
 						"precipitationChance": 14,
 						"temperature": 39,
 						"name": "Monday Night"
+					},
+					{
+						"condition": "bkn",
+						"date": "2027-01-05",
+						"description": "Mostly Cloudy then Chance Light Rain",
+						"isDay": true,
+						"precipitationChance": 25,
+						"temperature": 51,
+						"name": "Tuesday"
+					},
+					{
+						"condition": "rain",
+						"date": "2027-01-05",
+						"description": "Chance Light Rain",
+						"isDay": false,
+						"precipitationChance": 37,
+						"temperature": 41,
+						"name": "Tuesday Night"
 					}
 				],
 				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.4309&lon=-81.6624",
 				"history": [
-					{
-						"condition": "fog",
-						"date": "2026-12-28",
-						"description": "Fog",
-						"high": 42,
-						"low": 33,
-						"precipitation": 0
-					},
 					{
 						"condition": "ovc",
 						"date": "2026-12-29",
@@ -400,6 +446,14 @@
 						"description": "Overcast",
 						"high": 41,
 						"low": 27,
+						"precipitation": 0
+					},
+					{
+						"condition": "ovc",
+						"date": "2026-12-31",
+						"description": "Overcast",
+						"high": 45,
+						"low": 24,
 						"precipitation": 0
 					}
 				]
@@ -419,16 +473,16 @@
 			"updatedAt": "Dec 31, 09:46 AM",
 			"stale": false,
 			"weather": {
-				"condition": "bkn",
-				"date": "2026-12-31",
-				"description": "Mostly Cloudy",
+				"condition": "sct",
+				"date": "2027-01-01",
+				"description": "Partly Cloudy",
 				"isDay": false,
-				"precipitationChance": 0,
-				"temperature": 34,
+				"precipitationChance": 1,
+				"temperature": 33,
 				"periods": [
 					{
 						"condition": "sct",
-						"date": "2026-12-31",
+						"date": "2027-01-01",
 						"description": "Partly Cloudy",
 						"isDay": false,
 						"precipitationChance": 1,
@@ -506,18 +560,28 @@
 						"precipitationChance": 14,
 						"temperature": 39,
 						"name": "Monday Night"
+					},
+					{
+						"condition": "bkn",
+						"date": "2027-01-05",
+						"description": "Mostly Cloudy then Chance Light Rain",
+						"isDay": true,
+						"precipitationChance": 25,
+						"temperature": 51,
+						"name": "Tuesday"
+					},
+					{
+						"condition": "rain",
+						"date": "2027-01-05",
+						"description": "Chance Light Rain",
+						"isDay": false,
+						"precipitationChance": 37,
+						"temperature": 41,
+						"name": "Tuesday Night"
 					}
 				],
 				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.4309&lon=-81.6624",
 				"history": [
-					{
-						"condition": "fog",
-						"date": "2026-12-28",
-						"description": "Fog",
-						"high": 42,
-						"low": 33,
-						"precipitation": 0
-					},
 					{
 						"condition": "ovc",
 						"date": "2026-12-29",
@@ -532,6 +596,14 @@
 						"description": "Overcast",
 						"high": 41,
 						"low": 27,
+						"precipitation": 0
+					},
+					{
+						"condition": "ovc",
+						"date": "2026-12-31",
+						"description": "Overcast",
+						"high": 45,
+						"low": 24,
 						"precipitation": 0
 					}
 				]
@@ -551,16 +623,16 @@
 			"updatedAt": "Dec 30, 08:47 AM",
 			"stale": false,
 			"weather": {
-				"condition": "bkn",
-				"date": "2026-12-31",
-				"description": "Mostly Cloudy",
+				"condition": "sct",
+				"date": "2027-01-01",
+				"description": "Partly Cloudy",
 				"isDay": false,
-				"precipitationChance": 0,
-				"temperature": 34,
+				"precipitationChance": 1,
+				"temperature": 33,
 				"periods": [
 					{
 						"condition": "sct",
-						"date": "2026-12-31",
+						"date": "2027-01-01",
 						"description": "Partly Cloudy",
 						"isDay": false,
 						"precipitationChance": 1,
@@ -638,18 +710,28 @@
 						"precipitationChance": 14,
 						"temperature": 39,
 						"name": "Monday Night"
+					},
+					{
+						"condition": "bkn",
+						"date": "2027-01-05",
+						"description": "Mostly Cloudy then Chance Light Rain",
+						"isDay": true,
+						"precipitationChance": 25,
+						"temperature": 51,
+						"name": "Tuesday"
+					},
+					{
+						"condition": "rain",
+						"date": "2027-01-05",
+						"description": "Chance Light Rain",
+						"isDay": false,
+						"precipitationChance": 37,
+						"temperature": 41,
+						"name": "Tuesday Night"
 					}
 				],
 				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.4309&lon=-81.6624",
 				"history": [
-					{
-						"condition": "fog",
-						"date": "2026-12-28",
-						"description": "Fog",
-						"high": 42,
-						"low": 33,
-						"precipitation": 0
-					},
 					{
 						"condition": "ovc",
 						"date": "2026-12-29",
@@ -664,6 +746,14 @@
 						"description": "Overcast",
 						"high": 41,
 						"low": 27,
+						"precipitation": 0
+					},
+					{
+						"condition": "ovc",
+						"date": "2026-12-31",
+						"description": "Overcast",
+						"high": 45,
+						"low": 24,
 						"precipitation": 0
 					}
 				]
@@ -683,16 +773,16 @@
 			"updatedAt": "Dec 31, 10:06 AM",
 			"stale": false,
 			"weather": {
-				"condition": "bkn",
-				"date": "2026-12-31",
-				"description": "Mostly Cloudy",
+				"condition": "sct",
+				"date": "2027-01-01",
+				"description": "Partly Cloudy",
 				"isDay": false,
 				"precipitationChance": 0,
-				"temperature": 33,
+				"temperature": 32,
 				"periods": [
 					{
 						"condition": "sct",
-						"date": "2026-12-31",
+						"date": "2027-01-01",
 						"description": "Partly Cloudy",
 						"isDay": false,
 						"precipitationChance": 1,
@@ -770,18 +860,28 @@
 						"precipitationChance": 13,
 						"temperature": 38,
 						"name": "Monday Night"
+					},
+					{
+						"condition": "bkn",
+						"date": "2027-01-05",
+						"description": "Mostly Cloudy then Chance Light Rain",
+						"isDay": true,
+						"precipitationChance": 26,
+						"temperature": 50,
+						"name": "Tuesday"
+					},
+					{
+						"condition": "rain",
+						"date": "2027-01-05",
+						"description": "Chance Light Rain",
+						"isDay": false,
+						"precipitationChance": 37,
+						"temperature": 40,
+						"name": "Tuesday Night"
 					}
 				],
 				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.3108&lon=-81.7936",
 				"history": [
-					{
-						"condition": "fog",
-						"date": "2026-12-28",
-						"description": "Fog",
-						"high": 41,
-						"low": 32,
-						"precipitation": 0
-					},
 					{
 						"condition": "ovc",
 						"date": "2026-12-29",
@@ -796,6 +896,14 @@
 						"description": "Overcast",
 						"high": 42,
 						"low": 25,
+						"precipitation": 0
+					},
+					{
+						"condition": "fog",
+						"date": "2026-12-31",
+						"description": "Fog",
+						"high": 44,
+						"low": 23,
 						"precipitation": 0
 					}
 				]
@@ -815,16 +923,16 @@
 			"updatedAt": "Dec 31, 10:06 AM",
 			"stale": false,
 			"weather": {
-				"condition": "bkn",
-				"date": "2026-12-31",
-				"description": "Mostly Cloudy",
+				"condition": "sct",
+				"date": "2027-01-01",
+				"description": "Partly Cloudy",
 				"isDay": false,
 				"precipitationChance": 0,
-				"temperature": 33,
+				"temperature": 32,
 				"periods": [
 					{
 						"condition": "sct",
-						"date": "2026-12-31",
+						"date": "2027-01-01",
 						"description": "Partly Cloudy",
 						"isDay": false,
 						"precipitationChance": 1,
@@ -902,18 +1010,28 @@
 						"precipitationChance": 13,
 						"temperature": 38,
 						"name": "Monday Night"
+					},
+					{
+						"condition": "bkn",
+						"date": "2027-01-05",
+						"description": "Mostly Cloudy then Chance Light Rain",
+						"isDay": true,
+						"precipitationChance": 26,
+						"temperature": 49,
+						"name": "Tuesday"
+					},
+					{
+						"condition": "rain",
+						"date": "2027-01-05",
+						"description": "Chance Light Rain",
+						"isDay": false,
+						"precipitationChance": 37,
+						"temperature": 40,
+						"name": "Tuesday Night"
 					}
 				],
 				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.3008&lon=-81.8043",
 				"history": [
-					{
-						"condition": "fog",
-						"date": "2026-12-28",
-						"description": "Fog",
-						"high": 41,
-						"low": 31,
-						"precipitation": 0
-					},
 					{
 						"condition": "fog",
 						"date": "2026-12-29",
@@ -928,6 +1046,14 @@
 						"description": "Overcast",
 						"high": 41,
 						"low": 24,
+						"precipitation": 0
+					},
+					{
+						"condition": "fog",
+						"date": "2026-12-31",
+						"description": "Fog",
+						"high": 44,
+						"low": 22,
 						"precipitation": 0
 					}
 				]
@@ -947,16 +1073,16 @@
 			"updatedAt": "Dec 31, 10:26 AM",
 			"stale": false,
 			"weather": {
-				"condition": "bkn",
-				"date": "2026-12-31",
-				"description": "Mostly Cloudy",
+				"condition": "sct",
+				"date": "2027-01-01",
+				"description": "Partly Cloudy",
 				"isDay": false,
-				"precipitationChance": 0,
-				"temperature": 33,
+				"precipitationChance": 1,
+				"temperature": 32,
 				"periods": [
 					{
 						"condition": "sct",
-						"date": "2026-12-31",
+						"date": "2027-01-01",
 						"description": "Partly Cloudy",
 						"isDay": false,
 						"precipitationChance": 1,
@@ -1034,18 +1160,28 @@
 						"precipitationChance": 13,
 						"temperature": 39,
 						"name": "Monday Night"
+					},
+					{
+						"condition": "bkn",
+						"date": "2027-01-05",
+						"description": "Mostly Cloudy then Chance Light Rain",
+						"isDay": true,
+						"precipitationChance": 25,
+						"temperature": 50,
+						"name": "Tuesday"
+					},
+					{
+						"condition": "rain",
+						"date": "2027-01-05",
+						"description": "Chance Light Rain",
+						"isDay": false,
+						"precipitationChance": 37,
+						"temperature": 41,
+						"name": "Tuesday Night"
 					}
 				],
 				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.3881&lon=-81.6942",
 				"history": [
-					{
-						"condition": "fog",
-						"date": "2026-12-28",
-						"description": "Fog",
-						"high": 40,
-						"low": 33,
-						"precipitation": 0
-					},
 					{
 						"condition": "ovc",
 						"date": "2026-12-29",
@@ -1060,6 +1196,14 @@
 						"description": "Overcast",
 						"high": 41,
 						"low": 25,
+						"precipitation": 0
+					},
+					{
+						"condition": "fog",
+						"date": "2026-12-31",
+						"description": "Fog",
+						"high": 44,
+						"low": 23,
 						"precipitation": 0
 					}
 				]
@@ -1079,16 +1223,16 @@
 			"updatedAt": "Dec 29, 2:34 PM",
 			"stale": false,
 			"weather": {
-				"condition": "bkn",
-				"date": "2026-12-31",
-				"description": "Mostly Cloudy",
+				"condition": "few",
+				"date": "2027-01-01",
+				"description": "Mostly Clear",
 				"isDay": false,
 				"precipitationChance": 0,
-				"temperature": 31,
+				"temperature": 30,
 				"periods": [
 					{
 						"condition": "sct",
-						"date": "2026-12-31",
+						"date": "2027-01-01",
 						"description": "Partly Cloudy",
 						"isDay": false,
 						"precipitationChance": 1,
@@ -1166,18 +1310,28 @@
 						"precipitationChance": 11,
 						"temperature": 36,
 						"name": "Monday Night"
+					},
+					{
+						"condition": "bkn",
+						"date": "2027-01-05",
+						"description": "Mostly Cloudy then Chance Light Rain",
+						"isDay": true,
+						"precipitationChance": 26,
+						"temperature": 50,
+						"name": "Tuesday"
+					},
+					{
+						"condition": "rain",
+						"date": "2027-01-05",
+						"description": "Chance Light Rain",
+						"isDay": false,
+						"precipitationChance": 40,
+						"temperature": 39,
+						"name": "Tuesday Night"
 					}
 				],
 				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.1512&lon=-81.5507",
 				"history": [
-					{
-						"condition": "fog",
-						"date": "2026-12-28",
-						"description": "Fog",
-						"high": 43,
-						"low": 31,
-						"precipitation": 0
-					},
 					{
 						"condition": "ovc",
 						"date": "2026-12-29",
@@ -1193,6 +1347,14 @@
 						"high": 42,
 						"low": 25,
 						"precipitation": 0
+					},
+					{
+						"condition": "fog",
+						"date": "2026-12-31",
+						"description": "Fog",
+						"high": 42,
+						"low": 18,
+						"precipitation": 0
 					}
 				]
 			}
@@ -1207,20 +1369,20 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=105"
 			},
 			"status": "open",
-			"timestamp": 1788406351936,
+			"timestamp": 1788413576211,
 			"updatedAt": "4 months ago",
 			"stale": true,
 			"weather": {
-				"condition": "bkn",
-				"date": "2026-12-31",
-				"description": "Mostly Cloudy",
+				"condition": "few",
+				"date": "2027-01-01",
+				"description": "Mostly Clear",
 				"isDay": false,
 				"precipitationChance": 0,
-				"temperature": 32,
+				"temperature": 31,
 				"periods": [
 					{
 						"condition": "sct",
-						"date": "2026-12-31",
+						"date": "2027-01-01",
 						"description": "Partly Cloudy",
 						"isDay": false,
 						"precipitationChance": 1,
@@ -1298,18 +1460,28 @@
 						"precipitationChance": 13,
 						"temperature": 37,
 						"name": "Monday Night"
+					},
+					{
+						"condition": "bkn",
+						"date": "2027-01-05",
+						"description": "Mostly Cloudy then Chance Light Rain",
+						"isDay": true,
+						"precipitationChance": 28,
+						"temperature": 49,
+						"name": "Tuesday"
+					},
+					{
+						"condition": "rain",
+						"date": "2027-01-05",
+						"description": "Chance Light Rain",
+						"isDay": false,
+						"precipitationChance": 37,
+						"temperature": 40,
+						"name": "Tuesday Night"
 					}
 				],
 				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.1181&lon=-81.8129",
 				"history": [
-					{
-						"condition": "fog",
-						"date": "2026-12-28",
-						"description": "Fog",
-						"high": 42,
-						"low": 32,
-						"precipitation": 0
-					},
 					{
 						"condition": "ovc",
 						"date": "2026-12-29",
@@ -1325,6 +1497,14 @@
 						"high": 41,
 						"low": 26,
 						"precipitation": 0
+					},
+					{
+						"condition": "ovc",
+						"date": "2026-12-31",
+						"description": "Overcast",
+						"high": 41,
+						"low": 20,
+						"precipitation": 0
 					}
 				]
 			}
@@ -1339,20 +1519,20 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=117"
 			},
 			"status": "closed",
-			"timestamp": 1798428751935,
+			"timestamp": 1798435976210,
 			"updatedAt": "4 days ago",
 			"stale": false,
 			"weather": {
-				"condition": "bkn",
-				"date": "2026-12-31",
-				"description": "Mostly Cloudy",
+				"condition": "sct",
+				"date": "2027-01-01",
+				"description": "Partly Cloudy",
 				"isDay": false,
 				"precipitationChance": 1,
-				"temperature": 33,
+				"temperature": 32,
 				"periods": [
 					{
 						"condition": "sct",
-						"date": "2026-12-31",
+						"date": "2027-01-01",
 						"description": "Partly Cloudy",
 						"isDay": false,
 						"precipitationChance": 2,
@@ -1430,18 +1610,28 @@
 						"precipitationChance": 15,
 						"temperature": 36,
 						"name": "Monday Night"
+					},
+					{
+						"condition": "bkn",
+						"date": "2027-01-05",
+						"description": "Mostly Cloudy then Chance Light Rain",
+						"isDay": true,
+						"precipitationChance": 25,
+						"temperature": 48,
+						"name": "Tuesday"
+					},
+					{
+						"condition": "rain",
+						"date": "2027-01-05",
+						"description": "Chance Light Rain",
+						"isDay": false,
+						"precipitationChance": 43,
+						"temperature": 39,
+						"name": "Tuesday Night"
 					}
 				],
 				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.6183&lon=-81.2066",
 				"history": [
-					{
-						"condition": "fog",
-						"date": "2026-12-28",
-						"description": "Fog",
-						"high": 39,
-						"low": 31,
-						"precipitation": 0
-					},
 					{
 						"condition": "ovc",
 						"date": "2026-12-29",
@@ -1457,6 +1647,14 @@
 						"high": 39,
 						"low": 24,
 						"precipitation": 0
+					},
+					{
+						"condition": "fog",
+						"date": "2026-12-31",
+						"description": "Fog",
+						"high": 43,
+						"low": 21,
+						"precipitation": 0
 					}
 				]
 			}
@@ -1471,20 +1669,20 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=112"
 			},
 			"status": "closed",
-			"timestamp": 1798428751935,
+			"timestamp": 1798435976210,
 			"updatedAt": "4 days ago",
 			"stale": false,
 			"weather": {
-				"condition": "bkn",
-				"date": "2026-12-31",
-				"description": "Mostly Cloudy",
+				"condition": "sct",
+				"date": "2027-01-01",
+				"description": "Partly Cloudy",
 				"isDay": false,
 				"precipitationChance": 0,
-				"temperature": 31,
+				"temperature": 30,
 				"periods": [
 					{
 						"condition": "sct",
-						"date": "2026-12-31",
+						"date": "2027-01-01",
 						"description": "Partly Cloudy",
 						"isDay": false,
 						"precipitationChance": 1,
@@ -1562,18 +1760,28 @@
 						"precipitationChance": 13,
 						"temperature": 35,
 						"name": "Monday Night"
+					},
+					{
+						"condition": "bkn",
+						"date": "2027-01-05",
+						"description": "Mostly Cloudy then Slight Chance Light Rain",
+						"isDay": true,
+						"precipitationChance": 22,
+						"temperature": 50,
+						"name": "Tuesday"
+					},
+					{
+						"condition": "rain",
+						"date": "2027-01-05",
+						"description": "Chance Light Rain",
+						"isDay": false,
+						"precipitationChance": 42,
+						"temperature": 39,
+						"name": "Tuesday Night"
 					}
 				],
 				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.0564&lon=-80.9674",
 				"history": [
-					{
-						"condition": "ovc",
-						"date": "2026-12-28",
-						"description": "Overcast",
-						"high": 43,
-						"low": 30,
-						"precipitation": 0
-					},
 					{
 						"condition": "ovc",
 						"date": "2026-12-29",
@@ -1589,6 +1797,14 @@
 						"high": 42,
 						"low": 20,
 						"precipitation": 0
+					},
+					{
+						"condition": "ovc",
+						"date": "2026-12-31",
+						"description": "Overcast",
+						"high": 43,
+						"low": 17,
+						"precipitation": 0
 					}
 				]
 			}
@@ -1603,25 +1819,25 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=109"
 			},
 			"status": "closed",
-			"timestamp": 1798255951935,
+			"timestamp": 1798263176210,
 			"updatedAt": "6 days ago",
 			"stale": false,
 			"weather": {
-				"condition": "bkn",
-				"date": "2026-12-31",
-				"description": "Mostly Cloudy",
+				"condition": "sct",
+				"date": "2027-01-01",
+				"description": "Partly Cloudy",
 				"isDay": false,
 				"precipitationChance": 0,
 				"temperature": 29,
 				"periods": [
 					{
 						"condition": "sct",
-						"date": "2026-12-31",
+						"date": "2027-01-01",
 						"description": "Partly Cloudy",
 						"isDay": false,
 						"precipitationChance": 0,
 						"temperature": 27,
-						"name": "Tonight"
+						"name": "Overnight"
 					},
 					{
 						"condition": "bkn",
@@ -1694,18 +1910,28 @@
 						"precipitationChance": 13,
 						"temperature": 35,
 						"name": "Monday Night"
+					},
+					{
+						"condition": "bkn",
+						"date": "2027-01-05",
+						"description": "Mostly Cloudy then Slight Chance Light Rain",
+						"isDay": true,
+						"precipitationChance": 17,
+						"temperature": 50,
+						"name": "Tuesday"
+					},
+					{
+						"condition": "rain",
+						"date": "2027-01-05",
+						"description": "Chance Light Rain",
+						"isDay": false,
+						"precipitationChance": 43,
+						"temperature": 40,
+						"name": "Tuesday Night"
 					}
 				],
 				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=40.5463&lon=-81.3999",
 				"history": [
-					{
-						"condition": "ovc",
-						"date": "2026-12-28",
-						"description": "Overcast",
-						"high": 45,
-						"low": 30,
-						"precipitation": 0
-					},
 					{
 						"condition": "ovc",
 						"date": "2026-12-29",
@@ -1721,6 +1947,14 @@
 						"high": 41,
 						"low": 23,
 						"precipitation": 0
+					},
+					{
+						"condition": "ovc",
+						"date": "2026-12-31",
+						"description": "Overcast",
+						"high": 38,
+						"low": 16,
+						"precipitation": 0
 					}
 				]
 			}
@@ -1735,20 +1969,20 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=115"
 			},
 			"status": "closed",
-			"timestamp": 1798083151935,
+			"timestamp": 1798090376210,
 			"updatedAt": "8 days ago",
 			"stale": true,
 			"weather": {
-				"condition": "bkn",
-				"date": "2026-12-31",
-				"description": "Mostly Cloudy",
+				"condition": "sct",
+				"date": "2027-01-01",
+				"description": "Partly Cloudy",
 				"isDay": false,
 				"precipitationChance": 0,
 				"temperature": 30,
 				"periods": [
 					{
 						"condition": "sct",
-						"date": "2026-12-31",
+						"date": "2027-01-01",
 						"description": "Partly Cloudy",
 						"isDay": false,
 						"precipitationChance": 1,
@@ -1826,18 +2060,28 @@
 						"precipitationChance": 14,
 						"temperature": 35,
 						"name": "Monday Night"
+					},
+					{
+						"condition": "bkn",
+						"date": "2027-01-05",
+						"description": "Mostly Cloudy then Slight Chance Light Rain",
+						"isDay": true,
+						"precipitationChance": 23,
+						"temperature": 49,
+						"name": "Tuesday"
+					},
+					{
+						"condition": "rain",
+						"date": "2027-01-05",
+						"description": "Chance Light Rain",
+						"isDay": false,
+						"precipitationChance": 42,
+						"temperature": 38,
+						"name": "Tuesday Night"
 					}
 				],
 				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.1322&lon=-81.1422",
 				"history": [
-					{
-						"condition": "fog",
-						"date": "2026-12-28",
-						"description": "Fog",
-						"high": 44,
-						"low": 29,
-						"precipitation": 0
-					},
 					{
 						"condition": "fog",
 						"date": "2026-12-29",
@@ -1853,6 +2097,14 @@
 						"high": 42,
 						"low": 21,
 						"precipitation": 0
+					},
+					{
+						"condition": "fog",
+						"date": "2026-12-31",
+						"description": "Fog",
+						"high": 43,
+						"low": 18,
+						"precipitation": 0
 					}
 				]
 			}
@@ -1867,25 +2119,25 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=116"
 			},
 			"status": "caution",
-			"timestamp": 1796355151935,
+			"timestamp": 1796362376210,
 			"updatedAt": "4 weeks ago",
 			"stale": true,
 			"weather": {
-				"condition": "bkn",
-				"date": "2026-12-31",
-				"description": "Mostly Cloudy",
+				"condition": "sct",
+				"date": "2027-01-01",
+				"description": "Partly Cloudy",
 				"isDay": false,
 				"precipitationChance": 0,
-				"temperature": 31,
+				"temperature": 30,
 				"periods": [
 					{
-						"condition": "sct",
-						"date": "2026-12-31",
-						"description": "Partly Cloudy",
+						"condition": "few",
+						"date": "2027-01-01",
+						"description": "Mostly Clear",
 						"isDay": false,
 						"precipitationChance": 1,
 						"temperature": 27,
-						"name": "Tonight"
+						"name": "Overnight"
 					},
 					{
 						"condition": "sct",
@@ -1958,18 +2210,28 @@
 						"precipitationChance": 14,
 						"temperature": 36,
 						"name": "Monday Night"
+					},
+					{
+						"condition": "bkn",
+						"date": "2027-01-05",
+						"description": "Mostly Cloudy then Slight Chance Light Rain",
+						"isDay": true,
+						"precipitationChance": 24,
+						"temperature": 49,
+						"name": "Tuesday"
+					},
+					{
+						"condition": "rain",
+						"date": "2027-01-05",
+						"description": "Chance Light Rain",
+						"isDay": false,
+						"precipitationChance": 42,
+						"temperature": 38,
+						"name": "Tuesday Night"
 					}
 				],
 				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=40.9768&lon=-81.3104",
 				"history": [
-					{
-						"condition": "ovc",
-						"date": "2026-12-28",
-						"description": "Overcast",
-						"high": 43,
-						"low": 31,
-						"precipitation": 0
-					},
 					{
 						"condition": "ovc",
 						"date": "2026-12-29",
@@ -1985,6 +2247,14 @@
 						"high": 41,
 						"low": 25,
 						"precipitation": 0
+					},
+					{
+						"condition": "ovc",
+						"date": "2026-12-31",
+						"description": "Overcast",
+						"high": 40,
+						"low": 19,
+						"precipitation": 0
 					}
 				]
 			}
@@ -1999,20 +2269,20 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=106"
 			},
 			"status": "closed",
-			"timestamp": 1795750351936,
+			"timestamp": 1795757576210,
 			"updatedAt": "5 weeks ago",
 			"stale": true,
 			"weather": {
-				"condition": "sct",
-				"date": "2026-12-31",
-				"description": "Partly Cloudy",
+				"condition": "few",
+				"date": "2027-01-01",
+				"description": "Mostly Clear",
 				"isDay": false,
 				"precipitationChance": 0,
-				"temperature": 32,
+				"temperature": 31,
 				"periods": [
 					{
 						"condition": "sct",
-						"date": "2026-12-31",
+						"date": "2027-01-01",
 						"description": "Partly Cloudy",
 						"isDay": false,
 						"precipitationChance": 1,
@@ -2090,18 +2360,28 @@
 						"precipitationChance": 22,
 						"temperature": 37,
 						"name": "Monday Night"
+					},
+					{
+						"condition": "rain",
+						"date": "2027-01-05",
+						"description": "Chance Light Rain",
+						"isDay": true,
+						"precipitationChance": 33,
+						"temperature": 50,
+						"name": "Tuesday"
+					},
+					{
+						"condition": "rain",
+						"date": "2027-01-05",
+						"description": "Chance Light Rain",
+						"isDay": false,
+						"precipitationChance": 41,
+						"temperature": 39,
+						"name": "Tuesday Night"
 					}
 				],
 				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=40.6081&lon=-82.2581",
 				"history": [
-					{
-						"condition": "fog",
-						"date": "2026-12-28",
-						"description": "Fog",
-						"high": 42,
-						"low": 32,
-						"precipitation": 0
-					},
 					{
 						"condition": "fog",
 						"date": "2026-12-29",
@@ -2117,6 +2397,14 @@
 						"high": 40,
 						"low": 26,
 						"precipitation": 0
+					},
+					{
+						"condition": "ovc",
+						"date": "2026-12-31",
+						"description": "Overcast",
+						"high": 35,
+						"low": 19,
+						"precipitation": 0
 					}
 				]
 			}
@@ -2131,20 +2419,20 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=110"
 			},
 			"status": "caution",
-			"timestamp": 1795145551936,
+			"timestamp": 1795152776211,
 			"updatedAt": "6 weeks ago",
 			"stale": true,
 			"weather": {
-				"condition": "bkn",
-				"date": "2026-12-31",
-				"description": "Mostly Cloudy",
+				"condition": "few",
+				"date": "2027-01-01",
+				"description": "Mostly Clear",
 				"isDay": false,
 				"precipitationChance": 0,
 				"temperature": 32,
 				"periods": [
 					{
 						"condition": "sct",
-						"date": "2026-12-31",
+						"date": "2027-01-01",
 						"description": "Partly Cloudy",
 						"isDay": false,
 						"precipitationChance": 1,
@@ -2222,18 +2510,28 @@
 						"precipitationChance": 16,
 						"temperature": 38,
 						"name": "Monday Night"
+					},
+					{
+						"condition": "bkn",
+						"date": "2027-01-05",
+						"description": "Mostly Cloudy then Chance Light Rain",
+						"isDay": true,
+						"precipitationChance": 28,
+						"temperature": 50,
+						"name": "Tuesday"
+					},
+					{
+						"condition": "rain",
+						"date": "2027-01-05",
+						"description": "Chance Light Rain",
+						"isDay": false,
+						"precipitationChance": 35,
+						"temperature": 40,
+						"name": "Tuesday Night"
 					}
 				],
 				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.1384&lon=-82.2142",
 				"history": [
-					{
-						"condition": "fog",
-						"date": "2026-12-28",
-						"description": "Fog",
-						"high": 42,
-						"low": 32,
-						"precipitation": 0
-					},
 					{
 						"condition": "ovc",
 						"date": "2026-12-29",
@@ -2249,6 +2547,14 @@
 						"high": 41,
 						"low": 26,
 						"precipitation": 0
+					},
+					{
+						"condition": "fog",
+						"date": "2026-12-31",
+						"description": "Fog",
+						"high": 42,
+						"low": 22,
+						"precipitation": 0
 					}
 				]
 			}
@@ -2263,33 +2569,33 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=113"
 			},
 			"status": "closed",
-			"timestamp": 1794540751936,
+			"timestamp": 1794547976211,
 			"updatedAt": "7 weeks ago",
 			"stale": true,
 			"weather": {
 				"condition": "bkn",
-				"date": "2026-12-31",
+				"date": "2027-01-01",
 				"description": "Mostly Cloudy",
 				"isDay": false,
 				"precipitationChance": 0,
-				"temperature": 32,
+				"temperature": 31,
 				"periods": [
 					{
 						"condition": "bkn",
-						"date": "2026-12-31",
+						"date": "2027-01-01",
 						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 1,
+						"precipitationChance": 0,
 						"temperature": 30,
-						"name": "Tonight"
+						"name": "Overnight"
 					},
 					{
 						"condition": "bkn",
 						"date": "2027-01-01",
-						"description": "Partly Sunny",
+						"description": "Mostly Cloudy",
 						"isDay": true,
 						"precipitationChance": 2,
-						"temperature": 46,
+						"temperature": 45,
 						"name": "New Year's Day"
 					},
 					{
@@ -2297,8 +2603,8 @@
 						"date": "2027-01-01",
 						"description": "Mostly Cloudy",
 						"isDay": false,
-						"precipitationChance": 12,
-						"temperature": 34,
+						"precipitationChance": 4,
+						"temperature": 31,
 						"name": "Friday Night"
 					},
 					{
@@ -2306,8 +2612,8 @@
 						"date": "2027-01-02",
 						"description": "Sunny",
 						"isDay": true,
-						"precipitationChance": 12,
-						"temperature": 45,
+						"precipitationChance": 1,
+						"temperature": 43,
 						"name": "Saturday"
 					},
 					{
@@ -2316,34 +2622,34 @@
 						"description": "Mostly Clear",
 						"isDay": false,
 						"precipitationChance": 0,
-						"temperature": 29,
+						"temperature": 28,
 						"name": "Saturday Night"
 					},
 					{
-						"condition": "sct",
+						"condition": "few",
 						"date": "2027-01-03",
-						"description": "Mostly Sunny",
+						"description": "Sunny",
 						"isDay": true,
-						"precipitationChance": 1,
+						"precipitationChance": 0,
 						"temperature": 45,
 						"name": "Sunday"
 					},
 					{
-						"condition": "bkn",
+						"condition": "sct",
 						"date": "2027-01-03",
-						"description": "Mostly Cloudy",
+						"description": "Partly Cloudy",
 						"isDay": false,
-						"precipitationChance": 6,
-						"temperature": 35,
+						"precipitationChance": 1,
+						"temperature": 33,
 						"name": "Sunday Night"
 					},
 					{
-						"condition": "rain",
+						"condition": "bkn",
 						"date": "2027-01-04",
-						"description": "Chance Light Rain",
+						"description": "Mostly Cloudy then Chance Light Rain",
 						"isDay": true,
-						"precipitationChance": 49,
-						"temperature": 51,
+						"precipitationChance": 39,
+						"temperature": 49,
 						"name": "Monday"
 					},
 					{
@@ -2351,21 +2657,31 @@
 						"date": "2027-01-04",
 						"description": "Chance Light Rain",
 						"isDay": false,
-						"precipitationChance": 49,
-						"temperature": 42,
+						"precipitationChance": 39,
+						"temperature": 40,
 						"name": "Monday Night"
+					},
+					{
+						"condition": "rain",
+						"date": "2027-01-05",
+						"description": "Chance Light Rain",
+						"isDay": true,
+						"precipitationChance": 36,
+						"temperature": 53,
+						"name": "Tuesday"
+					},
+					{
+						"condition": "rain",
+						"date": "2027-01-05",
+						"description": "Chance Light Rain",
+						"isDay": false,
+						"precipitationChance": 48,
+						"temperature": 41,
+						"name": "Tuesday Night"
 					}
 				],
 				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=39.8051&lon=-84.0933",
 				"history": [
-					{
-						"condition": "fog",
-						"date": "2026-12-28",
-						"description": "Fog",
-						"high": 41,
-						"low": 30,
-						"precipitation": 0
-					},
 					{
 						"condition": "ovc",
 						"date": "2026-12-29",
@@ -2381,6 +2697,14 @@
 						"high": 41,
 						"low": 20,
 						"precipitation": 0
+					},
+					{
+						"condition": "fog",
+						"date": "2026-12-31",
+						"description": "Fog",
+						"high": 42,
+						"low": 23,
+						"precipitation": 0
 					}
 				]
 			}
@@ -2395,20 +2719,20 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=114"
 			},
 			"status": "open",
-			"timestamp": 1793590351936,
+			"timestamp": 1793597576211,
 			"updatedAt": "2 months ago",
 			"stale": true,
 			"weather": {
-				"condition": "bkn",
-				"date": "2026-12-31",
-				"description": "Mostly Cloudy",
+				"condition": "few",
+				"date": "2027-01-01",
+				"description": "Mostly Clear",
 				"isDay": false,
 				"precipitationChance": 0,
-				"temperature": 32,
+				"temperature": 31,
 				"periods": [
 					{
 						"condition": "sct",
-						"date": "2026-12-31",
+						"date": "2027-01-01",
 						"description": "Partly Cloudy",
 						"isDay": false,
 						"precipitationChance": 1,
@@ -2486,18 +2810,28 @@
 						"precipitationChance": 13,
 						"temperature": 38,
 						"name": "Monday Night"
+					},
+					{
+						"condition": "bkn",
+						"date": "2027-01-05",
+						"description": "Mostly Cloudy then Chance Light Rain",
+						"isDay": true,
+						"precipitationChance": 27,
+						"temperature": 50,
+						"name": "Tuesday"
+					},
+					{
+						"condition": "rain",
+						"date": "2027-01-05",
+						"description": "Chance Light Rain",
+						"isDay": false,
+						"precipitationChance": 37,
+						"temperature": 40,
+						"name": "Tuesday Night"
 					}
 				],
 				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.1534&lon=-81.8402",
 				"history": [
-					{
-						"condition": "fog",
-						"date": "2026-12-28",
-						"description": "Fog",
-						"high": 42,
-						"low": 32,
-						"precipitation": 0
-					},
 					{
 						"condition": "ovc",
 						"date": "2026-12-29",
@@ -2512,6 +2846,14 @@
 						"description": "Overcast",
 						"high": 41,
 						"low": 26,
+						"precipitation": 0
+					},
+					{
+						"condition": "ovc",
+						"date": "2026-12-31",
+						"description": "Overcast",
+						"high": 42,
+						"low": 22,
 						"precipitation": 0
 					}
 				]
@@ -2527,20 +2869,20 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=114"
 			},
 			"status": "open",
-			"timestamp": 1793590351936,
+			"timestamp": 1793597576211,
 			"updatedAt": "2 months ago",
 			"stale": true,
 			"weather": {
-				"condition": "bkn",
-				"date": "2026-12-31",
-				"description": "Mostly Cloudy",
+				"condition": "few",
+				"date": "2027-01-01",
+				"description": "Mostly Clear",
 				"isDay": false,
 				"precipitationChance": 0,
-				"temperature": 32,
+				"temperature": 31,
 				"periods": [
 					{
 						"condition": "sct",
-						"date": "2026-12-31",
+						"date": "2027-01-01",
 						"description": "Partly Cloudy",
 						"isDay": false,
 						"precipitationChance": 1,
@@ -2618,18 +2960,28 @@
 						"precipitationChance": 13,
 						"temperature": 38,
 						"name": "Monday Night"
+					},
+					{
+						"condition": "bkn",
+						"date": "2027-01-05",
+						"description": "Mostly Cloudy then Chance Light Rain",
+						"isDay": true,
+						"precipitationChance": 27,
+						"temperature": 50,
+						"name": "Tuesday"
+					},
+					{
+						"condition": "rain",
+						"date": "2027-01-05",
+						"description": "Chance Light Rain",
+						"isDay": false,
+						"precipitationChance": 37,
+						"temperature": 40,
+						"name": "Tuesday Night"
 					}
 				],
 				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.1554&lon=-81.8319",
 				"history": [
-					{
-						"condition": "fog",
-						"date": "2026-12-28",
-						"description": "Fog",
-						"high": 42,
-						"low": 32,
-						"precipitation": 0
-					},
 					{
 						"condition": "ovc",
 						"date": "2026-12-29",
@@ -2645,6 +2997,14 @@
 						"high": 41,
 						"low": 26,
 						"precipitation": 0
+					},
+					{
+						"condition": "ovc",
+						"date": "2026-12-31",
+						"description": "Overcast",
+						"high": 42,
+						"low": 22,
+						"precipitation": 0
 					}
 				]
 			}
@@ -2659,20 +3019,20 @@
 				"url": "https://dualrates.com/a/r/szz/camba/trail?p6_id=107"
 			},
 			"status": "caution",
-			"timestamp": 1788406351936,
+			"timestamp": 1788413576211,
 			"updatedAt": "4 months ago",
 			"stale": true,
 			"weather": {
-				"condition": "bkn",
-				"date": "2026-12-31",
-				"description": "Mostly Cloudy",
+				"condition": "few",
+				"date": "2027-01-01",
+				"description": "Mostly Clear",
 				"isDay": false,
 				"precipitationChance": 0,
-				"temperature": 31,
+				"temperature": 30,
 				"periods": [
 					{
 						"condition": "sct",
-						"date": "2026-12-31",
+						"date": "2027-01-01",
 						"description": "Partly Cloudy",
 						"isDay": false,
 						"precipitationChance": 1,
@@ -2750,18 +3110,28 @@
 						"precipitationChance": 14,
 						"temperature": 36,
 						"name": "Monday Night"
+					},
+					{
+						"condition": "rain",
+						"date": "2027-01-05",
+						"description": "Chance Light Rain",
+						"isDay": true,
+						"precipitationChance": 31,
+						"temperature": 50,
+						"name": "Tuesday"
+					},
+					{
+						"condition": "rain",
+						"date": "2027-01-05",
+						"description": "Chance Light Rain",
+						"isDay": false,
+						"precipitationChance": 37,
+						"temperature": 38,
+						"name": "Tuesday Night"
 					}
 				],
 				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=40.8509&lon=-81.9804",
 				"history": [
-					{
-						"condition": "fog",
-						"date": "2026-12-28",
-						"description": "Fog",
-						"high": 42,
-						"low": 31,
-						"precipitation": 0
-					},
 					{
 						"condition": "ovc",
 						"date": "2026-12-29",
@@ -2777,6 +3147,14 @@
 						"high": 40,
 						"low": 25,
 						"precipitation": 0
+					},
+					{
+						"condition": "ovc",
+						"date": "2026-12-31",
+						"description": "Overcast",
+						"high": 38,
+						"low": 20,
+						"precipitation": 0
 					}
 				]
 			}
@@ -2789,22 +3167,22 @@
 				"name": "Ray's prices, hours, and directions",
 				"url": "https://www.raysmtb.com/about/prices-hours-and-directions-pg141.htm"
 			},
-			"condition": "Closed for the day (today was 9:00 AM-10:00 PM - Extended holiday hours). Next open tomorrow 9:00 AM-10:00 PM.",
-			"status": "closed",
-			"timestamp": 1798693232154,
+			"condition": "Opens today at 9:00 AM. Today's hours 9:00 AM-10:00 PM - Extended holiday hours.",
+			"status": "caution",
+			"timestamp": 1798779656215,
 			"updatedAt": "Updated daily from the published schedule",
 			"stale": false,
 			"weather": {
-				"condition": "bkn",
-				"date": "2026-12-31",
-				"description": "Mostly Cloudy",
+				"condition": "sct",
+				"date": "2027-01-01",
+				"description": "Partly Cloudy",
 				"isDay": false,
-				"precipitationChance": 0,
-				"temperature": 34,
+				"precipitationChance": 1,
+				"temperature": 33,
 				"periods": [
 					{
 						"condition": "sct",
-						"date": "2026-12-31",
+						"date": "2027-01-01",
 						"description": "Partly Cloudy",
 						"isDay": false,
 						"precipitationChance": 1,
@@ -2882,18 +3260,28 @@
 						"precipitationChance": 15,
 						"temperature": 39,
 						"name": "Monday Night"
+					},
+					{
+						"condition": "bkn",
+						"date": "2027-01-05",
+						"description": "Mostly Cloudy then Chance Light Rain",
+						"isDay": true,
+						"precipitationChance": 26,
+						"temperature": 50,
+						"name": "Tuesday"
+					},
+					{
+						"condition": "rain",
+						"date": "2027-01-05",
+						"description": "Chance Light Rain",
+						"isDay": false,
+						"precipitationChance": 37,
+						"temperature": 41,
+						"name": "Tuesday Night"
 					}
 				],
 				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.4547&lon=-81.7523",
 				"history": [
-					{
-						"condition": "fog",
-						"date": "2026-12-28",
-						"description": "Fog",
-						"high": 41,
-						"low": 33,
-						"precipitation": 0
-					},
 					{
 						"condition": "ovc",
 						"date": "2026-12-29",
@@ -2909,6 +3297,14 @@
 						"high": 40,
 						"low": 29,
 						"precipitation": 0
+					},
+					{
+						"condition": "fog",
+						"date": "2026-12-31",
+						"description": "Fog",
+						"high": 43,
+						"low": 23,
+						"precipitation": 0
 					}
 				]
 			}
@@ -2923,20 +3319,20 @@
 			},
 			"condition": "East Rim Trails remain CLOSED 12/30/26. Ground is still saturated and soft and subject to damage.",
 			"status": "closed",
-			"timestamp": 1798641151935,
-			"updatedAt": "37 hours ago",
+			"timestamp": 1798641176209,
+			"updatedAt": "39 hours ago",
 			"stale": false,
 			"weather": {
-				"condition": "bkn",
-				"date": "2026-12-31",
-				"description": "Mostly Cloudy",
+				"condition": "sct",
+				"date": "2027-01-01",
+				"description": "Partly Cloudy",
 				"isDay": false,
 				"precipitationChance": 0,
-				"temperature": 32,
+				"temperature": 31,
 				"periods": [
 					{
 						"condition": "sct",
-						"date": "2026-12-31",
+						"date": "2027-01-01",
 						"description": "Partly Cloudy",
 						"isDay": false,
 						"precipitationChance": 1,
@@ -3014,18 +3410,28 @@
 						"precipitationChance": 12,
 						"temperature": 36,
 						"name": "Monday Night"
+					},
+					{
+						"condition": "bkn",
+						"date": "2027-01-05",
+						"description": "Mostly Cloudy then Slight Chance Light Rain",
+						"isDay": true,
+						"precipitationChance": 24,
+						"temperature": 50,
+						"name": "Tuesday"
+					},
+					{
+						"condition": "rain",
+						"date": "2027-01-05",
+						"description": "Chance Light Rain",
+						"isDay": false,
+						"precipitationChance": 39,
+						"temperature": 39,
+						"name": "Tuesday Night"
 					}
 				],
 				"forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=41.2552&lon=-81.5189",
 				"history": [
-					{
-						"condition": "fog",
-						"date": "2026-12-28",
-						"description": "Fog",
-						"high": 42,
-						"low": 32,
-						"precipitation": 0
-					},
 					{
 						"condition": "ovc",
 						"date": "2026-12-29",
@@ -3040,6 +3446,14 @@
 						"description": "Overcast",
 						"high": 41,
 						"low": 25,
+						"precipitation": 0
+					},
+					{
+						"condition": "ovc",
+						"date": "2026-12-31",
+						"description": "Overcast",
+						"high": 42,
+						"low": 20,
 						"precipitation": 0
 					}
 				]
